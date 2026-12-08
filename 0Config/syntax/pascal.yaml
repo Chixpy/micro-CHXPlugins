@@ -3,8 +3,8 @@ filetype: pascal
 # TODO: Some day, change Markdown in comments to Org-Mode syntax.
 detect:
     filename: "\\.(dpr|inc|lpr|p|pas|pp)$"
-    header: "unit|program"
-    signature: "uses|interface|{\\$H"
+    header: "(unit|program)"
+    signature: "(uses|interface|{\\$H)"
 
 # `//` is better than `{` `}` for line comments (Delphi/FPC).
 comment: "//"
@@ -29,7 +29,7 @@ rules:
     - type: "(?i)(constructor|destructor|function|operator|procedure)\\s+[\\w._]+\\."
     # ToDo:
     #   - Castings: `TType(aVar)` wich is the same format as a function call...
-    #   - aType.Create/Destroy, and all 'class methods' in general...
+    #   - aType.Create/Destroy, and all 'tObject methods' in general...
     #   - Constant assigments are recognized as Types.
 
     # Restoring code blocks... (but they are nested...)
@@ -51,19 +51,21 @@ rules:
     ### Program and unit sections:
     - identifier: "(?i)\\b(program|unit|uses|interface|implementation)\\b"
     - identifier: "(?i)\\b(initialization|finalization|resourcestring)\\b"
-    # These are used more in other contexts
+    # These are used in other contexts...
     - statement: "(?i)\\b(const|type|var)\\b"
 
     ### Function, procedure, contructor, etc.,  and code flow:
     - statement: "(?i)\\b(begin|break|case|constructor|continue|destructor)\\b"
     - statement: "(?i)\\b(do|downto|else|end|except|exit|finally|for)\\b"
     - statement: "(?i)\\b(function|goto|if|in|inherited|label|procedure|of)\\b"
-    - statement: "(?i)\\b(operator|raise|repeat|result|then|to|try|until)\\b"
-    - statement: "(?i)\\b(while|with)\\b"
+    - statement: "(?i)\\b(operator|otherwise|raise|repeat|result|then|to)\\b"
+    - statement: "(?i)\\b(try|until|while|with)\\b"
 
     ### Constants
     # Self / Result
     - constant: "\\b(?i)(self|result)\\b"
+    # Custom constants, usually "k~"
+    - constant: "\\b(?i)k\\w+\\b"
     ### True / False / nil
     - constant.bool.true: "(?i)\\b(true)\\b"
     - constant.bool.false: "(?i)\\b(false|nil)\\b"

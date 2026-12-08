@@ -93,7 +93,7 @@ local function SetCFGFile(Caller, bp)
         if resp == "" then
           FPCcfg[BufName] = ""
         else
-          FPCcfg[BufName] = filepath.Abs(resp)
+          FPCcfg[BufName], _ = filepath.Abs(resp)
         end
 
         -- Calling again main function...
@@ -138,10 +138,16 @@ local function FPCCompile(buf, CFGFile, Args)
   micro.InfoBar():Message("Wait: " .. cmd)
   WriteLog(cmd)
 
+  -- Changing to config file directory
+  if CFGFile and CFGFile ~= "" then
+    local CFGDir, _ = filepath.Abs(CFGFile)
+    CFGDir = filepath.Dir(CFGDir)
+    shell.RunCommand('cd "' .. CFGDir .. '"')
+  end
+
   -- Execute in a terminal tab/split to test
   -- micro.CurPane():HandleCommand("vsplit")
   -- micro.CurPane():HandleCommand("term " .. cmd)
-
   shell.JobSpawn("fpc", Args, nil, nil, FPCParseExit)
 end
 
@@ -162,7 +168,7 @@ function FPCParseExit(output)
   for _, RawLine in ipairs(RawLines) do
     if string.find(RawLine, regex) then
       local file, line, col, msgty, msg = string.match(RawLine, regex)
-      local absFile = filepath.Abs(file)
+      local absFile, _ = filepath.Abs(file)
 
       if not messagesByFile[absFile] then
         messagesByFile[absFile] = { hasError = false, items = {} }
@@ -269,21 +275,21 @@ function CHXFPCCheck(bp)
   bp.Buf:ClearMessages("CHXFPCCheck")
 
   -- Getting File directory
-  local PasDir = filepath.Abs(bp.Buf.AbsPath)
+  local PasDir = filepath.Dir(bp.Buf.AbsPath)
 
   os.execute("mkdir -p " .. fpcCacheDir)
 
   FPCCompile(bp.Buf, FPCConfig,
     {"-s",                  -- "-s" = Assemble or "-Cn" = Compile ".o"
-    "-FU"..fpcCacheDir,     -- Temp output dir for .o .ppu
-    "-FE"..fpcCacheDir,     -- Temp output dir for executable (can override FU)
-    "-Fu"..fpcCacheDir,     -- Search precompiled units in output dir
-    -- "-Fu"..PasDir,       -- Search units in pascal file dir added by default
+    "-Fu"..PasDir,          -- Search units in pascal file dir
     "-Fu"..PasDir.."/*",    -- Search units in pascal file subdirs
     "-Fu"..PasDir.."/../*", -- Search units in pascal file brothers
-    --"-Fu.",               -- Working directory is added by default
-    "-Fu./*",           -- Search units working directory subdirs
-    "-Fu../*",          -- Search units working directory brothers
+    "-Fu.",                 -- Working directory
+    "-Fu./*",               -- Search units working directory subdirs
+    "-Fu../*",              -- Search units working directory brothers
+    "-Fu"..fpcCacheDir,     -- Search precompiled units in output dir
+    "-FU"..fpcCacheDir,     -- Temp output dir for .o .ppu
+    "-FE"..fpcCacheDir,     -- Temp output dir for executable (can override FU)
     "-v0bewnh",         -- "b" = Full paths (REQUIRED); "0" = Minimal verbosity
                         -- "e" = Error; "w" = Warning; "n" = Note; "h" = Hint
     "-l-"}              -- Remove version and (C) info

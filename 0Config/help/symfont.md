@@ -2,441 +2,304 @@
 
 ## Accented Latin characters and symbols (from a Spanish Keyboard)
 
-| Á | Ć | É | Ǵ | Í | Ḱ | Ĺ | Ḿ | Ń | Ó | Ṕ | Ŕ | Ś | Ú | Ẃ | Ý | Ź
-| á | ć | é | ǵ | í | ḱ | ĺ | ḿ | ń | ó | ṕ | ŕ | ś | ú | ẃ | ý | ź
-
-| Ä | Ë | Ḧ | Ï | Ö |   | Ü | Ẅ | Ẍ | Ÿ
-| ä | ë | ḧ | ï | ö | ẗ | ü | ẅ | ẍ | ÿ
-
-| À | È | Ì | Ǹ | Ò | Ù | Ẁ | Ỳ 
-| à | è | ì | ǹ | ò | ù | ẁ | ỳ 
-
-| Â | Ĉ | Ê | Ĝ | Ĥ | Î | Ĵ | Ô | Ŝ | Û | Ŵ | Ŷ | Ẑ 
-| â | ĉ | ê | ĝ | ĥ | î | ĵ | ô | ŝ | û | ŵ | ŷ | ẑ 
-
-| Ã | Ẽ | Ĩ | Ñ | Õ | Ũ | Ṽ | Ỹ 
-| ã | ẽ | ĩ | ñ | õ | ũ | ṽ | ỹ 
-
-| Ç | ç
-
-| º | ª | ¡ | ¿ | ¬ | ·
+| ´ | ´ | ¨ | ¨ | ` | ` | ^ | ^ | ~ | ~ |   |   |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Á | á | Ä | ä | À | à | Â | â | Ã | ã |   | ª |
+| Ć | ć |   |   |   |   | Ĉ | ĉ |   |   | Ç | ç |
+| É | é | Ë | ë | È | è | Ê | ê | Ẽ | ẽ | € |   |
+| Ǵ | ǵ |   |   |   |   | Ĝ | ĝ |   |   |   |   |
+|   |   | Ḧ | ḧ |   |   | Ĥ | ĥ |   |   |   |   |
+| Í | í | Ï | ï | Ì | ì | Î | î | Ĩ | ĩ |   |   |
+|   |   |   |   |   |   | Ĵ | ĵ |   |   |   |   |
+| Ḱ | ḱ |   |   |   |   |   |   |   |   |   |   |
+| Ĺ | ĺ |   |   |   |   |   |   |   |   |   |   |
+| Ḿ | ḿ |   |   |   |   |   |   |   |   |   |   |
+| Ń | ń |   |   | Ǹ | ǹ |   |   | Ñ | ñ |   |   |
+| Ó | ó | Ö | ö | Ò | ò | Ô | ô | Õ | õ |   | º |
+| Ṕ | ṕ |   |   |   |   |   |   |   |   |   |   |
+| Ŕ | ŕ |   |   |   |   |   |   |   |   |   |   |
+| Ś | ś |   |   |   |   | Ŝ | ŝ |   |   |   |   |
+|   |   |   | ẗ |   |   |   |   |   |   |   |   |
+| Ú | ú | Ü | ü | Ù | ù | Û | û | Ũ | ũ |   |   |
+|   |   |   |   |   |   |   |   | Ṽ | ṽ |   |   |
+| Ẃ | ẃ | Ẅ | ẅ | Ẁ | ẁ | Ŵ | ŵ |   |   |   |   |
+|   |   | Ẍ | ẍ |   |   |   |   |   |   |   |   |
+| Ý | ý | Ÿ | ÿ | Ỳ | ỳ | Ŷ | ŷ | Ỹ | ỹ |   |   |
+| Ź | ź |   |   |   |   | Ẑ | ẑ |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+| ¡ | ¿ | ¬ | · |   |   |   |   |   |   |   |   |
 
 ## Greek letters
 
-| `Alpha` | Α |    `Beta` | Β |   `Chi` | Χ |   `Delta` | Δ | `Epsilon` | Ε 
-|   `Eta` | Η |   `Gamma` | Γ |  `Iota` | Ι |   `Kappa` | Κ |  `Lambda` | Λ 
-|    (Mu) |   |      (Nu) |   | `Omega` | Ω | (Omicron) |   |     `Phi` | Φ 
-|    `Pi` | Π |     `Psi` | Ψ |   `Rho` | Ρ |   `Sigma` | Σ |     `Tau` | Τ 
-| `Theta` | Θ | `Upsilon` | Υ |    `Xi` | Ξ |    `Zeta` | Ζ 
+| Keyword      | s | Keyword      | s | Keyword      | s | Keyword      | s |
+|:------------:|:-:|:------------:|:-:|:------------:|:-:|:------------:|:-:|
+|      `Alpha` | Α |      `Gamma` | Γ |      `Omega` | Ω |      `Sigma` | Σ |
+|       `Beta` | Β |       `Iota` | Ι |  `upOmicron` | Ο |        `Tau` | Τ |
+|        `Chi` | Χ |      `Kappa` | Κ |        `Phi` | Φ |      `Theta` | Θ |
+|      `Delta` | Δ |     `Lambda` | Λ |         `Pi` | Π |    `Upsilon` | Υ |
+|    `Epsilon` | Ε |       `upMu` | Μ |        `Psi` | Ψ |         `Xi` | Ξ |
+|        `Eta` | Η |       `upNu` | Ν |        `Rho` | Ρ |       `Zeta` | Ζ |
+|              |   |              |   |              |   |              |   |
+|              |   |    `Digamma` | Ϝ |              |   |   `varTheta` | ϴ |
+|              |   |              |   |              |   |              |   |
+|      `alpha` | α |      `gamma` | γ |      `omega` | ω |      `sigma` | σ |
+|       `beta` | β |       `iota` | ι |  `upomicron` | ο |        `tau` | τ |
+|        `chi` | χ |      `kappa` | κ |        `phi` | ϕ |      `theta` | θ |
+|      `delta` | δ |     `lambda` | λ |         `pi` | π |    `upsilon` | υ |
+|    `epsilon` | ϵ |         `mu` | μ |        `psi` | ψ |         `xi` | ξ |
+|        `eta` | η |         `nu` | ν |        `rho` | ρ |       `zeta` | ζ |
+|              |   |              |   |              |   |              |   |
+|  `upvarbeta` | ϐ |   `varkappa` | ϰ |     `varphi` | φ |   `varsigma` | ς |
+|  `upepsilon` | ε |              |   |      `varpi` | ϖ |   `vartheta` | ϑ |
+| `varepsilon` | ε |              |   |     `varrho` | ϱ |   `upstigma` | ϛ |
+|              |   |              |   |              |   |              |   |
+|      `Koppa` | Ϟ |    `upkoppa` | ϟ | `upoldKoppa` | Ϙ | `upoldkoppa` | ϙ |
+
+## Fonts
+
+|    \\    | `bf~` | `sans~` | `bsans~` | `tt~` | `bb` |  \\  | `_` | `^` |
+|:--------:|:-----:|:-------:|:--------:|:-----:|:----:|:----:|:---:|:---:|
+|  `~zero` |   𝟎   |    𝟢    |     𝟬    |   𝟶   |   𝟘  | `~0` |  ₀  |  ⁰  |
+|   `~one` |   𝟏   |    𝟣    |     𝟭    |   𝟷   |   𝟙  | `~1` |  ₁  |  ¹  |
+|   `~two` |   𝟐   |    𝟤    |     𝟮    |   𝟸   |   𝟚  | `~2` |  ₂  |  ²  |
+| `~three` |   𝟑   |    𝟥    |     𝟯    |   𝟹   |   𝟛  | `~3` |  ₃  |  ³  |
+|  `~four` |   𝟒   |    𝟦    |     𝟰    |   𝟺   |   𝟜  | `~4` |  ₄  |  ⁴  |
+|  `~five` |   𝟓   |    𝟧    |     𝟱    |   𝟻   |   𝟝  | `~5` |  ₅  |  ⁵  |
+|   `~six` |   𝟔   |    𝟨    |     𝟲    |   𝟼   |   𝟞  | `~6` |  ₆  |  ⁶  |
+| `~seven` |   𝟕   |    𝟩    |     𝟳    |   𝟽   |   𝟟  | `~7` |  ₇  |  ⁷  |
+| `~eight` |   𝟖   |    𝟪    |     𝟴    |   𝟾   |   𝟠  | `~8` |  ₈  |  ⁸  |
+|  `~nine` |   𝟗   |    𝟫    |     𝟵    |   𝟿   |   𝟡  | `_9` |  ₉  |  ⁹  |
+
+|  \\  | `it` | `bf` | `bi` | `sans` | `isans` | `bsans` | `bisans` | `tt` |
+|:----:|:----:|:----:|:----:|:------:|:-------:|:-------:|:--------:|:----:|
+| `~A` |   𝐴  |   𝐀  |   𝑨  |    𝖠   |    𝘈    |    𝗔    |     𝘼    |   𝙰  |
+| `~B` |   𝐵  |   𝐁  |   𝑩  |    𝖡   |    𝘉    |    𝗕    |     𝘽    |   𝙱  |
+| `~C` |   𝐶  |   𝐂  |   𝑪  |    𝖢   |    𝘊    |    𝗖    |     𝘾    |   𝙲  |
+| `~D` |   𝐷  |   𝐃  |   𝑫  |    𝖣   |    𝘋    |    𝗗    |     𝘿    |   𝙳  |
+| `~E` |   𝐸  |   𝐄  |   𝑬  |    𝖤   |    𝘌    |    𝗘    |     𝙀    |   𝙴  |
+| `~F` |   𝐹  |   𝐅  |   𝑭  |    𝖥   |    𝘍    |    𝗙    |     𝙁    |   𝙵  |
+| `~G` |   𝐺  |   𝐆  |   𝑮  |    𝖦   |    𝘎    |    𝗚    |     𝙂    |   𝙶  |
+| `~H` |   𝐻  |   𝐇  |   𝑯  |    𝖧   |    𝘏    |    𝗛    |     𝙃    |   𝙷  |
+| `~I` |   𝐼  |   𝐈  |   𝑰  |    𝖨   |    𝘐    |    𝗜    |     𝙄    |   𝙸  |
+| `~J` |   𝐽  |   𝐉  |   𝑱  |    𝖩   |    𝘑    |    𝗝    |     𝙅    |   𝙹  |
+| `~K` |   𝐾  |   𝐊  |   𝑲  |    𝖪   |    𝘒    |    𝗞    |     𝙆    |   𝙺  |
+| `~L` |   𝐿  |   𝐋  |   𝑳  |    𝖫   |    𝘓    |    𝗟    |     𝙇    |   𝙻  |
+| `~M` |   𝑀  |   𝐌  |   𝑴  |    𝖬   |    𝘔    |    𝗠    |     𝙈    |   𝙼  |
+| `~N` |   𝑁  |   𝐍  |   𝑵  |    𝖭   |    𝘕    |    𝗡    |     𝙉    |   𝙽  |
+| `~O` |   𝑂  |   𝐎  |   𝑶  |    𝖮   |    𝘖    |    𝗢    |     𝙊    |   𝙾  |
+| `~P` |   𝑃  |   𝐏  |   𝑷  |    𝖯   |    𝘗    |    𝗣    |     𝙋    |   𝙿  |
+| `~Q` |   𝑄  |   𝐐  |   𝑸  |    𝖰   |    𝘘    |    𝗤    |     𝙌    |   𝚀  |
+| `~R` |   𝑅  |   𝐑  |   𝑹  |    𝖱   |    𝘙    |    𝗥    |     𝙍    |   𝚁  |
+| `~S` |   𝑆  |   𝐒  |   𝑺  |    𝖲   |    𝘚    |    𝗦    |     𝙎    |   𝚂  |
+| `~T` |   𝑇  |   𝐓  |   𝑻  |    𝖳   |    𝘛    |    𝗧    |     𝙏    |   𝚃  |
+| `~U` |   𝑈  |   𝐔  |   𝑼  |    𝖴   |    𝘜    |    𝗨    |     𝙐    |   𝚄  |
+| `~V` |   𝑉  |   𝐕  |   𝑽  |    𝖵   |    𝘝    |    𝗩    |     𝙑    |   𝚅  |
+| `~W` |   𝑊  |   𝐖  |   𝑾  |    𝖶   |    𝘞    |    𝗪    |     𝙒    |   𝚆  |
+| `~X` |   𝑋  |   𝐗  |   𝑿  |    𝖷   |    𝘟    |    𝗫    |     𝙓    |   𝚇  |
+| `~Y` |   𝑌  |   𝐘  |   𝒀  |    𝖸   |    𝘠    |    𝗬    |     𝙔    |   𝚈  |
+| `~Z` |   𝑍  |   𝐙  |   𝒁  |    𝖹   |    𝘡    |    𝗭    |     𝙕    |   𝚉  |
+
+|  \\  |  `frak`  | `bfrak` | `scr` | `bscr` | `bb` | `^` |
+|:----:|:--------:|:-------:|:-----:|:------:|:----:|:---:|
+| `~A` |      𝔄   |    𝕬    |   𝒜   |    𝓐   |   𝔸  |  ᴬ  |
+| `~B` |      𝔅   |    𝕭    |   ℬ   |    𝓑   |   𝔹  |  ᴮ  |
+| `~C` |      ℭ   |    𝕮    |   𝒞   |    𝓒   |   ℂ  |     |
+| `~D` |      𝔇   |    𝕯    |   𝒟   |    𝓓   |   𝔻  |  ᴰ  |
+| `~E` |      𝔈   |    𝕰    |   ℰ   |    𝓔   |   𝔼  |  ᴱ  |
+| `~F` |      𝔉   |    𝕱    |   ℱ   |    𝓕   |   𝔽  |     |
+| `~G` |      𝔊   |    𝕲    |   𝒢   |    𝓖   |   𝔾  |  ᴳ  |
+| `~H` |      ℌ   |    𝕳    |   ℋ   |    𝓗   |   ℍ  |  ᴴ  |
+| `~I` | `Im` ℑ   |    𝕴    |   ℐ   |    𝓘   |   𝕀  |  ᴵ  |
+| `~J` |      𝔍   |    𝕵    |   𝒥   |    𝓙   |   𝕁  |  ᴶ  |
+| `~K` |      𝔎   |    𝕶    |   𝒦   |    𝓚   |   𝕂  |  ᴷ  |
+| `~L` |      𝔏   |    𝕷    |   ℒ   |    𝓛   |   𝕃  |  ᴸ  |
+| `~M` |      𝔐   |    𝕸    |   ℳ   |    𝓜   |   𝕄  |  ᴹ  |
+| `~N` |      𝔑   |    𝕹    |   𝒩   |    𝓝   |   ℕ  |  ᴺ  |
+| `~O` |      𝔒   |    𝕺    |   𝒪   |    𝓞   |   𝕆  |  ᴼ  |
+| `~P` |      𝔓   |    𝕻    |   𝒫   |    𝓟   |   ℙ  |  ᴾ  |
+| `~Q` |      𝔔   |    𝕼    |   𝒬   |    𝓠   |   ℚ  |     |
+| `~R` | `Re` ℜ   |    𝕽    |   ℛ   |    𝓡   |   ℝ  |  ᴿ  |
+| `~S` |      𝔖   |    𝕾    |   𝒮   |    𝓢   |   𝕊  |     |
+| `~T` |      𝔗   |    𝕿    |   𝒯   |    𝓣   |   𝕋  |  ᵀ  |
+| `~U` |      𝔘   |    𝖀    |   𝒰   |    𝓤   |   𝕌  |  ᵁ  |
+| `~V` |      𝔙   |    𝖁    |   𝒱   |    𝓥   |   𝕍  |  ⱽ  |
+| `~W` |      𝔚   |    𝖂    |   𝒲   |    𝓦   |   𝕎  |  ᵂ  |
+| `~X` |      𝔛   |    𝖃    |   𝒳   |    𝓧   |   𝕏  |     |
+| `~Y` |      𝔜   |    𝖄    |   𝒴   |    𝓨   |   𝕐  |     |
+| `~Z` |      ℨ   |    𝖅    |   𝒵   |    𝓩   |   ℤ  |     |
+
+|        |   |
+|:------:|:-:|
+| `bbiD` | ⅅ |
+
 
-| `upMu` | Μ | `upNu` | Ν | `upOmicron` | Ο 
-
-| `alpha` | α |    `beta` | β |   `chi` | χ |   `delta` | δ | `epsilon` | ϵ 
-|   `eta` | η |   `gamma` | γ |  `iota` | ι |   `kappa` | κ |  `lambda` | λ 
-|    `mu` | μ |      (nu) |   | `omega` | ω | (omicron) |   |     `phi` | ϕ 
-|    `pi` | π |     `psi` | ψ |   `rho` | ρ |   `sigma` | σ |     `tau` | τ 
-| `theta` | θ | `upsilon` | υ |    `xi` | ξ |    `zeta` | ζ 
-
-| `upomicron` | ο 
-
-|      `upand` | ⅋ | `upepsilon` | ε | `upkoppa` | ϟ | `upoldKoppa` | Ϙ 
-| `upoldkoppa` | ϙ |  `upstigma` | ϛ 
-
-| `Digamma` | Ϝ 
-
-| `varTheta` | ϴ 
-
-| `varepsilon` | ε | `varkappa` | ϰ |   `varphi` | φ | `varpi` | ϖ 
-|     `varrho` | ϱ | `varsigma` | ς | `vartheta` | ϑ 
-
-| `upvarbeta` | ϐ 
-
-## Turned letters
-
-| `trna` | ɐ | `trnh` | ɥ | `turnk` | ʞ | `trnm` | ɯ | `trnr` | ɹ 
-| `trnt` | ʇ | `trny` | ʎ 
-
-| `trnsa` | ɒ | `trnrl` | ɺ | `trnmlr` | ɰ 
-
-| `turnediota` | ℩ 
-
-## Font: Bolded
-
-| `bfzero` | 𝟎 | `bfone` | 𝟏 |   `bftwo` | 𝟐 | `bfthree` | 𝟑 | `bffour` | 𝟒 
-| `bffive` | 𝟓 | `bfsix` | 𝟔 | `bfseven` | 𝟕 | `bfeight` | 𝟖 | `bfnine` | 𝟗 
-
-| `bfA` | 𝐀 | `bfB` | 𝐁 | `bfC` | 𝐂 | `bfD` | 𝐃 | `bfE` | 𝐄 | `bfF` | 𝐅 
-| `bfG` | 𝐆 | `bfH` | 𝐇 | `bfI` | 𝐈 | `bfJ` | 𝐉 | `bfK` | 𝐊 | `bfL` | 𝐋 
-| `bfM` | 𝐌 | `bfN` | 𝐍 | `bfO` | 𝐎 | `bfP` | 𝐏 | `bfQ` | 𝐐 | `bfR` | 𝐑 
-| `bfS` | 𝐒 | `bfT` | 𝐓 | `bfU` | 𝐔 | `bfV` | 𝐕 | `bfW` | 𝐖 | `bfX` | 𝐗 
-| `bfY` | 𝐘 | `bfZ` | 𝐙 
-
-| `bfa` | 𝐚 | `bfb` | 𝐛 | `bfc` | 𝐜 | `bfd` | 𝐝 | `bfe` | 𝐞 | `bff` | 𝐟 
-| `bfg` | 𝐠 | `bfh` | 𝐡 | `bfi` | 𝐢 | `bfj` | 𝐣 | `bfk` | 𝐤 | `bfl` | 𝐥 
-| `bfm` | 𝐦 | `bfn` | 𝐧 | `bfo` | 𝐨 | `bfp` | 𝐩 | `bfq` | 𝐪 | `bfr` | 𝐫 
-| `bfs` | 𝐬 | `bft` | 𝐭 | `bfu` | 𝐮 | `bfv` | 𝐯 | `bfw` | 𝐰 | `bfx` | 𝐱 
-| `bfy` | 𝐲 | `bfz` | 𝐳 
-
-|   `bfAlpha` | 𝚨 |    `bfBeta` | 𝚩 |   `bfChi` | 𝚾 | `bfDelta` | 𝚫 
-| `bfEpsilon` | 𝚬 |     `bfEta` | 𝚮 | `bfGamma` | 𝚪 |  `bfIota` | 𝚰 
-|   `bfKappa` | 𝚱 |  `bfLambda` | 𝚲 |    `bfMu` | 𝚳 |    `bfNu` | 𝚴 
-|   `bfOmega` | 𝛀 | `bfOmicron` | 𝚶 |   `bfPhi` | 𝚽 |    `bfPi` | 𝚷 
-|     `bfPsi` | 𝚿 |     `bfRho` | 𝚸 | `bfSigma` | 𝚺 |   `bfTau` | 𝚻 
-|   `bfTheta` | 𝚯 | `bfUpsilon` | 𝚼 |    `bfXi` | 𝚵 |  `bfZeta` | 𝚭 
-
-|   `bfalpha` | 𝛂 |    `bfbeta` | 𝛃 |   `bfchi` | 𝛘 | `bfdelta` | 𝛅 
-| `bfepsilon` | 𝛆 |     `bfeta` | 𝛈 | `bfgamma` | 𝛄 |  `bfiota` | 𝛊 
-|   `bfkappa` | 𝛋 |  `bflambda` | 𝛌 |    `bfmu` | 𝛍 |    `bfnu` | 𝛎 
-|   `bfomega` | 𝛚 | `bfomicron` | 𝛐 |   `bfphi` | 𝛟 |    `bfpi` | 𝛑 
-|     `bfpsi` | 𝛙 |     `bfrho` | 𝛒 | `bfsigma` | 𝛔 |   `bftau` | 𝛕 
-|   `bftheta` | 𝛉 | `bfupsilon` | 𝛖 |    `bfxi` | 𝛏 |  `bfzeta` | 𝛇 
-
-| `bfDigamma` | 𝟊 
-
-| `bfdigamma` | 𝟋 | `bfnabla` | 𝛁 | `bfpartial` | 𝛛 
-
-| `bfvarTheta` | 𝚹 
-
-| `bfvarepsilon` | 𝛜 | `bfvarkappa` | 𝛞 |   `bfvarphi` | 𝛗 | `bfvarpi` | 𝛡 
-|     `bfvarrho` | 𝛠 | `bfvarsigma` | 𝛓 | `bfvartheta` | 𝛝 
-
-## Font: Italic
-
-| `itA` | 𝐴 | `itB` | 𝐵 | `itC` | 𝐶 | `itD` | 𝐷 | `itE` | 𝐸 | `itF` | 𝐹 
-| `itG` | 𝐺 | `itH` | 𝐻 | `itI` | 𝐼 | `itJ` | 𝐽 | `itK` | 𝐾 | `itL` | 𝐿 
-| `itM` | 𝑀 | `itN` | 𝑁 | `itO` | 𝑂 | `itP` | 𝑃 | `itQ` | 𝑄 | `itR` | 𝑅 
-| `itS` | 𝑆 | `itT` | 𝑇 | `itU` | 𝑈 | `itV` | 𝑉 | `itW` | 𝑊 | `itX` | 𝑋 
-| `itY` | 𝑌 | `itZ` | 𝑍 
-
-| `ita` | 𝑎 | `itb` | 𝑏 | `itc` | 𝑐 | `itd` | 𝑑 | `ite` | 𝑒 | `itf` | 𝑓 
-| `itg` | 𝑔 |       |   | `iti` | 𝑖 | `itj` | 𝑗 | `itk` | 𝑘 | `itl` | 𝑙 
-| `itm` | 𝑚 | `itn` | 𝑛 | `ito` | 𝑜 | `itp` | 𝑝 | `itq` | 𝑞 | `itr` | 𝑟 
-| `its` | 𝑠 | `itt` | 𝑡 | `itu` | 𝑢 | `itv` | 𝑣 | `itw` | 𝑤 | `itx` | 𝑥 
-| `ity` | 𝑦 | `itz` | 𝑧 
-
-| `itimath` | 𝚤 | `itjmath` | 𝚥 
-
-|   `itAlpha` | 𝛢 |    `itBeta` | 𝛣 |   `itChi` | 𝛸 | `itDelta` | 𝛥 
-| `itEpsilon` | 𝛦 |     `itEta` | 𝛨 | `itGamma` | 𝛤 |  `itIota` | 𝛪 
-|   `itKappa` | 𝛫 |  `itLambda` | 𝛬 |    `itMu` | 𝛭 |    `itNu` | 𝛮 
-|   `itOmega` | 𝛺 | `itOmicron` | 𝛰 |   `itPhi` | 𝛷 |    `itPi` | 𝛱 
-|     `itPsi` | 𝛹 |     `itRho` | 𝛲 | `itSigma` | 𝛴 |   `itTau` | 𝛵 
-|   `itTheta` | 𝛩 | `itUpsilon` | 𝛶 |    `itXi` | 𝛯 |  `itZeta` | 𝛧 
-
-|   `italpha` | 𝛼 |    `itbeta` | 𝛽 |   `itchi` | 𝜒 | `itdelta` | 𝛿 
-| `itepsilon` | 𝜀 |     `iteta` | 𝜂 | `itgamma` | 𝛾 |  `itiota` | 𝜄 
-|   `itkappa` | 𝜅 |  `itlambda` | 𝜆 |    `itmu` | 𝜇 |    `itnu` | 𝜈 
-|   `itomega` | 𝜔 | `itomicron` | 𝜊 |   `itphi` | 𝜑 |    `itpi` | 𝜋 
-|     `itpsi` | 𝜓 |     `itrho` | 𝜌 | `itsigma` | 𝜎 |   `ittau` | 𝜏 
-|   `ittheta` | 𝜃 | `itupsilon` | 𝜐 |    `itxi` | 𝜉 |  `itzeta` | 𝜁 
-
-| `itnabla` | 𝛻 | `itpartial` | 𝜕 
-
-| `itvarTheta` | 𝛳 
-
-| `itvarepsilon` | 𝜖 | `itvarkappa` | 𝜘 |   `itvarphi` | 𝜙 | `itvarpi` | 𝜛 
-|     `itvarrho` | 𝜚 | `itvarsigma` | 𝜍 | `itvartheta` | 𝜗 
-
-## Font: Bolded Italic
-
-| `biA` | 𝑨 | `biB` | 𝑩 | `biC` | 𝑪 | `biD` | 𝑫 | `biE` | 𝑬 | `biF` | 𝑭 
-| `biG` | 𝑮 | `biH` | 𝑯 | `biI` | 𝑰 | `biJ` | 𝑱 | `biK` | 𝑲 | `biL` | 𝑳 
-| `biM` | 𝑴 | `biN` | 𝑵 | `biO` | 𝑶 | `biP` | 𝑷 | `biQ` | 𝑸 | `biR` | 𝑹 
-| `biS` | 𝑺 | `biT` | 𝑻 | `biU` | 𝑼 | `biV` | 𝑽 | `biW` | 𝑾 | `biX` | 𝑿 
-| `biY` | 𝒀 | `biZ` | 𝒁 
-
-| `bia` | 𝒂 | `bib` | 𝒃 | `bic` | 𝒄 | `bid` | 𝒅 | `bie` | 𝒆 | `bif` | 𝒇 
-| `big` | 𝒈 | `bih` | 𝒉 | `bii` | 𝒊 | `bij` | 𝒋 | `bik` | 𝒌 | `bil` | 𝒍 
-| `bim` | 𝒎 | `bin` | 𝒏 | `bio` | 𝒐 | `bip` | 𝒑 | `biq` | 𝒒 | `bir` | 𝒓 
-| `bis` | 𝒔 | `bit` | 𝒕 | `biu` | 𝒖 | `biv` | 𝒗 | `biw` | 𝒘 | `bix` | 𝒙 
-| `biy` | 𝒚 | `biz` | 𝒛 
-
-|   `biAlpha` | 𝜜 |    `biBeta` | 𝜝 |   `biChi` | 𝜲 | `biDelta` | 𝜟 
-| `biEpsilon` | 𝜠 |     `biEta` | 𝜢 | `biGamma` | 𝜞 |  `biIota` | 𝜤 
-|   `biKappa` | 𝜥 |  `biLambda` | 𝜦 |    `biMu` | 𝜧 |    `biNu` | 𝜨 
-|   `biOmega` | 𝜴 | `biOmicron` | 𝜪 |   `biPhi` | 𝜱 |    `biPi` | 𝜫 
-|     `biPsi` | 𝜳 |     `biRho` | 𝜬 | `biSigma` | 𝜮 |   `biTau` | 𝜯 
-|   `biTheta` | 𝜣 | `biUpsilon` | 𝜰 |    `biXi` | 𝜩 |  `biZeta` | 𝜡 
-
-|   `bialpha` | 𝜶 |    `bibeta` | 𝜷 |   `bichi` | 𝝌 | `bidelta` | 𝜹 
-| `biepsilon` | 𝜺 |     `bieta` | 𝜼 | `bigamma` | 𝜸 |  `biiota` | 𝜾 
-|   `bikappa` | 𝜿 |  `bilambda` | 𝝀 |    `bimu` | 𝝁 |    `binu` | 𝝂 
-|   `biomega` | 𝝎 | `biomicron` | 𝝄 |   `biphi` | 𝝋 |    `bipi` | 𝝅 
-|     `bipsi` | 𝝍 |     `birho` | 𝝆 | `bisigma` | 𝝈 |   `bitau` | 𝝉 
-|   `bitheta` | 𝜽 | `biupsilon` | 𝝊 |    `bixi` | 𝝃 |  `bizeta` | 𝜻 
-
-| `binabla` | 𝜵 | `bipartial` | 𝝏 
-
-| `bivarTheta` | 𝜭 | `bivarepsilon` | 𝝐 | `bivarkappa` | 𝝒 |   `bivarphi` | 𝝓 
-|    `bivarpi` | 𝝕 |     `bivarrho` | 𝝔 | `bivarsigma` | 𝝇 | `bivartheta` | 𝝑 
-
-## Font: Bolded Border
-
-| `bbzero` | 𝟘 | `bbone` | 𝟙 |   `bbtwo` | 𝟚 | `bbthree` | 𝟛 | `bbfour` | 𝟜 
-| `bbfive` | 𝟝 | `bbsix` | 𝟞 | `bbseven` | 𝟟 | `bbeight` | 𝟠 | `bbnine` | 𝟡 
-
-| `bbA` | 𝔸 | `bbB` | 𝔹 | `bbC` | ℂ | `bbD` | 𝔻 | `bbE` | 𝔼 | `bbF` | 𝔽 
-| `bbG` | 𝔾 | `bbH` | ℍ | `bbI` | 𝕀 | `bbJ` | 𝕁 | `bbK` | 𝕂 | `bbL` | 𝕃 
-| `bbM` | 𝕄 | `bbN` | ℕ | `bbO` | 𝕆 | `bbP` | ℙ | `bbQ` | ℚ | `bbR` | ℝ 
-| `bbS` | 𝕊 | `bbT` | 𝕋 | `bbU` | 𝕌 | `bbV` | 𝕍 | `bbW` | 𝕎 | `bbX` | 𝕏 
-| `bbY` | 𝕐 | `bbZ` | ℤ 
-
-| `bba` | 𝕒 | `bbb` | 𝕓 | `bbc` | 𝕔 | `bbd` | 𝕕 | `bbe` | 𝕖 | `bbf` | 𝕗 
-| `bbg` | 𝕘 | `bbh` | 𝕙 | `bbi` | 𝕚 | `bbj` | 𝕛 | `bbk` | 𝕜 | `bbl` | 𝕝 
-| `bbm` | 𝕞 | `bbn` | 𝕟 | `bbo` | 𝕠 | `bbp` | 𝕡 | `bbq` | 𝕢 | `bbr` | 𝕣 
-| `bbs` | 𝕤 | `bbt` | 𝕥 | `bbu` | 𝕦 | `bbv` | 𝕧 | `bbw` | 𝕨 | `bbx` | 𝕩 
-| `bby` | 𝕪 | `bbz` | 𝕫 
-
-| `bbGamma` | ℾ | `bbPi` | ℿ 
-
-| `bbgamma` | ℽ | `bbpi` | ℼ 
-
-| `bbsemi` | ⨟ | `bbsum` | ⅀ 
-
-## Font: Bolded Border Italic
-
-| `bbiD` | ⅅ 
-
-| `bbid` | ⅆ | `bbie` | ⅇ | `bbii` | ⅈ | `bbij` | ⅉ 
-
-## Font: Gotic
-
-| `frakA` | 𝔄 | `frakB` | 𝔅 | `frakC` | ℭ | `frakD` | 𝔇 | `frakE` | 𝔈 
-| `frakF` | 𝔉 | `frakG` | 𝔊 | `frakH` | ℌ |         |   | `frakJ` | 𝔍 
-| `frakK` | 𝔎 | `frakL` | 𝔏 | `frakM` | 𝔐 | `frakN` | 𝔑 | `frakO` | 𝔒 
-| `frakP` | 𝔓 | `frakQ` | 𝔔 |         |   | `frakS` | 𝔖 | `frakT` | 𝔗 
-| `frakU` | 𝔘 | `frakV` | 𝔙 | `frakW` | 𝔚 | `frakX` | 𝔛 | `frakY` | 𝔜 
-| `frakZ` | ℨ 
-
-| `fraka` | 𝔞 | `frakb` | 𝔟 | `frakc` | 𝔠 | `frakd` | 𝔡 | `frake` | 𝔢 
-| `frakf` | 𝔣 | `frakg` | 𝔤 | `frakh` | 𝔥 | `fraki` | 𝔦 | `frakj` | 𝔧 
-| `frakk` | 𝔨 | `frakl` | 𝔩 | `frakm` | 𝔪 | `frakn` | 𝔫 | `frako` | 𝔬 
-| `frakp` | 𝔭 | `frakq` | 𝔮 | `frakr` | 𝔯 | `fraks` | 𝔰 | `frakt` | 𝔱 
-| `fraku` | 𝔲 | `frakv` | 𝔳 | `frakw` | 𝔴 | `frakx` | 𝔵 | `fraky` | 𝔶 
-| `frakz` | 𝔷 
-
-## Font: Gotic Bold
-
-| `bfrakA` | 𝕬 | `bfrakB` | 𝕭 | `bfrakC` | 𝕮 | `bfrakD` | 𝕯 | `bfrakE` | 𝕰 
-| `bfrakF` | 𝕱 | `bfrakG` | 𝕲 | `bfrakH` | 𝕳 | `bfrakI` | 𝕴 | `bfrakJ` | 𝕵 
-| `bfrakK` | 𝕶 | `bfrakL` | 𝕷 | `bfrakM` | 𝕸 | `bfrakN` | 𝕹 | `bfrakO` | 𝕺 
-| `bfrakP` | 𝕻 | `bfrakQ` | 𝕼 | `bfrakR` | 𝕽 | `bfrakS` | 𝕾 | `bfrakT` | 𝕿 
-| `bfrakU` | 𝖀 | `bfrakV` | 𝖁 | `bfrakW` | 𝖂 | `bfrakX` | 𝖃 | `bfrakY` | 𝖄 
-| `bfrakZ` | 𝖅 
-
-| `bfraka` | 𝖆 | `bfrakb` | 𝖇 | `bfrakc` | 𝖈 | `bfrakd` | 𝖉 | `bfrake` | 𝖊 
-| `bfrakf` | 𝖋 | `bfrakg` | 𝖌 | `bfrakh` | 𝖍 | `bfraki` | 𝖎 | `bfrakj` | 𝖏 
-| `bfrakk` | 𝖐 | `bfrakl` | 𝖑 | `bfrakm` | 𝖒 | `bfrakn` | 𝖓 | `bfrako` | 𝖔 
-| `bfrakp` | 𝖕 | `bfrakq` | 𝖖 | `bfrakr` | 𝖗 | `bfraks` | 𝖘 | `bfrakt` | 𝖙 
-| `bfraku` | 𝖚 | `bfrakv` | 𝖛 | `bfrakw` | 𝖜 | `bfrakx` | 𝖝 | `bfraky` | 𝖞 
-| `bfrakz` | 𝖟 
-
-## Font: Sans
-
-|  `sanszero` | 𝟢 |  `sansone` | 𝟣 | `sanstwo` | 𝟤 | `sansthree` | 𝟥 
-|  `sansfour` | 𝟦 | `sansfive` | 𝟧 | `sanssix` | 𝟨 | `sansseven` | 𝟩 
-| `sanseight` | 𝟪 | `sansnine` | 𝟫 
-
-| `sansA` | 𝖠 | `sansB` | 𝖡 | `sansC` | 𝖢 | `sansD` | 𝖣 | `sansE` | 𝖤 
-| `sansF` | 𝖥 | `sansG` | 𝖦 | `sansH` | 𝖧 | `sansI` | 𝖨 | `sansJ` | 𝖩 
-| `sansK` | 𝖪 | `sansL` | 𝖫 | `sansM` | 𝖬 | `sansN` | 𝖭 | `sansO` | 𝖮 
-| `sansP` | 𝖯 | `sansQ` | 𝖰 | `sansR` | 𝖱 | `sansS` | 𝖲 | `sansT` | 𝖳 
-| `sansU` | 𝖴 | `sansV` | 𝖵 | `sansW` | 𝖶 | `sansX` | 𝖷 | `sansY` | 𝖸 
-| `sansZ` | 𝖹 
-
-| `sansa` | 𝖺 | `sansb` | 𝖻 | `sansc` | 𝖼 | `sansd` | 𝖽 | `sanse` | 𝖾 
-| `sansf` | 𝖿 | `sansg` | 𝗀 | `sansh` | 𝗁 | `sansi` | 𝗂 | `sansj` | 𝗃 
-| `sansk` | 𝗄 | `sansl` | 𝗅 | `sansm` | 𝗆 | `sansn` | 𝗇 | `sanso` | 𝗈 
-| `sansp` | 𝗉 | `sansq` | 𝗊 | `sansr` | 𝗋 | `sanss` | 𝗌 | `sanst` | 𝗍 
-| `sansu` | 𝗎 | `sansv` | 𝗏 | `sansw` | 𝗐 | `sansx` | 𝗑 | `sansy` | 𝗒 
-| `sansz` | 𝗓 
-
-| `sansLmirrored` | ⅃ | `sansLturned` | ⅂ 
-
-## Font: Sans Bold
-
-|  `bsanszero` | 𝟬 |  `bsansone` | 𝟭 | `bsanstwo` | 𝟮 | `bsansthree` | 𝟯 
-|  `bsansfour` | 𝟰 | `bsansfive` | 𝟱 | `bsanssix` | 𝟲 | `bsansseven` | 𝟳 
-| `bsanseight` | 𝟴 | `bsansnine` | 𝟵 
-
-| `bsansA` | 𝗔 | `bsansB` | 𝗕 | `bsansC` | 𝗖 | `bsansD` | 𝗗 | `bsansE` | 𝗘 
-| `bsansF` | 𝗙 | `bsansG` | 𝗚 | `bsansH` | 𝗛 | `bsansI` | 𝗜 | `bsansJ` | 𝗝 
-| `bsansK` | 𝗞 | `bsansL` | 𝗟 | `bsansM` | 𝗠 | `bsansN` | 𝗡 | `bsansO` | 𝗢 
-| `bsansP` | 𝗣 | `bsansQ` | 𝗤 | `bsansR` | 𝗥 | `bsansS` | 𝗦 | `bsansT` | 𝗧 
-| `bsansU` | 𝗨 | `bsansV` | 𝗩 | `bsansW` | 𝗪 | `bsansX` | 𝗫 | `bsansY` | 𝗬 
-| `bsansZ` | 𝗭 
-
-| `bsansa` | 𝗮 | `bsansb` | 𝗯 | `bsansc` | 𝗰 | `bsansd` | 𝗱 | `bsanse` | 𝗲 
-| `bsansf` | 𝗳 | `bsansg` | 𝗴 | `bsansh` | 𝗵 | `bsansi` | 𝗶 | `bsansj` | 𝗷 
-| `bsansk` | 𝗸 | `bsansl` | 𝗹 | `bsansm` | 𝗺 | `bsansn` | 𝗻 | `bsanso` | 𝗼 
-| `bsansp` | 𝗽 | `bsansq` | 𝗾 | `bsansr` | 𝗿 | `bsanss` | 𝘀 | `bsanst` | 𝘁 
-| `bsansu` | 𝘂 | `bsansv` | 𝘃 | `bsansw` | 𝘄 | `bsansx` | 𝘅 | `bsansy` | 𝘆 
-| `bsansz` | 𝘇 
-
-|   `bsansAlpha` | 𝝖 |    `bsansBeta` | 𝝗 |   `bsansChi` | 𝝬 
-|   `bsansDelta` | 𝝙 | `bsansEpsilon` | 𝝚 |   `bsansEta` | 𝝜 
-|   `bsansGamma` | 𝝘 |    `bsansIota` | 𝝞 | `bsansKappa` | 𝝟 
-|  `bsansLambda` | 𝝠 |      `bsansMu` | 𝝡 |    `bsansNu` | 𝝢 
-|   `bsansOmega` | 𝝮 | `bsansOmicron` | 𝝤 |   `bsansPhi` | 𝝫 
-|      `bsansPi` | 𝝥 |     `bsansPsi` | 𝝭 |   `bsansRho` | 𝝦 
-|   `bsansSigma` | 𝝨 |     `bsansTau` | 𝝩 | `bsansTheta` | 𝝝 
-| `bsansUpsilon` | 𝝪 |      `bsansXi` | 𝝣 |  `bsansZeta` | 𝝛 
-
-|   `bsansalpha` | 𝝰 |    `bsansbeta` | 𝝱 |   `bsanschi` | 𝞆 
-|   `bsansdelta` | 𝝳 | `bsansepsilon` | 𝝴 |   `bsanseta` | 𝝶 
-|   `bsansgamma` | 𝝲 |    `bsansiota` | 𝝸 | `bsanskappa` | 𝝹 
-|  `bsanslambda` | 𝝺 |      `bsansmu` | 𝝻 |    `bsansnu` | 𝝼 
-|   `bsansomega` | 𝞈 | `bsansomicron` | 𝝾 |   `bsansphi` | 𝞅 
-|      `bsanspi` | 𝝿 |     `bsanspsi` | 𝞇 |   `bsansrho` | 𝞀 
-|   `bsanssigma` | 𝞂 |     `bsanstau` | 𝞃 | `bsanstheta` | 𝝷 
-| `bsansupsilon` | 𝞄 |      `bsansxi` | 𝝽 |  `bsanszeta` | 𝝵 
-
-| `bsansnabla` | 𝝯 | `bsanspartial` | 𝞉 
-
-| `bsansvarTheta` | 𝝧 
-
-| `bsansvarepsilon` | 𝞊 | `bsansvarkappa` | 𝞌 |   `bsansvarphi` | 𝞍 
-|      `bsansvarpi` | 𝞏 |   `bsansvarrho` | 𝞎 | `bsansvarsigma` | 𝞁 
-|   `bsansvartheta` | 𝞋 
-
-## Font: Script
-
-| `scrA` | 𝒜 | `scrB` | ℬ | `scrC` | 𝒞 | `scrD` | 𝒟 | `scrE` | ℰ | `scrF` | ℱ 
-| `scrG` | 𝒢 | `scrH` | ℋ | `scrI` | ℐ | `scrJ` | 𝒥 | `scrK` | 𝒦 | `scrL` | ℒ 
-| `scrM` | ℳ | `scrN` | 𝒩 | `scrO` | 𝒪 | `scrP` | 𝒫 | `scrQ` | 𝒬 | `scrR` | ℛ 
-| `scrS` | 𝒮 | `scrT` | 𝒯 | `scrU` | 𝒰 | `scrV` | 𝒱 | `scrW` | 𝒲 | `scrX` | 𝒳 
-| `scrY` | 𝒴 | `scrZ` | 𝒵 
-
-| `scra` | 𝒶 | `scrb` | 𝒷 | `scrc` | 𝒸 | `scrd` | 𝒹 | `scre` | ℯ | `scrf` | 𝒻 
-| `scrg` | ℊ | `scrh` | 𝒽 | `scri` | 𝒾 | `scrj` | 𝒿 | `scrk` | 𝓀 | `scrl` | 𝓁 
-| `scrm` | 𝓂 | `scrn` | 𝓃 | `scro` | ℴ | `scrp` | 𝓅 | `scrq` | 𝓆 | `scrr` | 𝓇 
-| `scrs` | 𝓈 | `scrt` | 𝓉 | `scru` | 𝓊 | `scrv` | 𝓋 | `scrw` | 𝓌 | `scrx` | 𝓍 
-| `scry` | 𝓎 | `scrz` | 𝓏 
-
-## Font: Script Bold
-
-| `bscrA` | 𝓐 | `bscrB` | 𝓑 | `bscrC` | 𝓒 | `bscrD` | 𝓓 | `bscrE` | 𝓔 
-| `bscrF` | 𝓕 | `bscrG` | 𝓖 | `bscrH` | 𝓗 | `bscrI` | 𝓘 | `bscrJ` | 𝓙 
-| `bscrK` | 𝓚 | `bscrL` | 𝓛 | `bscrM` | 𝓜 | `bscrN` | 𝓝 | `bscrO` | 𝓞 
-| `bscrP` | 𝓟 | `bscrQ` | 𝓠 | `bscrR` | 𝓡 | `bscrS` | 𝓢 | `bscrT` | 𝓣 
-| `bscrU` | 𝓤 | `bscrV` | 𝓥 | `bscrW` | 𝓦 | `bscrX` | 𝓧 | `bscrY` | 𝓨 
-| `bscrZ` | 𝓩 
-
-| `bscra` | 𝓪 | `bscrb` | 𝓫 | `bscrc` | 𝓬 | `bscrd` | 𝓭 | `bscre` | 𝓮 
-| `bscrf` | 𝓯 | `bscrg` | 𝓰 | `bscrh` | 𝓱 | `bscri` | 𝓲 | `bscrj` | 𝓳 
-| `bscrk` | 𝓴 | `bscrl` | 𝓵 | `bscrm` | 𝓶 | `bscrn` | 𝓷 | `bscro` | 𝓸 
-| `bscrp` | 𝓹 | `bscrq` | 𝓺 | `bscrr` | 𝓻 | `bscrs` | 𝓼 | `bscrt` | 𝓽 
-| `bscru` | 𝓾 | `bscrv` | 𝓿 | `bscrw` | 𝔀 | `bscrx` | 𝔁 | `bscry` | 𝔂 
-| `bscrz` | 𝔃 
-
-## Font: Sans Italic
-
-| `isansA` | 𝘈 | `isansB` | 𝘉 | `isansC` | 𝘊 | `isansD` | 𝘋 | `isansE` | 𝘌 
-| `isansF` | 𝘍 | `isansG` | 𝘎 | `isansH` | 𝘏 | `isansI` | 𝘐 | `isansJ` | 𝘑 
-| `isansK` | 𝘒 | `isansL` | 𝘓 | `isansM` | 𝘔 | `isansN` | 𝘕 | `isansO` | 𝘖 
-| `isansP` | 𝘗 | `isansQ` | 𝘘 | `isansR` | 𝘙 | `isansS` | 𝘚 | `isansT` | 𝘛 
-| `isansU` | 𝘜 | `isansV` | 𝘝 | `isansW` | 𝘞 | `isansX` | 𝘟 | `isansY` | 𝘠 
-| `isansZ` | 𝘡 
-
-| `isansa` | 𝘢 | `isansb` | 𝘣 | `isansc` | 𝘤 | `isansd` | 𝘥 | `isanse` | 𝘦 
-| `isansf` | 𝘧 | `isansg` | 𝘨 | `isansh` | 𝘩 | `isansi` | 𝘪 | `isansj` | 𝘫 
-| `isansk` | 𝘬 | `isansl` | 𝘭 | `isansm` | 𝘮 | `isansn` | 𝘯 | `isanso` | 𝘰 
-| `isansp` | 𝘱 | `isansq` | 𝘲 | `isansr` | 𝘳 | `isanss` | 𝘴 | `isanst` | 𝘵 
-| `isansu` | 𝘶 | `isansv` | 𝘷 | `isansw` | 𝘸 | `isansx` | 𝘹 | `isansy` | 𝘺 
-| `isansz` | 𝘻 
-
-## Font: Sans Bold Italic
-
-| `bisansA` | 𝘼 | `bisansB` | 𝘽 | `bisansC` | 𝘾 | `bisansD` | 𝘿 | `bisansE` | 𝙀 
-| `bisansF` | 𝙁 | `bisansG` | 𝙂 | `bisansH` | 𝙃 | `bisansI` | 𝙄 | `bisansJ` | 𝙅 
-| `bisansK` | 𝙆 | `bisansL` | 𝙇 | `bisansM` | 𝙈 | `bisansN` | 𝙉 | `bisansO` | 𝙊 
-| `bisansP` | 𝙋 | `bisansQ` | 𝙌 | `bisansR` | 𝙍 | `bisansS` | 𝙎 | `bisansT` | 𝙏 
-| `bisansU` | 𝙐 | `bisansV` | 𝙑 | `bisansW` | 𝙒 | `bisansX` | 𝙓 | `bisansY` | 𝙔 
-| `bisansZ` | 𝙕 
-
-| `bisansa` | 𝙖 | `bisansb` | 𝙗 | `bisansc` | 𝙘 | `bisansd` | 𝙙 | `bisanse` | 𝙚 
-| `bisansf` | 𝙛 | `bisansg` | 𝙜 | `bisansh` | 𝙝 | `bisansi` | 𝙞 | `bisansj` | 𝙟 
-| `bisansk` | 𝙠 | `bisansl` | 𝙡 | `bisansm` | 𝙢 | `bisansn` | 𝙣 | `bisanso` | 𝙤 
-| `bisansp` | 𝙥 | `bisansq` | 𝙦 | `bisansr` | 𝙧 | `bisanss` | 𝙨 | `bisanst` | 𝙩 
-| `bisansu` | 𝙪 | `bisansv` | 𝙫 | `bisansw` | 𝙬 | `bisansx` | 𝙭 | `bisansy` | 𝙮 
-| `bisansz` | 𝙯 
-
-|   `bisansAlpha` | 𝞐 |    `bisansBeta` | 𝞑 |   `bisansChi` | 𝞦 
-|   `bisansDelta` | 𝞓 | `bisansEpsilon` | 𝞔 |   `bisansEta` | 𝞖 
-|   `bisansGamma` | 𝞒 |    `bisansIota` | 𝞘 | `bisansKappa` | 𝞙 
-|  `bisansLambda` | 𝞚 |      `bisansMu` | 𝞛 |    `bisansNu` | 𝞜 
-|   `bisansOmega` | 𝞨 | `bisansOmicron` | 𝞞 |   `bisansPhi` | 𝞥 
-|      `bisansPi` | 𝞟 |     `bisansPsi` | 𝞧 |   `bisansRho` | 𝞠 
-|   `bisansSigma` | 𝞢 |     `bisansTau` | 𝞣 | `bisansTheta` | 𝞗 
-| `bisansUpsilon` | 𝞤 |      `bisansXi` | 𝞝 |  `bisansZeta` | 𝞕 
-
-|   `bisansalpha` | 𝞪 |    `bisansbeta` | 𝞫 |   `bisanschi` | 𝟀 
-|   `bisansdelta` | 𝞭 | `bisansepsilon` | 𝞮 |   `bisanseta` | 𝞰 
-|   `bisansgamma` | 𝞬 |    `bisansiota` | 𝞲 | `bisanskappa` | 𝞳 
-|  `bisanslambda` | 𝞴 |      `bisansmu` | 𝞵 |    `bisansnu` | 𝞶 
-|   `bisansomega` | 𝟂 | `bisansomicron` | 𝞸 |   `bisansphi` | 𝞿 
-|      `bisanspi` | 𝞹 |     `bisanspsi` | 𝟁 |   `bisansrho` | 𝞺 
-|   `bisanssigma` | 𝞼 |     `bisanstau` | 𝞽 | `bisanstheta` | 𝞱 
-| `bisansupsilon` | 𝞾 |      `bisansxi` | 𝞷 |  `bisanszeta` | 𝞯 
-
-| `bisansnabla` | 𝞩 | `bisanspartial` | 𝟃 
-
-| `bisansvarTheta` | 𝞡 
-
-| `bisansvarepsilon` | 𝟄 | `bisansvarkappa` | 𝟆 |   `bisansvarphi` | 𝟇 
-|      `bisansvarpi` | 𝟉 |   `bisansvarrho` | 𝟈 | `bisansvarsigma` | 𝞻 
-|   `bisansvartheta` | 𝟅 
-
-## Font: Subscript
-
-| `_0` | ₀ | `_1` | ₁ | `_2` | ₂ | `_3` | ₃ | `_4` | ₄ 
-| `_5` | ₅ | `_6` | ₆ | `_7` | ₇ | `_8` | ₈ | `_9` | ₉ 
-
-| `_a` | ₐ | `_e` | ₑ | `_h` | ₕ | `_i` | ᵢ | `_j` | ⱼ | `_k` | ₖ | `_l` | ₗ 
-| `_m` | ₘ | `_n` | ₙ | `_o` | ₒ | `_p` | ₚ | `_r` | ᵣ | `_s` | ₛ | `_t` | ₜ 
-| `_u` | ᵤ | `_v` | ᵥ | `_x` | ₓ 
-
-| `_beta` | ᵦ | `_chi` | ᵪ | `_gamma` | ᵧ | `_phi` | ᵩ | `_rho` | ᵨ 
-
-| `_schwa` | ₔ 
-
-| `_(` | ₍ | `_)` | ₎ | `_+` | ₊ | `_-` | ₋ | `_=` | ₌ 
-
-## Font: Superscript
-
-| `^0` | ⁰ | `^1` | ¹ | `^2` | ² | `^3` | ³ | `^4` | ⁴ 
-| `^5` | ⁵ | `^6` | ⁶ | `^7` | ⁷ | `^8` | ⁸ | `^9` | ⁹ 
-
-| `^A` | ᴬ | `^B` | ᴮ | `^D` | ᴰ | `^E` | ᴱ | `^G` | ᴳ | `^H` | ᴴ | `^I` | ᴵ 
-| `^J` | ᴶ | `^K` | ᴷ | `^L` | ᴸ | `^M` | ᴹ | `^N` | ᴺ | `^O` | ᴼ | `^P` | ᴾ 
-| `^R` | ᴿ | `^T` | ᵀ | `^U` | ᵁ | `^V` | ⱽ | `^W` | ᵂ 
-
-| `^a` | ᵃ | `^b` | ᵇ | `^c` | ᶜ | `^d` | ᵈ | `^e` | ᵉ | `^f` | ᶠ | `^g` | ᵍ 
-| `^h` | ʰ | `^i` | ⁱ | `^j` | ʲ | `^k` | ᵏ | `^l` | ˡ | `^m` | ᵐ | `^n` | ⁿ 
-| `^o` | ᵒ | `^p` | ᵖ | `^r` | ʳ | `^s` | ˢ | `^t` | ᵗ | `^u` | ᵘ | `^v` | ᵛ 
-| `^w` | ʷ | `^x` | ˣ | `^y` | ʸ | `^z` | ᶻ 
-
-| `^Phi` | ᶲ 
-
-| `^alpha` | ᵅ | `^beta` | ᵝ | `^chi` | ᵡ | `^delta` | ᵟ | `^epsilon` | ᵋ 
-| `^gamma` | ᵞ | `^iota` | ᶥ | `^phi` | ᵠ | `^theta` | ᶿ 
-
-| `^(` | ⁽ | `^)` | ⁾ | `^+` | ⁺ | `^-` | ⁻ | `^=` | ⁼ 
-
-## Font: Typewritter
-
-| `ttzero` | 𝟶 | `ttone` | 𝟷 |   `tttwo` | 𝟸 | `ttthree` | 𝟹 | `ttfour` | 𝟺 
-| `ttfive` | 𝟻 | `ttsix` | 𝟼 | `ttseven` | 𝟽 | `tteight` | 𝟾 | `ttnine` | 𝟿 
-
-| `ttA` | 𝙰 | `ttB` | 𝙱 | `ttC` | 𝙲 | `ttD` | 𝙳 | `ttE` | 𝙴 | `ttF` | 𝙵 
-| `ttG` | 𝙶 | `ttH` | 𝙷 | `ttI` | 𝙸 | `ttJ` | 𝙹 | `ttK` | 𝙺 | `ttL` | 𝙻 
-| `ttM` | 𝙼 | `ttN` | 𝙽 | `ttO` | 𝙾 | `ttP` | 𝙿 | `ttQ` | 𝚀 | `ttR` | 𝚁 
-| `ttS` | 𝚂 | `ttT` | 𝚃 | `ttU` | 𝚄 | `ttV` | 𝚅 | `ttW` | 𝚆 | `ttX` | 𝚇 
-| `ttY` | 𝚈 | `ttZ` | 𝚉 
-
-| `tta` | 𝚊 | `ttb` | 𝚋 | `ttc` | 𝚌 | `ttd` | 𝚍 | `tte` | 𝚎 | `ttf` | 𝚏 
-| `ttg` | 𝚐 | `tth` | 𝚑 | `tti` | 𝚒 | `ttj` | 𝚓 | `ttk` | 𝚔 | `ttl` | 𝚕 
-| `ttm` | 𝚖 | `ttn` | 𝚗 | `tto` | 𝚘 | `ttp` | 𝚙 | `ttq` | 𝚚 | `ttr` | 𝚛 
-| `tts` | 𝚜 | `ttt` | 𝚝 | `ttu` | 𝚞 | `ttv` | 𝚟 | `ttw` | 𝚠 | `ttx` | 𝚡 
-| `tty` | 𝚢 | `ttz` | 𝚣 
-
+|  \\  | `it` | `bf` | `bi` | `sans` | `isans` | `bsans` | `bisans` | `tt` |
+|:----:|:----:|:----:|:----:|:------:|:-------:|:-------:|:--------:|:----:|
+| `~a` |   𝑎  |   𝐚  |   𝒂  |    𝖺   |    𝘢    |    𝗮    |     𝙖    |   𝚊  |
+| `~b` |   𝑏  |   𝐛  |   𝒃  |    𝖻   |    𝘣    |    𝗯    |     𝙗    |   𝚋  |
+| `~c` |   𝑐  |   𝐜  |   𝒄  |    𝖼   |    𝘤    |    𝗰    |     𝙘    |   𝚌  |
+| `~d` |   𝑑  |   𝐝  |   𝒅  |    𝖽   |    𝘥    |    𝗱    |     𝙙    |   𝚍  |
+| `~e` |   𝑒  |   𝐞  |   𝒆  |    𝖾   |    𝘦    |    𝗲    |     𝙚    |   𝚎  |
+| `~f` |   𝑓  |   𝐟  |   𝒇  |    𝖿   |    𝘧    |    𝗳    |     𝙛    |   𝚏  |
+| `~g` |   𝑔  |   𝐠  |   𝒈  |    𝗀   |    𝘨    |    𝗴    |     𝙜    |   𝚐  |
+| `~h` |      |   𝐡  |   𝒉  |    𝗁   |    𝘩    |    𝗵    |     𝙝    |   𝚑  |
+| `~i` |   𝑖  |   𝐢  |   𝒊  |    𝗂   |    𝘪    |    𝗶    |     𝙞    |   𝚒  |
+| `~j` |   𝑗  |   𝐣  |   𝒋  |    𝗃   |    𝘫    |    𝗷    |     𝙟    |   𝚓  |
+| `~k` |   𝑘  |   𝐤  |   𝒌  |    𝗄   |    𝘬    |    𝗸    |     𝙠    |   𝚔  |
+| `~l` |   𝑙  |   𝐥  |   𝒍  |    𝗅   |    𝘭    |    𝗹    |     𝙡    |   𝚕  |
+| `~m` |   𝑚  |   𝐦  |   𝒎  |    𝗆   |    𝘮    |    𝗺    |     𝙢    |   𝚖  |
+| `~n` |   𝑛  |   𝐧  |   𝒏  |    𝗇   |    𝘯    |    𝗻    |     𝙣    |   𝚗  |
+| `~o` |   𝑜  |   𝐨  |   𝒐  |    𝗈   |    𝘰    |    𝗼    |     𝙤    |   𝚘  |
+| `~p` |   𝑝  |   𝐩  |   𝒑  |    𝗉   |    𝘱    |    𝗽    |     𝙥    |   𝚙  |
+| `~q` |   𝑞  |   𝐪  |   𝒒  |    𝗊   |    𝘲    |    𝗾    |     𝙦    |   𝚚  |
+| `~r` |   𝑟  |   𝐫  |   𝒓  |    𝗋   |    𝘳    |    𝗿    |     𝙧    |   𝚛  |
+| `~s` |   𝑠  |   𝐬  |   𝒔  |    𝗌   |    𝘴    |    𝘀    |     𝙨    |   𝚜  |
+| `~t` |   𝑡  |   𝐭  |   𝒕  |    𝗍   |    𝘵    |    𝘁    |     𝙩    |   𝚝  |
+| `~u` |   𝑢  |   𝐮  |   𝒖  |    𝗎   |    𝘶    |    𝘂    |     𝙪    |   𝚞  |
+| `~v` |   𝑣  |   𝐯  |   𝒗  |    𝗏   |    𝘷    |    𝘃    |     𝙫    |   𝚟  |
+| `~w` |   𝑤  |   𝐰  |   𝒘  |    𝗐   |    𝘸    |    𝘄    |     𝙬    |   𝚠  |
+| `~x` |   𝑥  |   𝐱  |   𝒙  |    𝗑   |    𝘹    |    𝘅    |     𝙭    |   𝚡  |
+| `~y` |   𝑦  |   𝐲  |   𝒚  |    𝗒   |    𝘺    |    𝘆    |     𝙮    |   𝚢  |
+| `~z` |   𝑧  |   𝐳  |   𝒛  |    𝗓   |    𝘻    |    𝘇    |     𝙯    |   𝚣  |
+
+|  \\  | `frak` | `bfrak` | `scr` | `bscr` | `bb` | `_` | `^` |
+|:----:|:------:|:-------:|:-----:|:------:|:----:|:---:|:---:|
+| `~a` |    𝔞   |    𝖆    |   𝒶   |    𝓪   |   𝕒  |  ₐ  |  ᵃ  |
+| `~b` |    𝔟   |    𝖇    |   𝒷   |    𝓫   |   𝕓  |     |  ᵇ  |
+| `~c` |    𝔠   |    𝖈    |   𝒸   |    𝓬   |   𝕔  |     |  ᶜ  |
+| `~d` |    𝔡   |    𝖉    |   𝒹   |    𝓭   |   𝕕  |     |  ᵈ  |
+| `~e` |    𝔢   |    𝖊    |   ℯ   |    𝓮   |   𝕖  |  ₑ  |  ᵉ  |
+| `~f` |    𝔣   |    𝖋    |   𝒻   |    𝓯   |   𝕗  |     |  ᶠ  |
+| `~g` |    𝔤   |    𝖌    |   ℊ   |    𝓰   |   𝕘  |     |  ᵍ  |
+| `~h` |    𝔥   |    𝖍    |   𝒽   |    𝓱   |   𝕙  |  ₕ  |  ʰ  |
+| `~i` |    𝔦   |    𝖎    |   𝒾   |    𝓲   |   𝕚  |  ᵢ  |  ⁱ  |
+| `~j` |    𝔧   |    𝖏    |   𝒿   |    𝓳   |   𝕛  |  ⱼ  |  ʲ  |
+| `~k` |    𝔨   |    𝖐    |   𝓀   |    𝓴   |   𝕜  |  ₖ  |  ᵏ  |
+| `~l` |    𝔩   |    𝖑    |   𝓁   |    𝓵   |   𝕝  |  ₗ  |  ˡ  |
+| `~m` |    𝔪   |    𝖒    |   𝓂   |    𝓶   |   𝕞  |  ₘ  |  ᵐ  |
+| `~n` |    𝔫   |    𝖓    |   𝓃   |    𝓷   |   𝕟  |  ₙ  |  ⁿ  |
+| `~o` |    𝔬   |    𝖔    |   ℴ   |    𝓸   |   𝕠  |  ₒ  |  ᵒ  |
+| `~p` |    𝔭   |    𝖕    |   𝓅   |    𝓹   |   𝕡  |  ₚ  |  ᵖ  |
+| `~q` |    𝔮   |    𝖖    |   𝓆   |    𝓺   |   𝕢  |     |     |
+| `~r` |    𝔯   |    𝖗    |   𝓇   |    𝓻   |   𝕣  |  ᵣ  |  ʳ  |
+| `~s` |    𝔰   |    𝖘    |   𝓈   |    𝓼   |   𝕤  |  ₛ  |  ˢ  |
+| `~t` |    𝔱   |    𝖙    |   𝓉   |    𝓽   |   𝕥  |  ₜ  |  ᵗ  |
+| `~u` |    𝔲   |    𝖚    |   𝓊   |    𝓾   |   𝕦  |  ᵤ  |  ᵘ  |
+| `~v` |    𝔳   |    𝖛    |   𝓋   |    𝓿   |   𝕧  |  ᵥ  |  ᵛ  |
+| `~w` |    𝔴   |    𝖜    |   𝓌   |    𝔀   |   𝕨  |     |  ʷ  |
+| `~x` |    𝔵   |    𝖝    |   𝓍   |    𝔁   |   𝕩  |  ₓ  |  ˣ  |
+| `~y` |    𝔶   |    𝖞    |   𝓎   |    𝔂   |   𝕪  |     |  ʸ  |
+| `~z` |    𝔷   |    𝖟    |   𝓏   |    𝔃   |   𝕫  |     |  ᶻ  |
+
+|           |   |           |   |        |   |        |   |
+|:---------:|:-:|:---------:|:-:|:------:|:-:|:------:|:-:|
+| `itimath` | 𝚤 | `itjmath` | 𝚥 |        |   |        |   |
+|    `bbid` | ⅆ |    `bbie` | ⅇ | `bbii` | ⅈ | `bbij` | ⅉ |
+
+### Greek alphabet
+
+|     \\     | `it` | `bf` | `bi` | `bsans` | `bisans` |
+|:----------:|:----:|:----:|:----:|:-------:|:--------:|
+|   `~Alpha` |   𝛢  |   𝚨  |   𝜜  |    𝝖    |     𝞐    |
+|    `~Beta` |   𝛣  |   𝚩  |   𝜝  |    𝝗    |     𝞑    |
+|     `~Chi` |   𝛸  |   𝚾  |   𝜲  |    𝝬    |     𝞦    |
+|   `~Delta` |   𝛥  |   𝚫  |   𝜟  |    𝝙    |     𝞓    |
+| `~Epsilon` |   𝛦  |   𝚬  |   𝜠  |    𝝚    |     𝞔    |
+|     `~Eta` |   𝛨  |   𝚮  |   𝜢  |    𝝜    |     𝞖    |
+|   `~Gamma` |   𝛤  |   𝚪  |   𝜞  |    𝝘    |     𝞒    |
+|    `~Iota` |   𝛪  |   𝚰  |   𝜤  |    𝝞    |     𝞘    |
+|   `~Kappa` |   𝛫  |   𝚱  |   𝜥  |    𝝟    |     𝞙    |
+|  `~Lambda` |   𝛬  |   𝚲  |   𝜦  |    𝝠    |     𝞚    |
+|      `~Mu` |   𝛭  |   𝚳  |   𝜧  |    𝝡    |     𝞛    |
+|      `~Nu` |   𝛮  |   𝚴  |   𝜨  |    𝝢    |     𝞜    |
+|   `~Omega` |   𝛺  |   𝛀  |   𝜴  |    𝝮    |     𝞨    |
+| `~Omicron` |   𝛰  |   𝚶  |   𝜪  |    𝝤    |     𝞞    |
+|     `~Phi` |   𝛷  |   𝚽  |   𝜱  |    𝝫    |     𝞥    |
+|      `~Pi` |   𝛱  |   𝚷  |   𝜫  |    𝝥    |     𝞟    |
+|     `~Psi` |   𝛹  |   𝚿  |   𝜳  |    𝝭    |     𝞧    |
+|     `~Rho` |   𝛲  |   𝚸  |   𝜬  |    𝝦    |     𝞠    |
+|   `~Sigma` |   𝛴  |   𝚺  |   𝜮  |    𝝨    |     𝞢    |
+|     `~Tau` |   𝛵  |   𝚻  |   𝜯  |    𝝩    |     𝞣    |
+|   `~Theta` |   𝛩  |   𝚯  |   𝜣  |    𝝝    |     𝞗    |
+| `~Upsilon` |   𝛶  |   𝚼  |   𝜰  |    𝝪    |     𝞤    |
+|      `~Xi` |   𝛯  |   𝚵  |   𝜩  |    𝝣    |     𝞝    |
+|    `~Zeta` |   𝛧  |   𝚭  |   𝜡  |    𝝛    |     𝞕    |
+
+|           |   |        |   |        |   |
+|:---------:|:-:|:------:|:-:|:------:|:-:|
+| `bbGamma` | ℾ | `bbPi` | ℿ | `^Phi` | ᶲ |
+
+|      \\     | `it` | `bf` | `bi` | `bsans` | `bisans` |
+|:-----------:|:----:|:----:|:----:|:-------:|:--------:|
+|  `~Digamma` |      |   𝟊  |      |         |          |
+| `~varTheta` |   𝛳  |   𝚹  |   𝜭  |    𝝧    |     𝞡    |
+
+|     \\     | `it` | `bf` | `bi` | `bsans` | `bisans` | `_` | `^` |
+|:----------:|:----:|:----:|:----:|:-------:|:--------:|:---:|:---:|
+|   `~alpha` |   𝛼  |   𝛂  |   𝜶  |    𝝰    |     𝞪    |     |  ᵅ  |
+|    `~beta` |   𝛽  |   𝛃  |   𝜷  |    𝝱    |     𝞫    |  ᵦ  |  ᵝ  |
+|     `~chi` |   𝜒  |   𝛘  |   𝝌  |    𝞆    |     𝟀    |  ᵪ  |  ᵡ  |
+|   `~delta` |   𝛿  |   𝛅  |   𝜹  |    𝝳    |     𝞭    |     |  ᵟ  |
+| `~epsilon` |   𝜀  |   𝛆  |   𝜺  |    𝝴    |     𝞮    |     |  ᵋ  |
+|     `~eta` |   𝜂  |   𝛈  |   𝜼  |    𝝶    |     𝞰    |     |     |
+|   `~gamma` |   𝛾  |   𝛄  |   𝜸  |    𝝲    |     𝞬    |  ᵧ  |  ᵞ  |
+|    `~iota` |   𝜄  |   𝛊  |   𝜾  |    𝝸    |     𝞲    |     |  ᶥ  |
+|   `~kappa` |   𝜅  |   𝛋  |   𝜿  |    𝝹    |     𝞳    |     |     |
+|  `~lambda` |   𝜆  |   𝛌  |   𝝀  |    𝝺    |     𝞴    |     |     |
+|      `~mu` |   𝜇  |   𝛍  |   𝝁  |    𝝻    |     𝞵    |     |     |
+|      `~nu` |   𝜈  |   𝛎  |   𝝂  |    𝝼    |     𝞶    |     |     |
+|   `~omega` |   𝜔  |   𝛚  |   𝝎  |    𝞈    |     𝟂    |     |     |
+| `~omicron` |   𝜊  |   𝛐  |   𝝄  |    𝝾    |     𝞸    |     |     |
+|     `~phi` |   𝜑  |   𝛟  |   𝝋  |    𝞅    |     𝞿    |  ᵩ  |  ᵠ  |
+|      `~pi` |   𝜋  |   𝛑  |   𝝅  |    𝝿    |     𝞹    |     |     |
+|     `~psi` |   𝜓  |   𝛙  |   𝝍  |    𝞇    |     𝟁    |     |     |
+|     `~rho` |   𝜌  |   𝛒  |   𝝆  |    𝞀    |     𝞺    |  ᵨ  |     |
+|   `~sigma` |   𝜎  |   𝛔  |   𝝈  |    𝞂    |     𝞼    |     |     |
+|     `~tau` |   𝜏  |   𝛕  |   𝝉  |    𝞃    |     𝞽    |     |     |
+|   `~theta` |   𝜃  |   𝛉  |   𝜽  |    𝝷    |     𝞱    |     |  ᶿ  |
+| `~upsilon` |   𝜐  |   𝛖  |   𝝊  |    𝞄    |     𝞾    |     |     |
+|      `~xi` |   𝜉  |   𝛏  |   𝝃  |    𝝽    |     𝞷    |     |     |
+|    `~zeta` |   𝜁  |   𝛇  |   𝜻  |    𝝵    |     𝞯    |     |     |
+
+|           |   |        |   |
+|:---------:|:-:|:------:|:-:|
+| `bbgamma` | ℽ | `bbpi` | ℼ |
+
+|     \\     | `it` | `bf` | `bi` | `bsans` | `bisans` |
+|:----------:|:----:|:----:|:----:|:-------:|:--------:|
+|   `~nabla` |   𝛻  |   𝛁  |   𝜵  |    𝝯    |     𝞩    |
+| `~partial` |   𝜕  |   𝛛  |   𝝏  |    𝞉    |     𝟃    |
+
+| Ltr \\ Prefix | `it` | `bf` | `bi` | `bsans` | `bisans` |
+|:-------------:|:----:|:----:|:----:|:-------:|:--------:|
+| `~varepsilon` |   𝜖  |   𝛜  |   𝝐  |    𝞊    |     𝟄    |
+|    `~digamma` |      |   𝟋  |      |         |          |
+|   `~varkappa` |   𝜘  |   𝛞  |   𝝒  |    𝞌    |     𝟆    |
+|     `~varphi` |   𝜙  |   𝛗  |   𝝓  |    𝞍    |     𝟇    |
+|      `~varpi` |   𝜛  |   𝛡  |   𝝕  |    𝞏    |     𝟉    |
+|     `~varrho` |   𝜚  |   𝛠  |   𝝔  |    𝞎    |     𝟈    |
+|   `~varsigma` |   𝜍  |   𝛓  |   𝝇  |    𝞁    |     𝞻    |
+|   `~vartheta` |   𝜗  |   𝛝  |   𝝑  |    𝞋    |     𝟅    |
+
+
+### Other characters and symbols
+
+|          |   |         |   |      |   |      |   |      |   |          |   |
+|:--------:|:-:|:-------:|:-:|:----:|:-:|:----:|:-:|:----:|:-:|:--------:|:-:|
+| `bbsemi` | ⨟ | `bbsum` | ⅀ |      |   |      |   |      |   |          |   |
+|     `^(` | ⁽ |    `^)` | ⁾ | `^+` | ⁺ | `^-` | ⁻ | `^=` | ⁼ |          |   |
+|     `_(` | ₍ |    `_)` | ₎ | `_+` | ₊ | `_-` | ₋ | `_=` | ₌ | `_schwa` | ₔ |
+
+## Turned and mirrored letters
+
+|         |   |         |   |          |   |        |   |        |   |
+|:-------:|:-:|:-------:|:-:|:--------:|:-:|:------:|:-:|:------:|:-:|
+|  `trna` | ɐ |  `trnh` | ɥ |  `turnk` | ʞ | `trnm` | ɯ | `trnr` | ɹ |
+|  `trnt` | ʇ |  `trny` | ʎ |          |   |        |   |        |   |
+| `trnsa` | ɒ | `trnrl` | ɺ | `trnmlr` | ɰ |        |   |        |   |
+| `upand` | ⅋ |         |   |          |   |        |   |        |   |
+
+|                 |   |               |   |
+|:---------------:|:-:|:-------------:|:-:|
+|    `turnediota` | ℩ |               |   |
+| `sansLmirrored` | ⅃ | `sansLturned` | ⅂ |

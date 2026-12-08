@@ -73,7 +73,7 @@ rules:
     # Bold
     - bold: "(?smi)\\*\\*.+?(\\*\\*|$)"
     # Monospace
-    - type: "(?smi)\\|\\|.+?(\\|\\||$)"
+    - type: "(?smi)%%.+?(%%|$)"
 
     # Todo
     # What means "FIX"?: ¿Is already fixed or must be fixed?

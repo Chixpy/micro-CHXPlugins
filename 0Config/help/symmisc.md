@@ -200,6 +200,7 @@ May be in equal, greater and less
 
 | `equivDD` | ⩸ 
 
+| `pluseqq` | ⩲ 
 | `risingdotseq` | ≓ | `fallingdotseq` | ≒ 
 | `measeq` | ≞ 
 | `questeq` | ≟ 
@@ -272,7 +273,7 @@ May be in equal, greater and less
 | `lesseqqgtr` | ⪋ | `gtreqqless` | ⪌ 
 | `lsimg` | ⪏ | `gsiml` | ⪐ 
 
-| `lpargt` | ⦠ 
+
 
 ## Prec and Succ pairs
 
@@ -320,6 +321,22 @@ May be in equal, greater and less
 | `circleddash` | ⊝ |       `circledequal` | ⊜ | `circledparallel` | ⦷ 
 | `circledstar` | ✪ | `circledwhitebullet` | ⦾ 
 
+| `otimeshat` | ⨶ | `oplus` | ⊕ 
+| `bigodot` | ⨀ | `bigoplus` | ⨁ | `bigotimes` | ⨂ 
+| `otimes` | ⊗ | `otimeslhrim` | ⨴ | `otimesrhrim` | ⨵ 
+| `opluslhrim` | ⨭ | `oplusrhrim` | ⨮ 
+| `Otimes` | ⨷ 
+| `obar` | ⌽ 
+| `obslash` | ⦸ 
+| `odiv` | ⨸ 
+| `odot` | ⊙ 
+| `odotslashdot` | ⦼ 
+| `ogreaterthan` | ⧁ 
+| `olessthan` | ⧀ 
+| `ominus` | ⊖ 
+| `oslash` | ⊘ 
+| `openo` | ɔ 
+
 | `circlevertfill` | ◍ 
 
 | `dottedcircle` | ◌ 
@@ -347,30 +364,56 @@ May be in equal, greater and less
 | `mdlgwhtdiamond` | ◇ 
 | `mdwhtdiamond` | ⬦ 
 | `smblkdiamond` | ⬩ 
+| `smwhtlozenge` | ⬫ 
+| `lozenge` | ◊ 
+| `mdwhtlozenge` | ⬨ 
+
+## Pentagon
+
+| `pentagon` | ⬠ | `pentagonblack` | ⬟ |
+| `rightpentagon` | ⭔ | `rightpentagonblack` | ⭓ |
+
+## Hexagon
+
+| `hexagon` | ⎔ | `hexagonblack` | ⬣ | `varhexagon` | ⬡ 
+| `varhexagonblack` | ⬢ | `varhexagonlrbonds` | ⌬ 
 
 # Misc
 
 ## Grouped
 
-| `iff` | ⟺ | `impliedby` | ⟸ | `implies` | ⟹ 
 
 | `xor` | ⊻ 
 | `And` | ⩓ | `Or` | ⩔ | `ElOr` | ⩖ 
 
 | `DH` | Ð | `DJ` | Đ 
 
+| `backepsilon` | ϶ 
+| `L` | Ł 
+| `Finv` | Ⅎ 
+| `Yup` | ⅄ 
+| `aleph` | ℵ 
+| `beth` | ℶ 
+| `digamma` | ϝ 
+| `numero` | № 
+| `oe` | œ 
+| `invv` | ʌ | `invw` | ʍ 
+
+| `doubleplus` | ⧺ | `tripleplus` | ⧻ 
+| `dotplus` | ∔ | `plusdot` | ⨥ | `simplus` | ⨤ | `plussim` | ⨦ 
+| `plushat` | ⨣ | `ringplus` | ⨢ 
+| `plussubtwo` | ⨧ | `plustrif` | ⨨ 
+
 | `carriagereturn` | ↵ | `varcarriagereturn` | ⏎ 
 
 | `backprime` | ‵ | `backpprime` | ‶ | `backppprime` | ‷ 
 
-| `bigodot` | ⨀ | `bigoplus` | ⨁ | `bigotimes` | ⨂ 
-
+| `whitepointerleft` | ◅ | `whitepointerright` | ▻ 
 | `blackpointerleft` | ◄ | `blackpointerright` | ► 
 
 | `blkvertoval` | ⬮ | `blkhorzoval` | ⬬ 
 
 | `top` | ⊤ | `bot` | ⊥ | `topbot` | ⌶ 
-
 | `bigtop` | ⟙ | `bigbot` | ⟘ 
 
 | `conjquant` | ⨇ | `disjquant` | ⨈ 
@@ -394,17 +437,11 @@ May be in equal, greater and less
 
 | `intprod` | ⨼ | `intprodr` | ⨽ 
 
-| `invv` | ʌ | `invw` | ʍ 
-
-| `lceil` | ⌈ | `lfloor` | ⌊ 
+| `lceil` | ⌈ | `rceil` | ⌉ | `lfloor` | ⌊ | `rfloor` | ⌋ 
 
 | `openbracketleft` | ⟦ | `openbracketright` | ⟧ 
 
-| `opluslhrim` | ⨭ | `oplusrhrim` | ⨮ 
-
 | `ordfeminine` | ª | `ordmasculine` | º | `degree` | ° 
-
-| `otimes` | ⊗ | `otimeslhrim` | ⨴ | `otimesrhrim` | ⨵ 
 
 | `parallelogram` | ▱ | `parallelogramblack` | ▰ 
 
@@ -417,7 +454,7 @@ May be in equal, greater and less
 
 | `smallin` | ∊ | `smallni` | ∍ 
 
-| `sqrt` | √ | `sqrtbottom` | ⎷ 
+| `sqrt` | √ | `sqrtbottom` | ⎷ | `cbrt` | ∛ | `fourthroot` | ∜ 
 
 | `varisinobar` | ⋶ | `varniobar` | ⋽ 
 
@@ -427,9 +464,16 @@ May be in equal, greater and less
 
 | `verts` | ˈ | `verti` | ˌ 
 
-| `whitepointerleft` | ◅ | `whitepointerright` | ▻ 
-
 | `whtvertoval` | ⬯ | `whthorzoval` | ⬭ 
+
+| `Times` | ⨯ | `times` | × | `bigtimes` | ⨉ 
+| `dottimes` | ⨰ | `smashtimes` | ⨳ | `timesbar` | ⨱ | `btimes` | ⨲ 
+| `leftthreetimes` | ⋋ | `rightthreetimes` | ⋌ | `ltimes` | ⋉ | `rtimes` | ⋊ 
+
+| `minus` | − 
+| `commaminus` | ⨩ | `dotminus` | ∸ | `minusdot` | ⨪ | `dotsminusdots` | ∺ 
+| `highminus` | ¯ 
+| `minusfdots` | ⨫ | `minusrdots` | ⨬ 
 
 ## Unsorted
 
@@ -437,21 +481,16 @@ May be in equal, greater and less
 
 | `Elroang` | ⦆ 
 
-| `Finv` | Ⅎ 
 
 | `Game` | ⅁ 
 
-| `Im` | ℑ 
 
 | `Join` | ⨝ 
 
-| `Koppa` | Ϟ 
 
-| `L` | Ł 
 
 | `Lap` | ⧊ 
 
-| `Otimes` | ⨷ 
 
 | `P` | ¶ 
 
@@ -459,7 +498,6 @@ May be in equal, greater and less
 
 | `QED` | ∎ 
 
-| `Re` | ℜ 
 
 | `RoundImplies` | ⥰ 
 
@@ -473,9 +511,7 @@ May be in equal, greater and less
 
 | `TH` | Þ 
 
-| `Times` | ⨯ 
 
-| `Yup` | ⅄ 
 
 | `Zbar` | Ƶ 
 
@@ -483,17 +519,16 @@ May be in equal, greater and less
 
 | `acidfree` | ♾ 
 
-| `aleph` | ℵ 
 
 | `amalg` | ⨿ 
 
 | `ast` | ∗ 
 
-| `astrosun` | ☉ 
+| `astrosun` | ☉ | `sun` | ☼ | `uranus` | ♅ | `venus` | ♀ | `pluto` | ♇ 
+| `neptune` | ♆ | `mercury` | ☿ | `jupiter` | ♃ | `mars` | ♂ 
 
 | `asymp` | ≍ 
 
-| `backepsilon` | ϶ 
 
 | `bagmember` | ⋿ 
 
@@ -503,11 +538,9 @@ May be in equal, greater and less
 
 | `benzenr` | ⏣ 
 
-| `beth` | ℶ 
 
 | `between` | ≬ 
 
-| `bigtimes` | ⨉ 
 
 | `blacksmiley` | ☻ 
 
@@ -515,23 +548,20 @@ May be in equal, greater and less
 
 | `bowtie` | ⋈ 
 
-| `brokenbar` | ¦ 
+| `brokenbar` | ¦ | `dshfnc` | ┆ 
 
 | `btdl` | ɬ 
 
-| `btimes` | ⨲ 
 
 | `bullet` | • 
 
 | `bullseye` | ◎ 
 
-| `cbrt` | ∛ 
 
 | `checkmark` | ✓ 
 
 | `clomeg` | ɷ 
 
-| `commaminus` | ⨩ 
 
 | `complement` | ∁ 
 
@@ -555,7 +585,6 @@ May be in equal, greater and less
 
 | `diameter` | ⌀ 
 
-| `digamma` | ϝ 
 
 | `dingasterisk` | ✽ 
 
@@ -569,19 +598,7 @@ May be in equal, greater and less
 
 | `dlcorn` | ⎣ 
 
-| `dotminus` | ∸ 
-
-| `dotplus` | ∔ 
-
-| `dotsminusdots` | ∺ 
-
-| `dottimes` | ⨰ 
-
 | `doublepipe` | ǂ 
-
-| `doubleplus` | ⧺ 
-
-| `dshfnc` | ┆ 
 
 | `dsol` | ⧶ 
 
@@ -611,7 +628,7 @@ May be in equal, greater and less
 
 | `exists` | ∃ 
 
-| `female` | ♀ 
+| `female` | ♀ | `neuter` | ⚲ | `hermaphrodite` | ⚥ | `male` | ♂ 
 
 | `fhr` | ɾ 
 
@@ -622,8 +639,6 @@ May be in equal, greater and less
 | `fltns` | ⏥ 
 
 | `forall` | ∀ 
-
-| `fourthroot` | ∜ 
 
 | `frown` | ⌢ 
 
@@ -639,15 +654,7 @@ May be in equal, greater and less
 
 | `hbar` | ħ 
 
-| `hermaphrodite` | ⚥ 
-
 | `hermitconjmatrix` | ⊹ 
-
-| `hexagon` | ⎔ 
-
-| `hexagonblack` | ⬣ 
-
-| `highminus` | ¯ 
 
 | `hlmrk` | ˑ 
 
@@ -661,7 +668,6 @@ May be in equal, greater and less
 
 | `image` | ⊷ 
 
-| `in` | ∈ 
 
 | `increment` | ∆ 
 
@@ -673,23 +679,16 @@ May be in equal, greater and less
 
 | `interleave` | ⫴ 
 
-| `invnot` | ⌐ 
+| `neg` | ¬ | `invnot` | ⌐ 
 
-| `isinE` | ⋹ 
-| `isindot` | ⋵ 
-| `isinobar` | ⋷ 
-| `isins` | ⋴ 
-| `isinvb` | ⋸ 
+| `in` | ∈ | `notin` | ∉ 
+| `isinE` | ⋹ | `isindot` | ⋵ | `isinobar` | ⋷ | `isins` | ⋴ | `isinvb` | ⋸ 
 
 | `join` | ⨝ 
-
-| `jupiter` | ♃ 
 
 | `kernelcontraction` | ∻ 
 
 | `l` | ł 
-
-| `langle` | ⟨ 
 
 | `lat` | ⪫ 
 
@@ -701,15 +700,11 @@ May be in equal, greater and less
 
 | `leftouterjoin` | ⟕ 
 
-| `leftthreetimes` | ⋋ 
-
-
 | `linefeed` | ↴ 
 
+| `llarc` | ◟ | `lrarc` | ◞ 
 
-| `llarc` | ◟ 
-
-| `llbracket` | ⟦ 
+| `llbracket` | ⟦ | `rrbracket` | ⟧ 
 
 | `llcorner` | ⌞ 
 
@@ -719,11 +714,9 @@ May be in equal, greater and less
 
 | `low` | ˕ 
 
-| `lozenge` | ◊ 
 
 | `lq` | ‘ 
 
-| `lrarc` | ◞ 
 
 | `lrcorner` | ⌟ 
 
@@ -731,7 +724,6 @@ May be in equal, greater and less
 
 | `lsqhook` | ⫍ 
 
-| `ltimes` | ⋉ 
 
 | `ltlmr` | ɱ 
 
@@ -741,31 +733,15 @@ May be in equal, greater and less
 
 | `lvboxline` | ⎸ 
 
-| `male` | ♂ 
-
 | `maltese` | ✠ 
 
-| `mars` | ♂ 
-
 | `mdsmwhtcircle` | ⚬ 
-
-| `mdwhtlozenge` | ⬨ 
-
-| `mercury` | ☿ 
 
 | `mho` | ℧ 
 
 | `mid` | ∣ 
 
 | `minhat` | ⩟ 
-
-| `minus` | − 
-
-| `minusdot` | ⨪ 
-
-| `minusfdots` | ⨫ 
-
-| `minusrdots` | ⨬ 
 
 | `mlcp` | ⫛ 
 
@@ -783,39 +759,20 @@ May be in equal, greater and less
 
 | `natural` | ♮ 
 
-| `ncong` | ≇ 
+| `ncong` | ≇ | `ne` | ≠ 
 
-| `ne` | ≠ 
-
-| `neg` | ¬ 
-
-| `neptune` | ♆ 
-
-| `neuter` | ⚲ 
 
 | `nexists` | ∄ 
 
 | `ng` | ŋ 
 
-| `ni` | ∋ 
-
-| `niobar` | ⋾ 
-
-| `nis` | ⋼ 
-
-| `nisd` | ⋺ 
+| `ni` | ∋ | `niobar` | ⋾ | `nis` | ⋼ | `nisd` | ⋺ | `nni` | ∌ 
 
 | `nmid` | ∤ 
-
-| `nni` | ∌ 
 
 | `nolinebreak` | ⁠ 
 
 | `notbackslash` | ⍀ 
-
-
-| `notin` | ∉ 
-
 
 | `notslash` | ⌿ 
 
@@ -823,39 +780,11 @@ May be in equal, greater and less
 
 | `nrleg` | ƞ 
 
-| `nu` | ν 
-
-| `numero` | № 
-
 | `o` | ø 
-
-| `obar` | ⌽ 
-
-| `obslash` | ⦸ 
-
-| `odiv` | ⨸ 
-| `odot` | ⊙ 
-| `odotslashdot` | ⦼ 
-
-| `oe` | œ 
-
-| `ogreaterthan` | ⧁ 
 
 | `ohm` | Ω 
 
-| `olessthan` | ⧀ 
-
-| `ominus` | ⊖ 
-
-| `openo` | ɔ 
-
-| `oplus` | ⊕ 
-
 | `original` | ⊶ 
-
-| `oslash` | ⊘ 
-
-| `otimeshat` | ⨶ 
 
 | `overbrace` | ⏞ 
 
@@ -869,9 +798,7 @@ May be in equal, greater and less
 
 | `pbgam` | ɤ 
 
-| `pentagon` | ⬠ 
 
-| `pentagonblack` | ⬟ 
 
 | `perp` | ⟂ 
 
@@ -885,22 +812,7 @@ May be in equal, greater and less
 
 | `pgamma` | ɣ 
 
-
 | `planck` | ℎ 
-
-| `plusdot` | ⨥ 
-
-| `pluseqq` | ⩲ 
-
-| `plushat` | ⨣ 
-
-| `plussim` | ⨦ 
-
-| `plussubtwo` | ⨧ 
-
-| `plustrif` | ⨨ 
-
-| `pluto` | ♇ 
 
 | `pm` | ± 
 
@@ -928,11 +840,9 @@ May be in equal, greater and less
 
 | `rais` | ˔ 
 
-| `rangle` | ⟩ 
+| `langle` | ⟨ | `rangle` | ⟩ 
 
 | `rasp` | ʼ 
-
-| `rceil` | ⌉ 
 
 | `reapos` | ‛ 
 
@@ -942,19 +852,9 @@ May be in equal, greater and less
 
 | `revemptyset` | ⦰ 
 
-| `rfloor` | ⌋ 
-
 | `rightmoon` | ☽ 
 
 | `rightouterjoin` | ⟖ 
-
-| `rightpentagon` | ⭔ 
-
-| `rightpentagonblack` | ⭓ 
-
-| `rightthreetimes` | ⋌ 
-
-| `ringplus` | ⨢ 
 
 | `rl` | ɼ 
 
@@ -962,13 +862,9 @@ May be in equal, greater and less
 
 | `rq` | ’ 
 
-| `rrbracket` | ⟧ 
-
 | `rsolbar` | ⧷ 
 
 | `rsqhook` | ⫎ 
-
-| `rtimes` | ⋊ 
 
 | `rvboxline` | ⎹ 
 
@@ -988,13 +884,9 @@ May be in equal, greater and less
 
 | `shuffle` | ⧢ 
 
-| `simplus` | ⨤ 
-
 | `simrdots` | ⩫ 
 
 | `sinewave` | ∿ 
-
-| `smashtimes` | ⨳ 
 
 | `smeparsl` | ⧤ 
 
@@ -1004,9 +896,6 @@ May be in equal, greater and less
 
 | `smte` | ⪬ 
 
-| `smwhtlozenge` | ⬫ 
-
-| `sqfl` | ◧ | `sqfr` | ◨ 
 
 | `sqfnw` | ┙ 
 
@@ -1022,7 +911,6 @@ May be in equal, greater and less
 
 | `sum` | ∑ 
 
-| `sun` | ☼ 
 
 | `surd` | √ 
 
@@ -1038,9 +926,7 @@ May be in equal, greater and less
 
 | `tildelow` | ˜ 
 
-| `times` | × 
 
-| `timesbar` | ⨱ 
 
 | `to` | → 
 
@@ -1050,7 +936,6 @@ May be in equal, greater and less
 
 | `tricolon` | ⁝ 
 
-| `tripleplus` | ⧻ 
 
 | `turnednot` | ⌙ 
 
@@ -1072,21 +957,16 @@ May be in equal, greater and less
 
 | `upsampi` | ϡ 
 
-| `uranus` | ♅ 
 
 | `urarc` | ◝ 
 
 | `urcorner` | ⌝ 
 
-| `varhexagon` | ⬡ 
 
-| `varhexagonblack` | ⬢ 
 
-| `varhexagonlrbonds` | ⌬ 
 
 | `varnothing` | ∅ 
 
-| `venus` | ♀ 
 
 | `viewdata` | ⌗ 
 

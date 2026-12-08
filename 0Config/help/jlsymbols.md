@@ -13,2501 +13,2634 @@ in status bar)
 
 For a tematic grouping you can open `help Symbols`.
 
-## Symbols
+## Number
 
-- `\0/3` = ↉
-- `\1/` = ⅟
-- `\1/10` = ⅒
-- `\1/2` = ½
-- `\1/3` = ⅓
-- `\1/4` = ¼
-- `\1/5` = ⅕
-- `\1/6` = ⅙
-- `\1/7` = ⅐
-- `\1/8` = ⅛
-- `\1/9` = ⅑
-- `\2/3` = ⅔
-- `\2/5` = ⅖
-- `\3/4` = ¾
-- `\3/5` = ⅗
-- `\3/8` = ⅜
-- `\4/5` = ⅘
-- `\5/6` = ⅚
-- `\5/8` = ⅝
-- `\7/8` = ⅞
-- `\AA` = Å
-- `\AE` = Æ
-- `\Alpha` = Α
-- `\And` = ⩓
-- `\Angle` = ⦜
-- `\Angstrom` = Å
-- `\Beta` = Β
-- `\Bumpeq` = ≎
-- `\Cap` = ⋒
-- `\Chi` = Χ
-- `\Colon` = ∷
-- `\Coloneq` = ⩴
-- `\Cup` = ⋓
-- `\DDownarrow` = ⟱
-- `\DH` = Ð
-- `\DJ` = Đ
-- `\Dashv` = ⫤
-- `\Ddownarrow` = ⤋
-- `\Delta` = Δ
-- `\Digamma` = Ϝ
-- `\Doteq` = ≑
-- `\DownArrowBar` = ⤓
-- `\DownArrowUpArrow` = ⇵
-- `\DownLeftRightVector` = ⥐
-- `\DownLeftTeeVector` = ⥞
-- `\DownLeftVectorBar` = ⥖
-- `\DownRightTeeVector` = ⥟
-- `\DownRightVectorBar` = ⥗
-- `\Downarrow` = ⇓
-- `\ElOr` = ⩖
-- `\Elroang` = ⦆
-- `\Epsilon` = Ε
-- `\Equal` = ⩵
-- `\Equiv` = ≣
-- `\Eta` = Η
-- `\Finv` = Ⅎ
-- `\Game` = ⅁
-- `\Gamma` = Γ
-- `\H` ="̋
-- `\Im` = ℑ
-- `\Iota` = Ι
-- `\Join` = ⨝
-- `\Kappa` = Κ
-- `\Koppa` = Ϟ
-- `\L` = Ł
-- `\LLeftarrow` = ⭅
-- `\Lambda` = Λ
-- `\Lap` = ⧊
-- `\Ldsh` = ↲
-- `\LeftDownTeeVector` = ⥡
-- `\LeftDownVectorBar` = ⥙
-- `\LeftRightVector` = ⥎
-- `\LeftTeeVector` = ⥚
-- `\LeftTriangleBar` = ⧏
-- `\LeftUpDownVector` = ⥑
-- `\LeftUpTeeVector` = ⥠
-- `\LeftUpVectorBar` = ⥘
-- `\LeftVectorBar` = ⥒
-- `\Leftarrow` = ⇐
-- `\Leftrightarrow` = ⇔
-- `\Lleftarrow` = ⇚
-- `\Longleftarrow` = ⟸
-- `\Longleftrightarrow` = ⟺
-- `\Longmapsfrom` = ⟽
-- `\Longmapsto` = ⟾
-- `\Longrightarrow` = ⟹
-- `\Lsh` = ↰
-- `\Mapsfrom` = ⤆
-- `\Mapsto` = ⤇
-- `\NG` = Ŋ
-- `\Nearrow` = ⇗
-- `\NestedGreaterGreater` = ⪢
-- `\NestedLessLess` = ⪡
-- `\NotGreaterGreater` = ≫̸
-- `\NotLeftTriangleBar` = ⧏̸
-- `\NotLessLess` = ≪̸
-- `\NotNestedGreaterGreater` = ⪢̸
-- `\NotNestedLessLess` = ⪡̸
-- `\NotRightTriangleBar` = ⧐̸
-- `\NotSquareSubset` = ⊏̸
-- `\NotSquareSuperset` = ⊐̸
-- `\Nwarrow` = ⇖
-- `\O` = Ø
-- `\OE` = Œ
-- `\Omega` = Ω
-- `\Or` = ⩔
-- `\Otimes` = ⨷
-- `\P` = ¶
-- `\Phi` = Φ
-- `\Pi` = Π
-- `\Prec` = ⪻
-- `\PropertyLine` = ⅊
-- `\Psi` = Ψ
-- `\QED` = ∎
-- `\RRightarrow` = ⭆
-- `\Rdsh` = ↳
-- `\Re` = ℜ
-- `\ReverseUpEquilibrium` = ⥯
-- `\Rho` = Ρ
-- `\RightDownTeeVector` = ⥝
-- `\RightDownVectorBar` = ⥕
-- `\RightTeeVector` = ⥛
-- `\RightTriangleBar` = ⧐
-- `\RightUpDownVector` = ⥏
-- `\RightUpTeeVector` = ⥜
-- `\RightUpVectorBar` = ⥔
-- `\RightVectorBar` = ⥓
-- `\Rightarrow` = ⇒
-- `\Rlarr` = ⥂
-- `\RoundImplies` = ⥰
-- `\Rrightarrow` = ⇛
-- `\Rsh` = ↱
-- `\RuleDelayed` = ⧴
-- `\S` = §
-- `\Sampi` = Ϡ
-- `\Searrow` = ⇘
-- `\Sigma` = Σ
-- `\Sqcap` = ⩎
-- `\Sqcup` = ⩏
-- `\Stigma` = Ϛ
-- `\Subset` = ⋐
-- `\Succ` = ⪼
-- `\Supset` = ⋑
-- `\Swarrow` = ⇙
-- `\TH` = Þ
-- `\Tau` = Τ
-- `\Theta` = Θ
-- `\Times` = ⨯
-- `\UUparrow` = ⟰
-- `\UpArrowBar` = ⤒
-- `\UpEquilibrium` = ⥮
-- `\Uparrow` = ⇑
-- `\Updownarrow` = ⇕
-- `\Upsilon` = Υ
-- `\Uuparrow` = ⤊
-- `\VDash` = ⊫
-- `\Vdash` = ⊩
-- `\Vert` = ‖
-- `\Vvdash` = ⊪
-- `\Vvert` = ⦀
-- `\Xi` = Ξ
-- `\Yup` = ⅄
-- `\Zbar` = Ƶ
-- `\Zeta` = Ζ
-- `\^(` = ⁽
-- `\^)` = ⁾
-- `\^+` = ⁺
-- `\^-` = ⁻
-- `\^0` = ⁰
-- `\^1` = ¹
-- `\^2` = ²
-- `\^3` = ³
-- `\^4` = ⁴
-- `\^5` = ⁵
-- `\^6` = ⁶
-- `\^7` = ⁷
-- `\^8` = ⁸
-- `\^9` = ⁹
-- `\^=` = ⁼
-- `\^A` = ᴬ
-- `\^B` = ᴮ
-- `\^D` = ᴰ
-- `\^E` = ᴱ
-- `\^G` = ᴳ
-- `\^H` = ᴴ
-- `\^I` = ᴵ
-- `\^J` = ᴶ
-- `\^K` = ᴷ
-- `\^L` = ᴸ
-- `\^M` = ᴹ
-- `\^N` = ᴺ
-- `\^O` = ᴼ
-- `\^P` = ᴾ
-- `\^Phi` = ᶲ
-- `\^R` = ᴿ
-- `\^T` = ᵀ
-- `\^U` = ᵁ
-- `\^V` = ⱽ
-- `\^W` = ᵂ
-- `\^a` = ᵃ
-- `\^alpha` = ᵅ
-- `\^b` = ᵇ
-- `\^beta` = ᵝ
-- `\^c` = ᶜ
-- `\^chi` = ᵡ
-- `\^d` = ᵈ
-- `\^delta` = ᵟ
-- `\^e` = ᵉ
-- `\^epsilon` = ᵋ
-- `\^f` = ᶠ
-- `\^g` = ᵍ
-- `\^gamma` = ᵞ
-- `\^h` = ʰ
-- `\^i` = ⁱ
-- `\^iota` = ᶥ
-- `\^j` = ʲ
-- `\^k` = ᵏ
-- `\^l` = ˡ
-- `\^m` = ᵐ
-- `\^n` = ⁿ
-- `\^o` = ᵒ
-- `\^p` = ᵖ
-- `\^phi` = ᵠ
-- `\^r` = ʳ
-- `\^s` = ˢ
-- `\^t` = ᵗ
-- `\^theta` = ᶿ
-- `\^u` = ᵘ
-- `\^v` = ᵛ
-- `\^w` = ʷ
-- `\^x` = ˣ
-- `\^y` = ʸ
-- `\^z` = ᶻ
-- `\_(` = ₍
-- `\_)` = ₎
-- `\_+` = ₊
-- `\_-` = ₋
-- `\_0` = ₀
-- `\_1` = ₁
-- `\_2` = ₂
-- `\_3` = ₃
-- `\_4` = ₄
-- `\_5` = ₅
-- `\_6` = ₆
-- `\_7` = ₇
-- `\_8` = ₈
-- `\_9` = ₉
-- `\_=` = ₌
-- `\_a` = ₐ
-- `\_beta` = ᵦ
-- `\_chi` = ᵪ
-- `\_e` = ₑ
-- `\_gamma` = ᵧ
-- `\_h` = ₕ
-- `\_i` = ᵢ
-- `\_j` = ⱼ
-- `\_k` = ₖ
-- `\_l` = ₗ
-- `\_m` = ₘ
-- `\_n` = ₙ
-- `\_o` = ₒ
-- `\_p` = ₚ
-- `\_phi` = ᵩ
-- `\_r` = ᵣ
-- `\_rho` = ᵨ
-- `\_s` = ₛ
-- `\_schwa` = ₔ
-- `\_t` = ₜ
-- `\_u` = ᵤ
-- `\_v` = ᵥ
-- `\_x` = ₓ
-- `\aa` = å
-- `\accurrent` = ⏦
-- `\acidfree` = ♾
-- `\acute` = ́
-- `\adots` = ⋰
-- `\ae` = æ
-- `\aleph` = ℵ
-- `\allequal` = ≌
-- `\alpha` = α
-- `\amalg` = ⨿
-- `\angdnr` = ⦟
-- `\angle` = ∠
-- `\angles` = ⦞
-- `\angleubar` = ⦤
-- `\annuity` = ⃧
-- `\approx` = ≈
-- `\approxeq` = ≊
-- `\approxeqq` = ⩰
-- `\approxnotequal` = ≆
-- `\aquarius` = ♒
-- `\arceq` = ≘
-- `\aries` = ♈
-- `\ast` = ∗
-- `\asteq` = ⩮
-- `\asteraccent` = ⃰
-- `\astrosun` = ☉
-- `\asymp` = ≍
-- `\awint` = ⨑
-- `\backepsilon` = ϶
-- `\backppprime` = ‷
-- `\backpprime` = ‶
-- `\backprime` = ‵
-- `\backsim` = ∽
-- `\backsimeq` = ⋍
-- `\bagmember` = ⋿
-- `\bar` = ̄
-- `\barcap` = ⩃
-- `\barcup` = ⩂
-- `\barleftarrow` = ⇤
-- `\barleftarrowrightarrowbar` = ↹
-- `\barovernorthwestarrow` = ↸
-- `\barrightarrowdiamond` = ⤠
-- `\barvee` = ⊽
-- `\barwedge` = ⊼
-- `\bbA` = 𝔸
-- `\bbB` = 𝔹
-- `\bbC` = ℂ
-- `\bbD` = 𝔻
-- `\bbE` = 𝔼
-- `\bbF` = 𝔽
-- `\bbG` = 𝔾
-- `\bbGamma` = ℾ
-- `\bbH` = ℍ
-- `\bbI` = 𝕀
-- `\bbJ` = 𝕁
-- `\bbK` = 𝕂
-- `\bbL` = 𝕃
-- `\bbM` = 𝕄
-- `\bbN` = ℕ
-- `\bbO` = 𝕆
-- `\bbP` = ℙ
-- `\bbPi` = ℿ
-- `\bbQ` = ℚ
-- `\bbR` = ℝ
-- `\bbS` = 𝕊
-- `\bbT` = 𝕋
-- `\bbU` = 𝕌
-- `\bbV` = 𝕍
-- `\bbW` = 𝕎
-- `\bbX` = 𝕏
-- `\bbY` = 𝕐
-- `\bbZ` = ℤ
-- `\bba` = 𝕒
-- `\bbb` = 𝕓
-- `\bbc` = 𝕔
-- `\bbd` = 𝕕
-- `\bbe` = 𝕖
-- `\bbeight` = 𝟠
-- `\bbf` = 𝕗
-- `\bbfive` = 𝟝
-- `\bbfour` = 𝟜
-- `\bbg` = 𝕘
-- `\bbgamma` = ℽ
-- `\bbh` = 𝕙
-- `\bbi` = 𝕚
-- `\bbiD` = ⅅ
-- `\bbid` = ⅆ
-- `\bbie` = ⅇ
-- `\bbii` = ⅈ
-- `\bbij` = ⅉ
-- `\bbj` = 𝕛
-- `\bbk` = 𝕜
-- `\bbl` = 𝕝
-- `\bbm` = 𝕞
-- `\bbn` = 𝕟
-- `\bbnine` = 𝟡
-- `\bbo` = 𝕠
-- `\bbone` = 𝟙
-- `\bbp` = 𝕡
-- `\bbpi` = ℼ
-- `\bbq` = 𝕢
-- `\bbr` = 𝕣
-- `\bbrktbrk` = ⎶
-- `\bbs` = 𝕤
-- `\bbsemi` = ⨟
-- `\bbseven` = 𝟟
-- `\bbsix` = 𝟞
-- `\bbsum` = ⅀
-- `\bbt` = 𝕥
-- `\bbthree` = 𝟛
-- `\bbtwo` = 𝟚
-- `\bbu` = 𝕦
-- `\bbv` = 𝕧
-- `\bbw` = 𝕨
-- `\bbx` = 𝕩
-- `\bby` = 𝕪
-- `\bbz` = 𝕫
-- `\bbzero` = 𝟘
-- `\because` = ∵
-- `\benzenr` = ⏣
-- `\beta` = β
-- `\beth` = ℶ
-- `\between` = ≬
-- `\bfA` = 𝐀
-- `\bfAlpha` = 𝚨
-- `\bfB` = 𝐁
-- `\bfBeta` = 𝚩
-- `\bfC` = 𝐂
-- `\bfChi` = 𝚾
-- `\bfD` = 𝐃
-- `\bfDelta` = 𝚫
-- `\bfDigamma` = 𝟊
-- `\bfE` = 𝐄
-- `\bfEpsilon` = 𝚬
-- `\bfEta` = 𝚮
-- `\bfF` = 𝐅
-- `\bfG` = 𝐆
-- `\bfGamma` = 𝚪
-- `\bfH` = 𝐇
-- `\bfI` = 𝐈
-- `\bfIota` = 𝚰
-- `\bfJ` = 𝐉
-- `\bfK` = 𝐊
-- `\bfKappa` = 𝚱
-- `\bfL` = 𝐋
-- `\bfLambda` = 𝚲
-- `\bfM` = 𝐌
-- `\bfMu` = 𝚳
-- `\bfN` = 𝐍
-- `\bfNu` = 𝚴
-- `\bfO` = 𝐎
-- `\bfOmega` = 𝛀
-- `\bfOmicron` = 𝚶
-- `\bfP` = 𝐏
-- `\bfPhi` = 𝚽
-- `\bfPi` = 𝚷
-- `\bfPsi` = 𝚿
-- `\bfQ` = 𝐐
-- `\bfR` = 𝐑
-- `\bfRho` = 𝚸
-- `\bfS` = 𝐒
-- `\bfSigma` = 𝚺
-- `\bfT` = 𝐓
-- `\bfTau` = 𝚻
-- `\bfTheta` = 𝚯
-- `\bfU` = 𝐔
-- `\bfUpsilon` = 𝚼
-- `\bfV` = 𝐕
-- `\bfW` = 𝐖
-- `\bfX` = 𝐗
-- `\bfXi` = 𝚵
-- `\bfY` = 𝐘
-- `\bfZ` = 𝐙
-- `\bfZeta` = 𝚭
-- `\bfa` = 𝐚
-- `\bfalpha` = 𝛂
-- `\bfb` = 𝐛
-- `\bfbeta` = 𝛃
-- `\bfc` = 𝐜
-- `\bfchi` = 𝛘
-- `\bfd` = 𝐝
-- `\bfdelta` = 𝛅
-- `\bfdigamma` = 𝟋
-- `\bfe` = 𝐞
-- `\bfeight` = 𝟖
-- `\bfepsilon` = 𝛆
-- `\bfeta` = 𝛈
-- `\bff` = 𝐟
-- `\bffive` = 𝟓
-- `\bffour` = 𝟒
-- `\bfg` = 𝐠
-- `\bfgamma` = 𝛄
-- `\bfh` = 𝐡
-- `\bfi` = 𝐢
-- `\bfiota` = 𝛊
-- `\bfj` = 𝐣
-- `\bfk` = 𝐤
-- `\bfkappa` = 𝛋
-- `\bfl` = 𝐥
-- `\bflambda` = 𝛌
-- `\bfm` = 𝐦
-- `\bfmu` = 𝛍
-- `\bfn` = 𝐧
-- `\bfnabla` = 𝛁
-- `\bfnine` = 𝟗
-- `\bfnu` = 𝛎
-- `\bfo` = 𝐨
-- `\bfomega` = 𝛚
-- `\bfomicron` = 𝛐
-- `\bfone` = 𝟏
-- `\bfp` = 𝐩
-- `\bfpartial` = 𝛛
-- `\bfphi` = 𝛟
-- `\bfpi` = 𝛑
-- `\bfpsi` = 𝛙
-- `\bfq` = 𝐪
-- `\bfr` = 𝐫
-- `\bfrakA` = 𝕬
-- `\bfrakB` = 𝕭
-- `\bfrakC` = 𝕮
-- `\bfrakD` = 𝕯
-- `\bfrakE` = 𝕰
-- `\bfrakF` = 𝕱
-- `\bfrakG` = 𝕲
-- `\bfrakH` = 𝕳
-- `\bfrakI` = 𝕴
-- `\bfrakJ` = 𝕵
-- `\bfrakK` = 𝕶
-- `\bfrakL` = 𝕷
-- `\bfrakM` = 𝕸
-- `\bfrakN` = 𝕹
-- `\bfrakO` = 𝕺
-- `\bfrakP` = 𝕻
-- `\bfrakQ` = 𝕼
-- `\bfrakR` = 𝕽
-- `\bfrakS` = 𝕾
-- `\bfrakT` = 𝕿
-- `\bfrakU` = 𝖀
-- `\bfrakV` = 𝖁
-- `\bfrakW` = 𝖂
-- `\bfrakX` = 𝖃
-- `\bfrakY` = 𝖄
-- `\bfrakZ` = 𝖅
-- `\bfraka` = 𝖆
-- `\bfrakb` = 𝖇
-- `\bfrakc` = 𝖈
-- `\bfrakd` = 𝖉
-- `\bfrake` = 𝖊
-- `\bfrakf` = 𝖋
-- `\bfrakg` = 𝖌
-- `\bfrakh` = 𝖍
-- `\bfraki` = 𝖎
-- `\bfrakj` = 𝖏
-- `\bfrakk` = 𝖐
-- `\bfrakl` = 𝖑
-- `\bfrakm` = 𝖒
-- `\bfrakn` = 𝖓
-- `\bfrako` = 𝖔
-- `\bfrakp` = 𝖕
-- `\bfrakq` = 𝖖
-- `\bfrakr` = 𝖗
-- `\bfraks` = 𝖘
-- `\bfrakt` = 𝖙
-- `\bfraku` = 𝖚
-- `\bfrakv` = 𝖛
-- `\bfrakw` = 𝖜
-- `\bfrakx` = 𝖝
-- `\bfraky` = 𝖞
-- `\bfrakz` = 𝖟
-- `\bfrho` = 𝛒
-- `\bfs` = 𝐬
-- `\bfseven` = 𝟕
-- `\bfsigma` = 𝛔
-- `\bfsix` = 𝟔
-- `\bft` = 𝐭
-- `\bftau` = 𝛕
-- `\bftheta` = 𝛉
-- `\bfthree` = 𝟑
-- `\bftwo` = 𝟐
-- `\bfu` = 𝐮
-- `\bfupsilon` = 𝛖
-- `\bfv` = 𝐯
-- `\bfvarTheta` = 𝚹
-- `\bfvarepsilon` = 𝛜
-- `\bfvarkappa` = 𝛞
-- `\bfvarphi` = 𝛗
-- `\bfvarpi` = 𝛡
-- `\bfvarrho` = 𝛠
-- `\bfvarsigma` = 𝛓
-- `\bfvartheta` = 𝛝
-- `\bfw` = 𝐰
-- `\bfx` = 𝐱
-- `\bfxi` = 𝛏
-- `\bfy` = 𝐲
-- `\bfz` = 𝐳
-- `\bfzero` = 𝟎
-- `\bfzeta` = 𝛇
-- `\biA` = 𝑨
-- `\biAlpha` = 𝜜
-- `\biB` = 𝑩
-- `\biBeta` = 𝜝
-- `\biC` = 𝑪
-- `\biChi` = 𝜲
-- `\biD` = 𝑫
-- `\biDelta` = 𝜟
-- `\biE` = 𝑬
-- `\biEpsilon` = 𝜠
-- `\biEta` = 𝜢
-- `\biF` = 𝑭
-- `\biG` = 𝑮
-- `\biGamma` = 𝜞
-- `\biH` = 𝑯
-- `\biI` = 𝑰
-- `\biIota` = 𝜤
-- `\biJ` = 𝑱
-- `\biK` = 𝑲
-- `\biKappa` = 𝜥
-- `\biL` = 𝑳
-- `\biLambda` = 𝜦
-- `\biM` = 𝑴
-- `\biMu` = 𝜧
-- `\biN` = 𝑵
-- `\biNu` = 𝜨
-- `\biO` = 𝑶
-- `\biOmega` = 𝜴
-- `\biOmicron` = 𝜪
-- `\biP` = 𝑷
-- `\biPhi` = 𝜱
-- `\biPi` = 𝜫
-- `\biPsi` = 𝜳
-- `\biQ` = 𝑸
-- `\biR` = 𝑹
-- `\biRho` = 𝜬
-- `\biS` = 𝑺
-- `\biSigma` = 𝜮
-- `\biT` = 𝑻
-- `\biTau` = 𝜯
-- `\biTheta` = 𝜣
-- `\biU` = 𝑼
-- `\biUpsilon` = 𝜰
-- `\biV` = 𝑽
-- `\biW` = 𝑾
-- `\biX` = 𝑿
-- `\biXi` = 𝜩
-- `\biY` = 𝒀
-- `\biZ` = 𝒁
-- `\biZeta` = 𝜡
-- `\bia` = 𝒂
-- `\bialpha` = 𝜶
-- `\bib` = 𝒃
-- `\bibeta` = 𝜷
-- `\bic` = 𝒄
-- `\bichi` = 𝝌
-- `\bid` = 𝒅
-- `\bidelta` = 𝜹
-- `\bie` = 𝒆
-- `\biepsilon` = 𝜺
-- `\bieta` = 𝜼
-- `\bif` = 𝒇
-- `\big` = 𝒈
-- `\bigamma` = 𝜸
-- `\bigblacktriangledown` = ▼
-- `\bigblacktriangleup` = ▲
-- `\bigbot` = ⟘
-- `\bigcap` = ⋂
-- `\bigcirc` = ○
-- `\bigcup` = ⋃
-- `\bigcupdot` = ⨃
-- `\bigodot` = ⨀
-- `\bigoplus` = ⨁
-- `\bigotimes` = ⨂
-- `\bigslopedvee` = ⩗
-- `\bigslopedwedge` = ⩘
-- `\bigsqcap` = ⨅
-- `\bigsqcup` = ⨆
-- `\bigstar` = ★
-- `\bigtimes` = ⨉
-- `\bigtop` = ⟙
-- `\bigtriangledown` = ▽
-- `\bigtriangleup` = △
-- `\biguplus` = ⨄
-- `\bigvee` = ⋁
-- `\bigwedge` = ⋀
-- `\bigwhitestar` = ☆
-- `\bih` = 𝒉
-- `\bii` = 𝒊
-- `\biiota` = 𝜾
-- `\bij` = 𝒋
-- `\bik` = 𝒌
-- `\bikappa` = 𝜿
-- `\bil` = 𝒍
-- `\bilambda` = 𝝀
-- `\bim` = 𝒎
-- `\bimu` = 𝝁
-- `\bin` = 𝒏
-- `\binabla` = 𝜵
-- `\binu` = 𝝂
-- `\bio` = 𝒐
-- `\biomega` = 𝝎
-- `\biomicron` = 𝝄
-- `\bip` = 𝒑
-- `\bipartial` = 𝝏
-- `\biphi` = 𝝋
-- `\bipi` = 𝝅
-- `\bipsi` = 𝝍
-- `\biq` = 𝒒
-- `\bir` = 𝒓
-- `\birho` = 𝝆
-- `\bis` = 𝒔
-- `\bisansA` = 𝘼
-- `\bisansAlpha` = 𝞐
-- `\bisansB` = 𝘽
-- `\bisansBeta` = 𝞑
-- `\bisansC` = 𝘾
-- `\bisansChi` = 𝞦
-- `\bisansD` = 𝘿
-- `\bisansDelta` = 𝞓
-- `\bisansE` = 𝙀
-- `\bisansEpsilon` = 𝞔
-- `\bisansEta` = 𝞖
-- `\bisansF` = 𝙁
-- `\bisansG` = 𝙂
-- `\bisansGamma` = 𝞒
-- `\bisansH` = 𝙃
-- `\bisansI` = 𝙄
-- `\bisansIota` = 𝞘
-- `\bisansJ` = 𝙅
-- `\bisansK` = 𝙆
-- `\bisansKappa` = 𝞙
-- `\bisansL` = 𝙇
-- `\bisansLambda` = 𝞚
-- `\bisansM` = 𝙈
-- `\bisansMu` = 𝞛
-- `\bisansN` = 𝙉
-- `\bisansNu` = 𝞜
-- `\bisansO` = 𝙊
-- `\bisansOmega` = 𝞨
-- `\bisansOmicron` = 𝞞
-- `\bisansP` = 𝙋
-- `\bisansPhi` = 𝞥
-- `\bisansPi` = 𝞟
-- `\bisansPsi` = 𝞧
-- `\bisansQ` = 𝙌
-- `\bisansR` = 𝙍
-- `\bisansRho` = 𝞠
-- `\bisansS` = 𝙎
-- `\bisansSigma` = 𝞢
-- `\bisansT` = 𝙏
-- `\bisansTau` = 𝞣
-- `\bisansTheta` = 𝞗
-- `\bisansU` = 𝙐
-- `\bisansUpsilon` = 𝞤
-- `\bisansV` = 𝙑
-- `\bisansW` = 𝙒
-- `\bisansX` = 𝙓
-- `\bisansXi` = 𝞝
-- `\bisansY` = 𝙔
-- `\bisansZ` = 𝙕
-- `\bisansZeta` = 𝞕
-- `\bisansa` = 𝙖
-- `\bisansalpha` = 𝞪
-- `\bisansb` = 𝙗
-- `\bisansbeta` = 𝞫
-- `\bisansc` = 𝙘
-- `\bisanschi` = 𝟀
-- `\bisansd` = 𝙙
-- `\bisansdelta` = 𝞭
-- `\bisanse` = 𝙚
-- `\bisansepsilon` = 𝞮
-- `\bisanseta` = 𝞰
-- `\bisansf` = 𝙛
-- `\bisansg` = 𝙜
-- `\bisansgamma` = 𝞬
-- `\bisansh` = 𝙝
-- `\bisansi` = 𝙞
-- `\bisansiota` = 𝞲
-- `\bisansj` = 𝙟
-- `\bisansk` = 𝙠
-- `\bisanskappa` = 𝞳
-- `\bisansl` = 𝙡
-- `\bisanslambda` = 𝞴
-- `\bisansm` = 𝙢
-- `\bisansmu` = 𝞵
-- `\bisansn` = 𝙣
-- `\bisansnabla` = 𝞩
-- `\bisansnu` = 𝞶
-- `\bisanso` = 𝙤
-- `\bisansomega` = 𝟂
-- `\bisansomicron` = 𝞸
-- `\bisansp` = 𝙥
-- `\bisanspartial` = 𝟃
-- `\bisansphi` = 𝞿
-- `\bisanspi` = 𝞹
-- `\bisanspsi` = 𝟁
-- `\bisansq` = 𝙦
-- `\bisansr` = 𝙧
-- `\bisansrho` = 𝞺
-- `\bisanss` = 𝙨
-- `\bisanssigma` = 𝞼
-- `\bisanst` = 𝙩
-- `\bisanstau` = 𝞽
-- `\bisanstheta` = 𝞱
-- `\bisansu` = 𝙪
-- `\bisansupsilon` = 𝞾
-- `\bisansv` = 𝙫
-- `\bisansvarTheta` = 𝞡
-- `\bisansvarepsilon` = 𝟄
-- `\bisansvarkappa` = 𝟆
-- `\bisansvarphi` = 𝟇
-- `\bisansvarpi` = 𝟉
-- `\bisansvarrho` = 𝟈
-- `\bisansvarsigma` = 𝞻
-- `\bisansvartheta` = 𝟅
-- `\bisansw` = 𝙬
-- `\bisansx` = 𝙭
-- `\bisansxi` = 𝞷
-- `\bisansy` = 𝙮
-- `\bisansz` = 𝙯
-- `\bisanszeta` = 𝞯
-- `\bisigma` = 𝝈
-- `\bit` = 𝒕
-- `\bitau` = 𝝉
-- `\bitheta` = 𝜽
-- `\biu` = 𝒖
-- `\biupsilon` = 𝝊
-- `\biv` = 𝒗
-- `\bivarTheta` = 𝜭
-- `\bivarepsilon` = 𝝐
-- `\bivarkappa` = 𝝒
-- `\bivarphi` = 𝝓
-- `\bivarpi` = 𝝕
-- `\bivarrho` = 𝝔
-- `\bivarsigma` = 𝝇
-- `\bivartheta` = 𝝑
-- `\biw` = 𝒘
-- `\bix` = 𝒙
-- `\bixi` = 𝝃
-- `\biy` = 𝒚
-- `\biz` = 𝒛
-- `\bizeta` = 𝜻
-- `\bkarow` = ⤍
-- `\blackcircledrightdot` = ⚈
-- `\blackcircledtwodots` = ⚉
-- `\blackcircleulquadwhite` = ◕
-- `\blackinwhitediamond` = ◈
-- `\blackinwhitesquare` = ▣
-- `\blacklefthalfcircle` = ◖
-- `\blacklozenge` = ⧫
-- `\blackpointerleft` = ◄
-- `\blackpointerright` = ►
-- `\blackrighthalfcircle` = ◗
-- `\blacksmiley` = ☻
-- `\blacksquare` = ■
-- `\blacktriangle` = ▴
-- `\blacktriangledown` = ▾
-- `\blacktriangleleft` = ◀
-- `\blacktriangleright` = ▶
-- `\blanksymbol` = ␢
-- `\blkhorzoval` = ⬬
-- `\blkvertoval` = ⬮
-- `\blockfull` = █
-- `\blockhalfshaded` = ▒
-- `\blocklefthalf` = ▌
-- `\blocklowhalf` = ▄
-- `\blockqtrshaded` = ░
-- `\blockrighthalf` = ▐
-- `\blockthreeqtrshaded` = ▓
-- `\blockuphalf` = ▀
-- `\bot` = ⊥
-- `\botsemicircle` = ◡
-- `\bowtie` = ⋈
-- `\boxast` = ⧆
-- `\boxbar` = ◫
-- `\boxbslash` = ⧅
-- `\boxcircle` = ⧇
-- `\boxdiag` = ⧄
-- `\boxdot` = ⊡
-- `\boxminus` = ⊟
-- `\boxplus` = ⊞
-- `\boxquestion` = ⍰
-- `\boxtimes` = ⊠
-- `\boxupcaret` = ⍓
-- `\breve` = ̆
-- `\brokenbar` = ¦
-- `\bsansA` = 𝗔
-- `\bsansAlpha` = 𝝖
-- `\bsansB` = 𝗕
-- `\bsansBeta` = 𝝗
-- `\bsansC` = 𝗖
-- `\bsansChi` = 𝝬
-- `\bsansD` = 𝗗
-- `\bsansDelta` = 𝝙
-- `\bsansE` = 𝗘
-- `\bsansEpsilon` = 𝝚
-- `\bsansEta` = 𝝜
-- `\bsansF` = 𝗙
-- `\bsansG` = 𝗚
-- `\bsansGamma` = 𝝘
-- `\bsansH` = 𝗛
-- `\bsansI` = 𝗜
-- `\bsansIota` = 𝝞
-- `\bsansJ` = 𝗝
-- `\bsansK` = 𝗞
-- `\bsansKappa` = 𝝟
-- `\bsansL` = 𝗟
-- `\bsansLambda` = 𝝠
-- `\bsansM` = 𝗠
-- `\bsansMu` = 𝝡
-- `\bsansN` = 𝗡
-- `\bsansNu` = 𝝢
-- `\bsansO` = 𝗢
-- `\bsansOmega` = 𝝮
-- `\bsansOmicron` = 𝝤
-- `\bsansP` = 𝗣
-- `\bsansPhi` = 𝝫
-- `\bsansPi` = 𝝥
-- `\bsansPsi` = 𝝭
-- `\bsansQ` = 𝗤
-- `\bsansR` = 𝗥
-- `\bsansRho` = 𝝦
-- `\bsansS` = 𝗦
-- `\bsansSigma` = 𝝨
-- `\bsansT` = 𝗧
-- `\bsansTau` = 𝝩
-- `\bsansTheta` = 𝝝
-- `\bsansU` = 𝗨
-- `\bsansUpsilon` = 𝝪
-- `\bsansV` = 𝗩
-- `\bsansW` = 𝗪
-- `\bsansX` = 𝗫
-- `\bsansXi` = 𝝣
-- `\bsansY` = 𝗬
-- `\bsansZ` = 𝗭
-- `\bsansZeta` = 𝝛
-- `\bsansa` = 𝗮
-- `\bsansalpha` = 𝝰
-- `\bsansb` = 𝗯
-- `\bsansbeta` = 𝝱
-- `\bsansc` = 𝗰
-- `\bsanschi` = 𝞆
-- `\bsansd` = 𝗱
-- `\bsansdelta` = 𝝳
-- `\bsanse` = 𝗲
-- `\bsanseight` = 𝟴
-- `\bsansepsilon` = 𝝴
-- `\bsanseta` = 𝝶
-- `\bsansf` = 𝗳
-- `\bsansfive` = 𝟱
-- `\bsansfour` = 𝟰
-- `\bsansg` = 𝗴
-- `\bsansgamma` = 𝝲
-- `\bsansh` = 𝗵
-- `\bsansi` = 𝗶
-- `\bsansiota` = 𝝸
-- `\bsansj` = 𝗷
-- `\bsansk` = 𝗸
-- `\bsanskappa` = 𝝹
-- `\bsansl` = 𝗹
-- `\bsanslambda` = 𝝺
-- `\bsansm` = 𝗺
-- `\bsansmu` = 𝝻
-- `\bsansn` = 𝗻
-- `\bsansnabla` = 𝝯
-- `\bsansnine` = 𝟵
-- `\bsansnu` = 𝝼
-- `\bsanso` = 𝗼
-- `\bsansomega` = 𝞈
-- `\bsansomicron` = 𝝾
-- `\bsansone` = 𝟭
-- `\bsansp` = 𝗽
-- `\bsanspartial` = 𝞉
-- `\bsansphi` = 𝞅
-- `\bsanspi` = 𝝿
-- `\bsanspsi` = 𝞇
-- `\bsansq` = 𝗾
-- `\bsansr` = 𝗿
-- `\bsansrho` = 𝞀
-- `\bsanss` = 𝘀
-- `\bsansseven` = 𝟳
-- `\bsanssigma` = 𝞂
-- `\bsanssix` = 𝟲
-- `\bsanst` = 𝘁
-- `\bsanstau` = 𝞃
-- `\bsanstheta` = 𝝷
-- `\bsansthree` = 𝟯
-- `\bsanstwo` = 𝟮
-- `\bsansu` = 𝘂
-- `\bsansupsilon` = 𝞄
-- `\bsansv` = 𝘃
-- `\bsansvarTheta` = 𝝧
-- `\bsansvarepsilon` = 𝞊
-- `\bsansvarkappa` = 𝞌
-- `\bsansvarphi` = 𝞍
-- `\bsansvarpi` = 𝞏
-- `\bsansvarrho` = 𝞎
-- `\bsansvarsigma` = 𝞁
-- `\bsansvartheta` = 𝞋
-- `\bsansw` = 𝘄
-- `\bsansx` = 𝘅
-- `\bsansxi` = 𝝽
-- `\bsansy` = 𝘆
-- `\bsansz` = 𝘇
-- `\bsanszero` = 𝟬
-- `\bsanszeta` = 𝝵
-- `\bscrA` = 𝓐
-- `\bscrB` = 𝓑
-- `\bscrC` = 𝓒
-- `\bscrD` = 𝓓
-- `\bscrE` = 𝓔
-- `\bscrF` = 𝓕
-- `\bscrG` = 𝓖
-- `\bscrH` = 𝓗
-- `\bscrI` = 𝓘
-- `\bscrJ` = 𝓙
-- `\bscrK` = 𝓚
-- `\bscrL` = 𝓛
-- `\bscrM` = 𝓜
-- `\bscrN` = 𝓝
-- `\bscrO` = 𝓞
-- `\bscrP` = 𝓟
-- `\bscrQ` = 𝓠
-- `\bscrR` = 𝓡
-- `\bscrS` = 𝓢
-- `\bscrT` = 𝓣
-- `\bscrU` = 𝓤
-- `\bscrV` = 𝓥
-- `\bscrW` = 𝓦
-- `\bscrX` = 𝓧
-- `\bscrY` = 𝓨
-- `\bscrZ` = 𝓩
-- `\bscra` = 𝓪
-- `\bscrb` = 𝓫
-- `\bscrc` = 𝓬
-- `\bscrd` = 𝓭
-- `\bscre` = 𝓮
-- `\bscrf` = 𝓯
-- `\bscrg` = 𝓰
-- `\bscrh` = 𝓱
-- `\bscri` = 𝓲
-- `\bscrj` = 𝓳
-- `\bscrk` = 𝓴
-- `\bscrl` = 𝓵
-- `\bscrm` = 𝓶
-- `\bscrn` = 𝓷
-- `\bscro` = 𝓸
-- `\bscrp` = 𝓹
-- `\bscrq` = 𝓺
-- `\bscrr` = 𝓻
-- `\bscrs` = 𝓼
-- `\bscrt` = 𝓽
-- `\bscru` = 𝓾
-- `\bscrv` = 𝓿
-- `\bscrw` = 𝔀
-- `\bscrx` = 𝔁
-- `\bscry` = 𝔂
-- `\bscrz` = 𝔃
-- `\bsimilarleftarrow` = ⭁
-- `\bsimilarrightarrow` = ⭇
-- `\bsolhsub` = ⟈
-- `\btdl` = ɬ
-- `\btimes` = ⨲
-- `\bullet` = •
-- `\bullseye` = ◎
-- `\bumpeq` = ≏
-- `\bumpeqq` = ⪮
-- `\c` = ̧
-- `\cancer` = ♋
-- `\candra` = ̐
-- `\cap` = ∩
-- `\capdot` = ⩀
-- `\capricornus` = ♑
-- `\capwedge` = ⩄
-- `\carriagereturn` = ↵
-- `\cbrt` = ∛
-- `\cdot` = ⋅
-- `\cdotp` = ·
-- `\cdots` = ⋯
-- `\check` = ̌
-- `\checkmark` = ✓
-- `\chi` = χ
-- `\circ` = ∘
-- `\circeq` = ≗
-- `\circlearrowleft` = ↺
-- `\circlearrowright` = ↻
-- `\circledR` = ®
-- `\circledS` = Ⓢ
-- `\circledast` = ⊛
-- `\circledbullet` = ⦿
-- `\circledcirc` = ⊚
-- `\circleddash` = ⊝
-- `\circledequal` = ⊜
-- `\circledparallel` = ⦷
-- `\circledrightdot` = ⚆
-- `\circledstar` = ✪
-- `\circledtwodots` = ⚇
-- `\circledwhitebullet` = ⦾
-- `\circlellquad` = ◵
-- `\circlelrquad` = ◶
-- `\circleonleftarrow` = ⬰
-- `\circleonrightarrow` = ⇴
-- `\circletophalfblack` = ◓
-- `\circleulquad` = ◴
-- `\circleurquad` = ◷
-- `\circleurquadblack` = ◔
-- `\circlevertfill` = ◍
-- `\cirfb` = ◒
-- `\cirfl` = ◐
-- `\cirfnint` = ⨐
-- `\cirfr` = ◑
-- `\clockoint` = ⨏
-- `\clomeg` = ɷ
-- `\closedvarcap` = ⩍
-- `\closedvarcup` = ⩌
-- `\closedvarcupsmashprod` = ⩐
-- `\clubsuit` = ♣
-- `\clwintegral` = ∱
-- `\coloneq` = ≔
-- `\commaminus` = ⨩
-- `\complement` = ∁
-- `\cong` = ≅
-- `\congdot` = ⩭
-- `\conictaper` = ⌲
-- `\conjquant` = ⨇
-- `\coprod` = ∐
-- `\copyright` = ©
-- `\csub` = ⫏
-- `\csube` = ⫑
-- `\csup` = ⫐
-- `\csupe` = ⫒
-- `\cup` = ∪
-- `\cupdot` = ⊍
-- `\cupvee` = ⩅
-- `\curlyeqprec` = ⋞
-- `\curlyeqsucc` = ⋟
-- `\curlyvee` = ⋎
-- `\curlywedge` = ⋏
-- `\curvearrowleft` = ↶
-- `\curvearrowright` = ↷
-- `\dagger` = †
-- `\daleth` = ℸ
-- `\danger` = ☡
-- `\dashV` = ⫣
-- `\dashleftharpoondown` = ⥫
-- `\dashrightharpoondown` = ⥭
-- `\dashv` = ⊣
-- `\dbkarow` = ⤏
-- `\dblarrowupdown` = ⇅
-- `\ddagger` = ‡
-- `\ddddot` = ⃜
-- `\dddot` = ⃛
-- `\ddfnc` = ⦙
-- `\ddot` = ̈
-- `\ddots` = ⋱
-- `\ddotseq` = ⩷
-- `\defas` = ⧋
-- `\degree` = °
-- `\del` = ∇
-- `\delta` = δ
-- `\dh` = ð
-- `\diagdown` = ╲
-- `\diagup` = ╱
-- `\diameter` = ⌀
-- `\diamond` = ⋄
-- `\diamondbotblack` = ⬙
-- `\diamondleftarrow` = ⤝
-- `\diamondleftarrowbar` = ⤟
-- `\diamondleftblack` = ⬖
-- `\diamondrightblack` = ⬗
-- `\diamondsuit` = ♢
-- `\diamondtopblack` = ⬘
-- `\dicei` = ⚀
-- `\diceii` = ⚁
-- `\diceiii` = ⚂
-- `\diceiv` = ⚃
-- `\dicev` = ⚄
-- `\dicevi` = ⚅
-- `\digamma` = ϝ
-- `\dingasterisk` = ✽
-- `\disin` = ⋲
-- `\disjquant` = ⨈
-- `\div` = ÷
-- `\divideontimes` = ⋇
-- `\dj` = đ
-- `\dlcorn` = ⎣
-- `\dot` = ̇
-- `\doteq` = ≐
-- `\dotequiv` = ⩧
-- `\dotminus` = ∸
-- `\dotplus` = ∔
-- `\dots` = …
-- `\dotsim` = ⩪
-- `\dotsminusdots` = ∺
-- `\dottedcircle` = ◌
-- `\dottedsquare` = ⬚
-- `\dottimes` = ⨰
-- `\doublebarvee` = ⩢
-- `\doublepipe` = ǂ
-- `\doubleplus` = ⧺
-- `\downarrow` = ↓
-- `\downarrowbarred` = ⤈
-- `\downdasharrow` = ⇣
-- `\downdownarrows` = ⇊
-- `\downharpoonleft` = ⇃
-- `\downharpoonright` = ⇂
-- `\downharpoonsleftright` = ⥥
-- `\downwhitearrow` = ⇩
-- `\downzigzagarrow` = ↯
-- `\draftingarrow` = ➛
-- `\drbkarrow` = ⤐
-- `\droang` = ̚
-- `\dshfnc` = ┆
-- `\dsol` = ⧶
-- `\dualmap` = ⧟
-- `\dyogh` = ʤ
-- `\egsdot` = ⪘
-- `\eighthnote` = ♪
-- `\elinters` = ⏧
-- `\ell` = ℓ
-- `\elsdot` = ⪗
-- `\emdash` = —
-- `\emptyset` = ∅
-- `\emptysetoarr` = ⦳
-- `\emptysetoarrl` = ⦴
-- `\emptysetobar` = ⦱
-- `\emptysetocirc` = ⦲
-- `\enclosecircle` = ⃝
-- `\enclosediamond` = ⃟
-- `\enclosesquare` = ⃞
-- `\enclosetriangle` = ⃤
-- `\endash` = –
-- `\enspace` =  
-- `\eparsl` = ⧣
-- `\epsilon` = ϵ
-- `\eqcirc` = ≖
-- `\eqcolon` = ≕
-- `\eqdef` = ≝
-- `\eqdot` = ⩦
-- `\eqeqeq` = ⩶
-- `\eqgtr` = ⋝
-- `\eqless` = ⋜
-- `\eqqgtr` = ⪚
-- `\eqqless` = ⪙
-- `\eqqplus` = ⩱
-- `\eqqsim` = ⩳
-- `\eqqslantgtr` = ⪜
-- `\eqqslantless` = ⪛
-- `\eqsim` = ≂
-- `\eqslantgtr` = ⪖
-- `\eqslantless` = ⪕
-- `\equalleftarrow` = ⭀
-- `\equalparallel` = ⋕
-- `\equiv` = ≡
-- `\equivDD` = ⩸
-- `\eqvparsl` = ⧥
-- `\esh` = ʃ
-- `\eta` = η
-- `\eth` = ð
-- `\euler` = ℯ
-- `\eulermascheroni` = ℇ
-- `\euro` = €
-- `\exclamdown` = ¡
-- `\exists` = ∃
-- `\fallingdotseq` = ≒
-- `\fdiagovnearrow` = ⤯
-- `\fdiagovrdiag` = ⤬
-- `\female` = ♀
-- `\fhr` = ɾ
-- `\fisheye` = ◉
-- `\flat` = ♭
-- `\fltns` = ⏥
-- `\forall` = ∀
-- `\forks` = ⫝̸
-- `\forksnot` = ⫝
-- `\forkv` = ⫙
-- `\fourthroot` = ∜
-- `\frakA` = 𝔄
-- `\frakB` = 𝔅
-- `\frakC` = ℭ
-- `\frakD` = 𝔇
-- `\frakE` = 𝔈
-- `\frakF` = 𝔉
-- `\frakG` = 𝔊
-- `\frakH` = ℌ
-- `\frakJ` = 𝔍
-- `\frakK` = 𝔎
-- `\frakL` = 𝔏
-- `\frakM` = 𝔐
-- `\frakN` = 𝔑
-- `\frakO` = 𝔒
-- `\frakP` = 𝔓
-- `\frakQ` = 𝔔
-- `\frakS` = 𝔖
-- `\frakT` = 𝔗
-- `\frakU` = 𝔘
-- `\frakV` = 𝔙
-- `\frakW` = 𝔚
-- `\frakX` = 𝔛
-- `\frakY` = 𝔜
-- `\frakZ` = ℨ
-- `\fraka` = 𝔞
-- `\frakb` = 𝔟
-- `\frakc` = 𝔠
-- `\frakd` = 𝔡
-- `\frake` = 𝔢
-- `\frakf` = 𝔣
-- `\frakg` = 𝔤
-- `\frakh` = 𝔥
-- `\fraki` = 𝔦
-- `\frakj` = 𝔧
-- `\frakk` = 𝔨
-- `\frakl` = 𝔩
-- `\frakm` = 𝔪
-- `\frakn` = 𝔫
-- `\frako` = 𝔬
-- `\frakp` = 𝔭
-- `\frakq` = 𝔮
-- `\frakr` = 𝔯
-- `\fraks` = 𝔰
-- `\frakt` = 𝔱
-- `\fraku` = 𝔲
-- `\frakv` = 𝔳
-- `\frakw` = 𝔴
-- `\frakx` = 𝔵
-- `\fraky` = 𝔶
-- `\frakz` = 𝔷
-- `\frown` = ⌢
-- `\fullouterjoin` = ⟗
-- `\gamma` = γ
-- `\ge` = ≥
-- `\gemini` = ♊
-- `\geq` = ≥
-- `\geqq` = ≧
-- `\geqqslant` = ⫺
-- `\geqslant` = ⩾
-- `\gescc` = ⪩
-- `\gesdot` = ⪀
-- `\gesdoto` = ⪂
-- `\gesdotol` = ⪄
-- `\gesles` = ⪔
-- `\gg` = ≫
-- `\ggg` = ⋙
-- `\gggnest` = ⫸
-- `\gimel` = ℷ
-- `\glE` = ⪒
-- `\gla` = ⪥
-- `\glj` = ⪤
-- `\glst` = ʔ
-- `\gnapprox` = ⪊
-- `\gneq` = ⪈
-- `\gneqq` = ≩
-- `\gnsim` = ⋧
-- `\grave` = ̀
-- `\gsime` = ⪎
-- `\gsiml` = ⪐
-- `\gtcc` = ⪧
-- `\gtcir` = ⩺
-- `\gtquest` = ⩼
-- `\gtrapprox` = ⪆
-- `\gtrdot` = ⋗
-- `\gtreqless` = ⋛
-- `\gtreqqless` = ⪌
-- `\gtrless` = ≷
-- `\gtrsim` = ≳
-- `\guilsinglleft` = ‹
-- `\guilsinglright` = ›
-- `\gvertneqq` = ≩︀
-- `\hat` = ̂
-- `\hatapprox` = ⩯
-- `\hbar` = ħ
-- `\heartsuit` = ♡
-- `\hermaphrodite` = ⚥
-- `\hermitconjmatrix` = ⊹
-- `\hexagon` = ⎔
-- `\hexagonblack` = ⬣
-- `\highminus` = ¯
-- `\hksearow` = ⤥
-- `\hkswarow` = ⤦
-- `\hlmrk` = ˑ
-- `\hookleftarrow` = ↩
-- `\hookrightarrow` = ↪
-- `\house` = ⌂
-- `\hrectangle` = ▭
-- `\hrectangleblack` = ▬
-- `\hslash` = ℏ
-- `\hspace` =  
-- `\hvlig` = ƕ
-- `\iff` = ⟺
-- `\iiiint` = ⨌
-- `\iiint` = ∭
-- `\iint` = ∬
-- `\image` = ⊷
-- `\imath` = ı
-- `\impliedby` = ⟸
-- `\implies` = ⟹
-- `\in` = ∈
-- `\increment` = ∆
-- `\infty` = ∞
-- `\inglst` = ʖ
-- `\int` = ∫
-- `\intBar` = ⨎
-- `\intbar` = ⨍
-- `\intcap` = ⨙
-- `\intcup` = ⨚
-- `\intercal` = ⊺
-- `\interleave` = ⫴
-- `\intprod` = ⨼
-- `\intprodr` = ⨽
-- `\intx` = ⨘
-- `\inversewhitecircle` = ◙
-- `\invnot` = ⌐
-- `\invv` = ʌ
-- `\invw` = ʍ
-- `\invwhitelowerhalfcircle` = ◛
-- `\invwhiteupperhalfcircle` = ◚
-- `\iota` = ι
-- `\isansA` = 𝘈
-- `\isansB` = 𝘉
-- `\isansC` = 𝘊
-- `\isansD` = 𝘋
-- `\isansE` = 𝘌
-- `\isansF` = 𝘍
-- `\isansG` = 𝘎
-- `\isansH` = 𝘏
-- `\isansI` = 𝘐
-- `\isansJ` = 𝘑
-- `\isansK` = 𝘒
-- `\isansL` = 𝘓
-- `\isansM` = 𝘔
-- `\isansN` = 𝘕
-- `\isansO` = 𝘖
-- `\isansP` = 𝘗
-- `\isansQ` = 𝘘
-- `\isansR` = 𝘙
-- `\isansS` = 𝘚
-- `\isansT` = 𝘛
-- `\isansU` = 𝘜
-- `\isansV` = 𝘝
-- `\isansW` = 𝘞
-- `\isansX` = 𝘟
-- `\isansY` = 𝘠
-- `\isansZ` = 𝘡
-- `\isansa` = 𝘢
-- `\isansb` = 𝘣
-- `\isansc` = 𝘤
-- `\isansd` = 𝘥
-- `\isanse` = 𝘦
-- `\isansf` = 𝘧
-- `\isansg` = 𝘨
-- `\isansh` = 𝘩
-- `\isansi` = 𝘪
-- `\isansj` = 𝘫
-- `\isansk` = 𝘬
-- `\isansl` = 𝘭
-- `\isansm` = 𝘮
-- `\isansn` = 𝘯
-- `\isanso` = 𝘰
-- `\isansp` = 𝘱
-- `\isansq` = 𝘲
-- `\isansr` = 𝘳
-- `\isanss` = 𝘴
-- `\isanst` = 𝘵
-- `\isansu` = 𝘶
-- `\isansv` = 𝘷
-- `\isansw` = 𝘸
-- `\isansx` = 𝘹
-- `\isansy` = 𝘺
-- `\isansz` = 𝘻
-- `\isinE` = ⋹
-- `\isindot` = ⋵
-- `\isinobar` = ⋷
-- `\isins` = ⋴
-- `\isinvb` = ⋸
-- `\itA` = 𝐴
-- `\itAlpha` = 𝛢
-- `\itB` = 𝐵
-- `\itBeta` = 𝛣
-- `\itC` = 𝐶
-- `\itChi` = 𝛸
-- `\itD` = 𝐷
-- `\itDelta` = 𝛥
-- `\itE` = 𝐸
-- `\itEpsilon` = 𝛦
-- `\itEta` = 𝛨
-- `\itF` = 𝐹
-- `\itG` = 𝐺
-- `\itGamma` = 𝛤
-- `\itH` = 𝐻
-- `\itI` = 𝐼
-- `\itIota` = 𝛪
-- `\itJ` = 𝐽
-- `\itK` = 𝐾
-- `\itKappa` = 𝛫
-- `\itL` = 𝐿
-- `\itLambda` = 𝛬
-- `\itM` = 𝑀
-- `\itMu` = 𝛭
-- `\itN` = 𝑁
-- `\itNu` = 𝛮
-- `\itO` = 𝑂
-- `\itOmega` = 𝛺
-- `\itOmicron` = 𝛰
-- `\itP` = 𝑃
-- `\itPhi` = 𝛷
-- `\itPi` = 𝛱
-- `\itPsi` = 𝛹
-- `\itQ` = 𝑄
-- `\itR` = 𝑅
-- `\itRho` = 𝛲
-- `\itS` = 𝑆
-- `\itSigma` = 𝛴
-- `\itT` = 𝑇
-- `\itTau` = 𝛵
-- `\itTheta` = 𝛩
-- `\itU` = 𝑈
-- `\itUpsilon` = 𝛶
-- `\itV` = 𝑉
-- `\itW` = 𝑊
-- `\itX` = 𝑋
-- `\itXi` = 𝛯
-- `\itY` = 𝑌
-- `\itZ` = 𝑍
-- `\itZeta` = 𝛧
-- `\ita` = 𝑎
-- `\italpha` = 𝛼
-- `\itb` = 𝑏
-- `\itbeta` = 𝛽
-- `\itc` = 𝑐
-- `\itchi` = 𝜒
-- `\itd` = 𝑑
-- `\itdelta` = 𝛿
-- `\ite` = 𝑒
-- `\itepsilon` = 𝜀
-- `\iteta` = 𝜂
-- `\itf` = 𝑓
-- `\itg` = 𝑔
-- `\itgamma` = 𝛾
-- `\iti` = 𝑖
-- `\itimath` = 𝚤
-- `\itiota` = 𝜄
-- `\itj` = 𝑗
-- `\itjmath` = 𝚥
-- `\itk` = 𝑘
-- `\itkappa` = 𝜅
-- `\itl` = 𝑙
-- `\itlambda` = 𝜆
-- `\itm` = 𝑚
-- `\itmu` = 𝜇
-- `\itn` = 𝑛
-- `\itnabla` = 𝛻
-- `\itnu` = 𝜈
-- `\ito` = 𝑜
-- `\itomega` = 𝜔
-- `\itomicron` = 𝜊
-- `\itp` = 𝑝
-- `\itpartial` = 𝜕
-- `\itphi` = 𝜑
-- `\itpi` = 𝜋
-- `\itpsi` = 𝜓
-- `\itq` = 𝑞
-- `\itr` = 𝑟
-- `\itrho` = 𝜌
-- `\its` = 𝑠
-- `\itsigma` = 𝜎
-- `\itt` = 𝑡
-- `\ittau` = 𝜏
-- `\ittheta` = 𝜃
-- `\itu` = 𝑢
-- `\itupsilon` = 𝜐
-- `\itv` = 𝑣
-- `\itvarTheta` = 𝛳
-- `\itvarepsilon` = 𝜖
-- `\itvarkappa` = 𝜘
-- `\itvarphi` = 𝜙
-- `\itvarpi` = 𝜛
-- `\itvarrho` = 𝜚
-- `\itvarsigma` = 𝜍
-- `\itvartheta` = 𝜗
-- `\itw` = 𝑤
-- `\itx` = 𝑥
-- `\itxi` = 𝜉
-- `\ity` = 𝑦
-- `\itz` = 𝑧
-- `\itzeta` = 𝜁
-- `\jmath` = ȷ
-- `\join` = ⨝
-- `\jupiter` = ♃
-- `\k` = ̨
-- `\kappa` = κ
-- `\kernelcontraction` = ∻
-- `\l` = ł
-- `\lambda` = λ
-- `\langle` = ⟨
-- `\lat` = ⪫
-- `\late` = ⪭
-- `\lazysinv` = ∾
-- `\lceil` = ⌈
-- `\ldots` = …
-- `\le` = ≤
-- `\leftarrow` = ←
-- `\leftarrowapprox` = ⭊
-- `\leftarrowbackapprox` = ⭂
-- `\leftarrowbsimilar` = ⭋
-- `\leftarrowonoplus` = ⬲
-- `\leftarrowplus` = ⥆
-- `\leftarrowtail` = ↢
-- `\leftarrowtriangle` = ⇽
-- `\leftarrowx` = ⬾
-- `\leftbkarrow` = ⤌
-- `\leftcurvedarrow` = ⬿
-- `\leftdasharrow` = ⇠
-- `\leftdbkarrow` = ⤎
-- `\leftdotarrow` = ⬸
-- `\leftharpoonaccent` = ⃐
-- `\leftharpoondown` = ↽
-- `\leftharpoonsupdown` = ⥢
-- `\leftharpoonup` = ↼
-- `\leftharpoonupdash` = ⥪
-- `\leftleftarrows` = ⇇
-- `\leftmoon` = ☾
-- `\leftouterjoin` = ⟕
-- `\leftrightarrow` = ↔
-- `\leftrightarrowcircle` = ⥈
-- `\leftrightarrows` = ⇆
-- `\leftrightarrowtriangle` = ⇿
-- `\leftrightharpoondownup` = ⥋
-- `\leftrightharpoons` = ⇋
-- `\leftrightharpoonsdown` = ⥧
-- `\leftrightharpoonsup` = ⥦
-- `\leftrightharpoonupdown` = ⥊
-- `\leftrightsquigarrow` = ↭
-- `\leftsquigarrow` = ⇜
-- `\leftthreearrows` = ⬱
-- `\leftthreetimes` = ⋋
-- `\leftwavearrow` = ↜
-- `\leftwhitearrow` = ⇦
-- `\leo` = ♌
-- `\leq` = ≤
-- `\leqq` = ≦
-- `\leqqslant` = ⫹
-- `\leqslant` = ⩽
-- `\lescc` = ⪨
-- `\lesdot` = ⩿
-- `\lesdoto` = ⪁
-- `\lesdotor` = ⪃
-- `\lesges` = ⪓
-- `\lessapprox` = ⪅
-- `\lessdot` = ⋖
-- `\lesseqgtr` = ⋚
-- `\lesseqqgtr` = ⪋
-- `\lessgtr` = ≶
-- `\lesssim` = ≲
-- `\lfloor` = ⌊
-- `\lgE` = ⪑
-- `\lgblkcircle` = ⬤
-- `\lgblksquare` = ⬛
-- `\lgwhtcircle` = ◯
-- `\lgwhtsquare` = ⬜
-- `\libra` = ♎
-- `\linefeed` = ↴
-- `\ll` = ≪
-- `\llarc` = ◟
-- `\llblacktriangle` = ◣
-- `\llbracket` = ⟦
-- `\llcorner` = ⌞
-- `\lllnest` = ⫷
-- `\lltriangle` = ◺
-- `\lmoustache` = ⎰
-- `\lmrk` = ː
-- `\lnapprox` = ⪉
-- `\lneq` = ⪇
-- `\lneqq` = ≨
-- `\lnsim` = ⋦
-- `\longleftarrow` = ⟵
-- `\longleftrightarrow` = ⟷
-- `\longleftsquigarrow` = ⬳
-- `\longmapsfrom` = ⟻
-- `\longmapsto` = ⟼
-- `\longrightarrow` = ⟶
-- `\longrightsquigarrow` = ⟿
-- `\looparrowleft` = ↫
-- `\looparrowright` = ↬
-- `\low` = ˕
-- `\lowint` = ⨜
-- `\lozenge` = ◊
-- `\lpargt` = ⦠
-- `\lq` = ‘
-- `\lrarc` = ◞
-- `\lrblacktriangle` = ◢
-- `\lrcorner` = ⌟
-- `\lrtriangle` = ◿
-- `\lrtriangleeq` = ⧡
-- `\lsime` = ⪍
-- `\lsimg` = ⪏
-- `\lsqhook` = ⫍
-- `\ltcc` = ⪦
-- `\ltcir` = ⩹
-- `\ltimes` = ⋉
-- `\ltlmr` = ɱ
-- `\ltln` = ɲ
-- `\ltphi` = ɸ
-- `\ltquest` = ⩻
-- `\lvboxline` = ⎸
-- `\lvertneqq` = ≨︀
-- `\male` = ♂
-- `\maltese` = ✠
-- `\mapsdown` = ↧
-- `\mapsfrom` = ↤
-- `\mapsto` = ↦
-- `\mapsup` = ↥
-- `\mars` = ♂
-- `\mdblkcircle` = ⚫
-- `\mdblkdiamond` = ⬥
-- `\mdblklozenge` = ⬧
-- `\mdblksquare` = ◼
-- `\mdlgblkcircle` = ●
-- `\mdlgblkdiamond` = ◆
-- `\mdlgwhtdiamond` = ◇
-- `\mdsmblksquare` = ◾
-- `\mdsmwhtcircle` = ⚬
-- `\mdsmwhtsquare` = ◽
-- `\mdwhtcircle` = ⚪
-- `\mdwhtdiamond` = ⬦
-- `\mdwhtlozenge` = ⬨
-- `\mdwhtsquare` = ◻
-- `\measangledltosw` = ⦯
-- `\measangledrtose` = ⦮
-- `\measangleldtosw` = ⦫
-- `\measanglelutonw` = ⦩
-- `\measanglerdtose` = ⦪
-- `\measanglerutone` = ⦨
-- `\measangleultonw` = ⦭
-- `\measangleurtone` = ⦬
-- `\measeq` = ≞
-- `\measuredangle` = ∡
-- `\measuredangleleft` = ⦛
-- `\medblackstar` = ⭑
-- `\medwhitestar` = ⭐
-- `\mercury` = ☿
-- `\mho` = ℧
-- `\mid` = ∣
-- `\midbarvee` = ⩝
-- `\midbarwedge` = ⩜
-- `\minhat` = ⩟
-- `\minus` = −
-- `\minusdot` = ⨪
-- `\minusfdots` = ⨫
-- `\minusrdots` = ⨬
-- `\mlcp` = ⫛
-- `\models` = ⊧
-- `\modtwosum` = ⨊
-- `\mp` = ∓
-- `\mu` = μ
-- `\multimap` = ⊸
-- `\nBumpeq` = ≎̸
-- `\nHdownarrow` = ⇟
-- `\nHuparrow` = ⇞
-- `\nLeftarrow` = ⇍
-- `\nLeftrightarrow` = ⇎
-- `\nRightarrow` = ⇏
-- `\nVDash` = ⊯
-- `\nVdash` = ⊮
-- `\nVleftarrow` = ⇺
-- `\nVleftarrowtail` = ⬺
-- `\nVleftrightarrow` = ⇼
-- `\nVrightarrow` = ⇻
-- `\nVrightarrowtail` = ⤕
-- `\nVtwoheadleftarrow` = ⬵
-- `\nVtwoheadleftarrowtail` = ⬽
-- `\nVtwoheadrightarrow` = ⤁
-- `\nVtwoheadrightarrowtail` = ⤘
-- `\nabla` = ∇
-- `\napprox` = ≉
-- `\nasymp` = ≭
-- `\natural` = ♮
-- `\nbumpeq` = ≏̸
-- `\ncong` = ≇
-- `\ne` = ≠
-- `\nearrow` = ↗
-- `\neg` = ¬
-- `\neovnwarrow` = ⤱
-- `\neovsearrow` = ⤮
-- `\neptune` = ♆
-- `\neqsim` = ≂̸
-- `\nequiv` = ≢
-- `\neuter` = ⚲
-- `\nexists` = ∄
-- `\ng` = ŋ
-- `\ngeq` = ≱
-- `\ngeqslant` = ⩾̸
-- `\ngtr` = ≯
-- `\ngtrsim` = ≵
-- `\ni` = ∋
-- `\niobar` = ⋾
-- `\nis` = ⋼
-- `\nisd` = ⋺
-- `\nleftarrow` = ↚
-- `\nleftrightarrow` = ↮
-- `\nleq` = ≰
-- `\nleqslant` = ⩽̸
-- `\nless` = ≮
-- `\nlesssim` = ≴
-- `\nmid` = ∤
-- `\nni` = ∌
-- `\nolinebreak` = ⁠
-- `\not` = ̸
-- `\notbackslash` = ⍀
-- `\notgreaterless` = ≹
-- `\notin` = ∉
-- `\notlessgreater` = ≸
-- `\notslash` = ⌿
-- `\nparallel` = ∦
-- `\npolint` = ⨔
-- `\nprec` = ⊀
-- `\npreccurlyeq` = ⋠
-- `\npreceq` = ⪯̸
-- `\nprecsim` = ≾̸
-- `\nrightarrow` = ↛
-- `\nrleg` = ƞ
-- `\nsim` = ≁
-- `\nsime` = ≄
-- `\nsqsubseteq` = ⋢
-- `\nsqsupseteq` = ⋣
-- `\nsubset` = ⊄
-- `\nsubseteq` = ⊈
-- `\nsubseteqq` = ⫅̸
-- `\nsucc` = ⊁
-- `\nsucccurlyeq` = ⋡
-- `\nsucceq` = ⪰̸
-- `\nsuccsim` = ≿̸
-- `\nsupset` = ⊅
-- `\nsupseteq` = ⊉
-- `\nsupseteqq` = ⫆̸
-- `\ntriangleleft` = ⋪
-- `\ntrianglelefteq` = ⋬
-- `\ntriangleright` = ⋫
-- `\ntrianglerighteq` = ⋭
-- `\nu` = ν
-- `\numero` = №
-- `\nvDash` = ⊭
-- `\nvLeftarrow` = ⤂
-- `\nvLeftrightarrow` = ⤄
-- `\nvRightarrow` = ⤃
-- `\nvdash` = ⊬
-- `\nvleftarrow` = ⇷
-- `\nvleftarrowtail` = ⬹
-- `\nvleftrightarrow` = ⇹
-- `\nvrightarrow` = ⇸
-- `\nvrightarrowtail` = ⤔
-- `\nvtwoheadleftarrow` = ⬴
-- `\nvtwoheadleftarrowtail` = ⬼
-- `\nvtwoheadrightarrow` = ⤀
-- `\nvtwoheadrightarrowtail` = ⤗
-- `\nwarrow` = ↖
-- `\nwovnearrow` = ⤲
-- `\o` = ø
-- `\obar` = ⌽
-- `\obslash` = ⦸
-- `\ocirc` = ̊
-- `\ocommatopright` = ̕
-- `\odiv` = ⨸
-- `\odot` = ⊙
-- `\odotslashdot` = ⦼
-- `\oe` = œ
-- `\ogreaterthan` = ⧁
-- `\ohm` = Ω
-- `\oiiint` = ∰
-- `\oiint` = ∯
-- `\oint` = ∮
-- `\ointctrclockwise` = ∳
-- `\olessthan` = ⧀
-- `\omega` = ω
-- `\ominus` = ⊖
-- `\openbracketleft` = ⟦
-- `\openbracketright` = ⟧
-- `\openo` = ɔ
-- `\oplus` = ⊕
-- `\opluslhrim` = ⨭
-- `\oplusrhrim` = ⨮
-- `\ordfeminine` = ª
-- `\ordmasculine` = º
-- `\original` = ⊶
-- `\oslash` = ⊘
-- `\otimes` = ⊗
-- `\otimeshat` = ⨶
-- `\otimeslhrim` = ⨴
-- `\otimesrhrim` = ⨵
-- `\oturnedcomma` = ̒
-- `\overbar` = ̅
-- `\overbrace` = ⏞
-- `\overbracket` = ⎴
-- `\overleftarrow` = ⃖
-- `\overleftrightarrow` = ⃡
-- `\ovhook` = ̉
-- `\palh` = ̡
-- `\parallel` = ∥
-- `\parallelogram` = ▱
-- `\parallelogramblack` = ▰
-- `\partial` = ∂
-- `\partialmeetcontraction` = ⪣
-- `\pbgam` = ɤ
-- `\pentagon` = ⬠
-- `\pentagonblack` = ⬟
-- `\perp` = ⟂
-- `\perspcorrespond` = ⩞
-- `\pertenthousand` = ‱
-- `\perthousand` = ‰
-- `\pes` = ₧
-- `\pgamma` = ɣ
-- `\phi` = ϕ
-- `\pi` = π
-- `\pisces` = ♓
-- `\pitchfork` = ⋔
-- `\planck` = ℎ
-- `\plusdot` = ⨥
-- `\pluseqq` = ⩲
-- `\plushat` = ⨣
-- `\plussim` = ⨦
-- `\plussubtwo` = ⨧
-- `\plustrif` = ⨨
-- `\pluto` = ♇
-- `\pm` = ±
-- `\pointint` = ⨕
-- `\postalmark` = 〒
-- `\pppprime` = ⁗
-- `\ppprime` = ‴
-- `\pprime` = ″
-- `\prec` = ≺
-- `\precapprox` = ⪷
-- `\preccurlyeq` = ≼
-- `\preceq` = ⪯
-- `\preceqq` = ⪳
-- `\precnapprox` = ⪹
-- `\precneq` = ⪱
-- `\precneqq` = ⪵
-- `\precnsim` = ⋨
-- `\precsim` = ≾
-- `\prime` = ′
-- `\prod` = ∏
-- `\profline` = ⌒
-- `\profsurf` = ⌓
-- `\propto` = ∝
-- `\prurel` = ⊰
-- `\pscrv` = ʋ
-- `\psi` = ψ
-- `\pupsil` = ʊ
-- `\quad` =  
-- `\quarternote` = ♩
-- `\questeq` = ≟
-- `\questiondown` = ¿
-- `\quotedblleft` = “
-- `\quotedblright` = ”
-- `\rLarr` = ⥄
-- `\rais` = ˔
-- `\rangle` = ⟩
-- `\rarrx` = ⥇
-- `\rasp` = ʼ
-- `\rceil` = ⌉
-- `\rdiagovfdiag` = ⤫
-- `\rdiagovsearrow` = ⤰
-- `\reapos` = ‛
-- `\recorder` = ⌕
-- `\reglst` = ʕ
-- `\revangle` = ⦣
-- `\revangleubar` = ⦥
-- `\revemptyset` = ⦰
-- `\rfloor` = ⌋
-- `\rh` = ̢
-- `\rho` = ρ
-- `\rightangle` = ∟
-- `\rightanglearc` = ⊾
-- `\rightanglemdot` = ⦝
-- `\rightarrow` = →
-- `\rightarrowbackapprox` = ⭈
-- `\rightarrowbar` = ⇥
-- `\rightarrowbsimilar` = ⭌
-- `\rightarrowdiamond` = ⤞
-- `\rightarrowgtr` = ⭃
-- `\rightarrowplus` = ⥅
-- `\rightarrowsupset` = ⭄
-- `\rightarrowtail` = ↣
-- `\rightarrowtriangle` = ⇾
-- `\rightdasharrow` = ⇢
-- `\rightdotarrow` = ⤑
-- `\rightharpoonaccent` = ⃑
-- `\rightharpoondown` = ⇁
-- `\rightharpoonsupdown` = ⥤
-- `\rightharpoonup` = ⇀
-- `\rightharpoonupdash` = ⥬
-- `\rightleftarrows` = ⇄
-- `\rightleftharpoons` = ⇌
-- `\rightleftharpoonsdown` = ⥩
-- `\rightleftharpoonsup` = ⥨
-- `\rightmoon` = ☽
-- `\rightouterjoin` = ⟖
-- `\rightpentagon` = ⭔
-- `\rightpentagonblack` = ⭓
-- `\rightrightarrows` = ⇉
-- `\rightsquigarrow` = ⇝
-- `\rightthreearrows` = ⇶
-- `\rightthreetimes` = ⋌
-- `\rightwavearrow` = ↝
-- `\rightwhitearrow` = ⇨
-- `\ringplus` = ⨢
-- `\risingdotseq` = ≓
-- `\rl` = ɼ
-- `\rmoustache` = ⎱
-- `\rppolint` = ⨒
-- `\rq` = ’
-- `\rrbracket` = ⟧
-- `\rsolbar` = ⧷
-- `\rsqhook` = ⫎
-- `\rtimes` = ⋊
-- `\rtld` = ɖ
-- `\rtll` = ɭ
-- `\rtln` = ɳ
-- `\rtlr` = ɽ
-- `\rtls` = ʂ
-- `\rtlt` = ʈ
-- `\rtlz` = ʐ
-- `\rttrnr` = ɻ
-- `\rvboxline` = ⎹
-- `\rvbull` = ◘
-- `\sagittarius` = ♐
-- `\sansA` = 𝖠
-- `\sansB` = 𝖡
-- `\sansC` = 𝖢
-- `\sansD` = 𝖣
-- `\sansE` = 𝖤
-- `\sansF` = 𝖥
-- `\sansG` = 𝖦
-- `\sansH` = 𝖧
-- `\sansI` = 𝖨
-- `\sansJ` = 𝖩
-- `\sansK` = 𝖪
-- `\sansL` = 𝖫
-- `\sansLmirrored` = ⅃
-- `\sansLturned` = ⅂
-- `\sansM` = 𝖬
-- `\sansN` = 𝖭
-- `\sansO` = 𝖮
-- `\sansP` = 𝖯
-- `\sansQ` = 𝖰
-- `\sansR` = 𝖱
-- `\sansS` = 𝖲
-- `\sansT` = 𝖳
-- `\sansU` = 𝖴
-- `\sansV` = 𝖵
-- `\sansW` = 𝖶
-- `\sansX` = 𝖷
-- `\sansY` = 𝖸
-- `\sansZ` = 𝖹
-- `\sansa` = 𝖺
-- `\sansb` = 𝖻
-- `\sansc` = 𝖼
-- `\sansd` = 𝖽
-- `\sanse` = 𝖾
-- `\sanseight` = 𝟪
-- `\sansf` = 𝖿
-- `\sansfive` = 𝟧
-- `\sansfour` = 𝟦
-- `\sansg` = 𝗀
-- `\sansh` = 𝗁
-- `\sansi` = 𝗂
-- `\sansj` = 𝗃
-- `\sansk` = 𝗄
-- `\sansl` = 𝗅
-- `\sansm` = 𝗆
-- `\sansn` = 𝗇
-- `\sansnine` = 𝟫
-- `\sanso` = 𝗈
-- `\sansone` = 𝟣
-- `\sansp` = 𝗉
-- `\sansq` = 𝗊
-- `\sansr` = 𝗋
-- `\sanss` = 𝗌
-- `\sansseven` = 𝟩
-- `\sanssix` = 𝟨
-- `\sanst` = 𝗍
-- `\sansthree` = 𝟥
-- `\sanstwo` = 𝟤
-- `\sansu` = 𝗎
-- `\sansv` = 𝗏
-- `\sansw` = 𝗐
-- `\sansx` = 𝗑
-- `\sansy` = 𝗒
-- `\sansz` = 𝗓
-- `\sanszero` = 𝟢
-- `\saturn` = ♄
-- `\sbbrg` = ̪
-- `\sblhr` = ˓
-- `\sbrhr` = ˒
-- `\schwa` = ə
-- `\scorpio` = ♏
-- `\scpolint` = ⨓
-- `\scrA` = 𝒜
-- `\scrB` = ℬ
-- `\scrC` = 𝒞
-- `\scrD` = 𝒟
-- `\scrE` = ℰ
-- `\scrF` = ℱ
-- `\scrG` = 𝒢
-- `\scrH` = ℋ
-- `\scrI` = ℐ
-- `\scrJ` = 𝒥
-- `\scrK` = 𝒦
-- `\scrL` = ℒ
-- `\scrM` = ℳ
-- `\scrN` = 𝒩
-- `\scrO` = 𝒪
-- `\scrP` = 𝒫
-- `\scrQ` = 𝒬
-- `\scrR` = ℛ
-- `\scrS` = 𝒮
-- `\scrT` = 𝒯
-- `\scrU` = 𝒰
-- `\scrV` = 𝒱
-- `\scrW` = 𝒲
-- `\scrX` = 𝒳
-- `\scrY` = 𝒴
-- `\scrZ` = 𝒵
-- `\scra` = 𝒶
-- `\scrb` = 𝒷
-- `\scrc` = 𝒸
-- `\scrd` = 𝒹
-- `\scre` = ℯ
-- `\scrf` = 𝒻
-- `\scrg` = ℊ
-- `\scrh` = 𝒽
-- `\scri` = 𝒾
-- `\scrj` = 𝒿
-- `\scrk` = 𝓀
-- `\scrl` = 𝓁
-- `\scrm` = 𝓂
-- `\scrn` = 𝓃
-- `\scro` = ℴ
-- `\scrp` = 𝓅
-- `\scrq` = 𝓆
-- `\scrr` = 𝓇
-- `\scrs` = 𝓈
-- `\scrt` = 𝓉
-- `\scru` = 𝓊
-- `\scrv` = 𝓋
-- `\scrw` = 𝓌
-- `\scrx` = 𝓍
-- `\scry` = 𝓎
-- `\scrz` = 𝓏
-- `\scurel` = ⊱
-- `\searrow` = ↘
-- `\seovnearrow` = ⤭
-- `\setminus` = ∖
-- `\sharp` = ♯
-- `\shuffle` = ⧢
-- `\sigma` = σ
-- `\sim` = ∼
-- `\simeq` = ≃
-- `\simgE` = ⪠
-- `\simgtr` = ⪞
-- `\similarleftarrow` = ⭉
-- `\simlE` = ⪟
-- `\simless` = ⪝
-- `\simminussim` = ⩬
-- `\simplus` = ⨤
-- `\simrdots` = ⩫
-- `\sinewave` = ∿
-- `\smallblacktriangleleft` = ◂
-- `\smallblacktriangleright` = ▸
-- `\smallin` = ∊
-- `\smallni` = ∍
-- `\smalltriangleleft` = ◃
-- `\smalltriangleright` = ▹
-- `\smashtimes` = ⨳
-- `\smblkdiamond` = ⬩
-- `\smblklozenge` = ⬪
-- `\smblksquare` = ▪
-- `\smeparsl` = ⧤
-- `\smile` = ⌣
-- `\smt` = ⪪
-- `\smte` = ⪬
-- `\smwhitestar` = ⭒
-- `\smwhtcircle` = ◦
-- `\smwhtlozenge` = ⬫
-- `\smwhtsquare` = ▫
-- `\sout` = ̶
-- `\spadesuit` = ♠
-- `\sphericalangle` = ∢
-- `\sphericalangleup` = ⦡
-- `\sqcap` = ⊓
-- `\sqcup` = ⊔
-- `\sqfl` = ◧
-- `\sqfnw` = ┙
-- `\sqfr` = ◨
-- `\sqfse` = ◪
-- `\sqlozenge` = ⌑
-- `\sqrint` = ⨖
-- `\sqrt` = √
-- `\sqrtbottom` = ⎷
-- `\sqspne` = ⋥
-- `\sqsubset` = ⊏
-- `\sqsubseteq` = ⊑
-- `\sqsubsetneq` = ⋤
-- `\sqsupset` = ⊐
-- `\sqsupseteq` = ⊒
-- `\square` = □
-- `\squarebotblack` = ⬓
-- `\squarecrossfill` = ▩
-- `\squarehfill` = ▤
-- `\squarehvfill` = ▦
-- `\squarellblack` = ⬕
-- `\squarellquad` = ◱
-- `\squarelrquad` = ◲
-- `\squareneswfill` = ▨
-- `\squarenwsefill` = ▧
-- `\squaretopblack` = ⬒
-- `\squareulblack` = ◩
-- `\squareulquad` = ◰
-- `\squareurblack` = ⬔
-- `\squareurquad` = ◳
-- `\squarevfill` = ▥
-- `\squoval` = ▢
-- `\ss` = ß
-- `\star` = ⋆
-- `\starequal` = ≛
-- `\sterling` = £
-- `\strike` = ̶
-- `\strns` = ⏤
-- `\subedot` = ⫃
-- `\submult` = ⫁
-- `\subset` = ⊂
-- `\subsetapprox` = ⫉
-- `\subsetdot` = ⪽
-- `\subseteq` = ⊆
-- `\subseteqq` = ⫅
-- `\subsetneq` = ⊊
-- `\subsetneqq` = ⫋
-- `\subsetplus` = ⪿
-- `\subsim` = ⫇
-- `\subsub` = ⫕
-- `\subsup` = ⫓
-- `\succ` = ≻
-- `\succapprox` = ⪸
-- `\succcurlyeq` = ≽
-- `\succeq` = ⪰
-- `\succeqq` = ⪴
-- `\succnapprox` = ⪺
-- `\succneq` = ⪲
-- `\succneqq` = ⪶
-- `\succnsim` = ⋩
-- `\succsim` = ≿
-- `\sum` = ∑
-- `\sumint` = ⨋
-- `\sun` = ☼
-- `\supdsub` = ⫘
-- `\supedot` = ⫄
-- `\suphsol` = ⟉
-- `\suphsub` = ⫗
-- `\supmult` = ⫂
-- `\supset` = ⊃
-- `\supsetapprox` = ⫊
-- `\supsetdot` = ⪾
-- `\supseteq` = ⊇
-- `\supseteqq` = ⫆
-- `\supsetneq` = ⊋
-- `\supsetneqq` = ⫌
-- `\supsetplus` = ⫀
-- `\supsim` = ⫈
-- `\supsub` = ⫔
-- `\supsup` = ⫖
-- `\surd` = √
-- `\swarrow` = ↙
-- `\tau` = τ
-- `\taurus` = ♉
-- `\tdcol` = ⫶
-- `\tesh` = ʧ
-- `\th` = þ
-- `\therefore` = ∴
-- `\theta` = θ
-- `\thickspace` =  
-- `\thinspace` =  
-- `\threedangle` = ⟀
-- `\threeunderdot` = ⃨
-- `\tieconcat` = ⁀
-- `\tilde` = ̃
-- `\tildelow` = ˜
-- `\tildetrpl` = ≋
-- `\times` = ×
-- `\timesbar` = ⨱
-- `\to` = →
-- `\toea` = ⤨
-- `\tona` = ⤧
-- `\top` = ⊤
-- `\topbot` = ⌶
-- `\topsemicircle` = ◠
-- `\tosa` = ⤩
-- `\towa` = ⤪
-- `\trademark` = ™
-- `\trapezium` = ⏢
-- `\trianglecdot` = ◬
-- `\triangledown` = ▿
-- `\triangleleft` = ◁
-- `\triangleleftblack` = ◭
-- `\trianglelefteq` = ⊴
-- `\triangleminus` = ⨺
-- `\triangleplus` = ⨹
-- `\triangleq` = ≜
-- `\triangleright` = ▷
-- `\trianglerightblack` = ◮
-- `\trianglerighteq` = ⊵
-- `\triangletimes` = ⨻
-- `\tricolon` = ⁝
-- `\tripleplus` = ⧻
-- `\trna` = ɐ
-- `\trnh` = ɥ
-- `\trnm` = ɯ
-- `\trnmlr` = ɰ
-- `\trnr` = ɹ
-- `\trnrl` = ɺ
-- `\trnsa` = ɒ
-- `\trnt` = ʇ
-- `\trny` = ʎ
-- `\ttA` = 𝙰
-- `\ttB` = 𝙱
-- `\ttC` = 𝙲
-- `\ttD` = 𝙳
-- `\ttE` = 𝙴
-- `\ttF` = 𝙵
-- `\ttG` = 𝙶
-- `\ttH` = 𝙷
-- `\ttI` = 𝙸
-- `\ttJ` = 𝙹
-- `\ttK` = 𝙺
-- `\ttL` = 𝙻
-- `\ttM` = 𝙼
-- `\ttN` = 𝙽
-- `\ttO` = 𝙾
-- `\ttP` = 𝙿
-- `\ttQ` = 𝚀
-- `\ttR` = 𝚁
-- `\ttS` = 𝚂
-- `\ttT` = 𝚃
-- `\ttU` = 𝚄
-- `\ttV` = 𝚅
-- `\ttW` = 𝚆
-- `\ttX` = 𝚇
-- `\ttY` = 𝚈
-- `\ttZ` = 𝚉
-- `\tta` = 𝚊
-- `\ttb` = 𝚋
-- `\ttc` = 𝚌
-- `\ttd` = 𝚍
-- `\tte` = 𝚎
-- `\tteight` = 𝟾
-- `\ttf` = 𝚏
-- `\ttfive` = 𝟻
-- `\ttfour` = 𝟺
-- `\ttg` = 𝚐
-- `\tth` = 𝚑
-- `\tti` = 𝚒
-- `\ttj` = 𝚓
-- `\ttk` = 𝚔
-- `\ttl` = 𝚕
-- `\ttm` = 𝚖
-- `\ttn` = 𝚗
-- `\ttnine` = 𝟿
-- `\tto` = 𝚘
-- `\ttone` = 𝟷
-- `\ttp` = 𝚙
-- `\ttq` = 𝚚
-- `\ttr` = 𝚛
-- `\tts` = 𝚜
-- `\ttseven` = 𝟽
-- `\ttsix` = 𝟼
-- `\ttt` = 𝚝
-- `\ttthree` = 𝟹
-- `\tttwo` = 𝟸
-- `\ttu` = 𝚞
-- `\ttv` = 𝚟
-- `\ttw` = 𝚠
-- `\ttx` = 𝚡
-- `\tty` = 𝚢
-- `\ttz` = 𝚣
-- `\ttzero` = 𝟶
-- `\turnangle` = ⦢
-- `\turnediota` = ℩
-- `\turnednot` = ⌙
-- `\turnk` = ʞ
-- `\twocaps` = ⩋
-- `\twocups` = ⩊
-- `\twoheaddownarrow` = ↡
-- `\twoheadleftarrow` = ↞
-- `\twoheadleftarrowtail` = ⬻
-- `\twoheadleftdbkarrow` = ⬷
-- `\twoheadmapsfrom` = ⬶
-- `\twoheadmapsto` = ⤅
-- `\twoheadrightarrow` = ↠
-- `\twoheadrightarrowtail` = ⤖
-- `\twoheaduparrow` = ↟
-- `\twoheaduparrowcircle` = ⥉
-- `\twonotes` = ♫
-- `\u` = ˘
-- `\ularc` = ◜
-- `\ulblacktriangle` = ◤
-- `\ulcorner` = ⌜
-- `\ultriangle` = ◸
-- `\uminus` = ⩁
-- `\underbar` = ̲
-- `\underbrace` = ⏟
-- `\underbracket` = ⎵
-- `\underleftarrow` = ⃮
-- `\underleftharpoondown` = ⃭
-- `\underleftrightarrow` = ͍
-- `\underrightarrow` = ⃯
-- `\underrightharpoondown` = ⃬
-- `\upMu` = Μ
-- `\upNu` = Ν
-- `\upOmicron` = Ο
-- `\upand` = ⅋
-- `\uparrow` = ↑
-- `\uparrowbarred` = ⤉
-- `\updasharrow` = ⇡
-- `\updownarrow` = ↕
-- `\updownarrowbar` = ↨
-- `\updownharpoonleftright` = ⥍
-- `\updownharpoonrightleft` = ⥌
-- `\upepsilon` = ε
-- `\upharpoonleft` = ↿
-- `\upharpoonright` = ↾
-- `\upharpoonsleftright` = ⥣
-- `\upin` = ⟒
-- `\upint` = ⨛
-- `\upkoppa` = ϟ
-- `\uplus` = ⊎
-- `\upoldKoppa` = Ϙ
-- `\upoldkoppa` = ϙ
-- `\upomicron` = ο
-- `\upsampi` = ϡ
-- `\upsilon` = υ
-- `\upstigma` = ϛ
-- `\upuparrows` = ⇈
-- `\upvarbeta` = ϐ
-- `\upwhitearrow` = ⇧
-- `\uranus` = ♅
-- `\urarc` = ◝
-- `\urblacktriangle` = ◥
-- `\urcorner` = ⌝
-- `\urtriangle` = ◹
-- `\vDash` = ⊨
-- `\varTheta` = ϴ
-- `\varbarwedge` = ⌅
-- `\varcarriagereturn` = ⏎
-- `\varclubsuit` = ♧
-- `\vardiamondsuit` = ♦
-- `\vardoublebarwedge` = ⌆
-- `\varepsilon` = ε
-- `\varheartsuit` = ♥
-- `\varhexagon` = ⬡
-- `\varhexagonblack` = ⬢
-- `\varhexagonlrbonds` = ⌬
-- `\varisinobar` = ⋶
-- `\varisins` = ⋳
-- `\varkappa` = ϰ
-- `\varlrtriangle` = ⊿
-- `\varniobar` = ⋽
-- `\varnis` = ⋻
-- `\varnothing` = ∅
-- `\varointclockwise` = ∲
-- `\varphi` = φ
-- `\varpi` = ϖ
-- `\varrho` = ϱ
-- `\varsigma` = ς
-- `\varspadesuit` = ♤
-- `\varstar` = ✶
-- `\varsubsetneqq` = ⊊︀
-- `\varsupsetneq` = ⊋︀
-- `\vartheta` = ϑ
-- `\vartriangle` = ▵
-- `\vartriangleleft` = ⊲
-- `\vartriangleright` = ⊳
-- `\varveebar` = ⩡
-- `\vdash` = ⊢
-- `\vdots` = ⋮
-- `\vec` = ⃗
-- `\vee` = ∨
-- `\veebar` = ⊻
-- `\veedoublebar` = ⩣
-- `\veeeq` = ≚
-- `\veemidvert` = ⩛
-- `\veeodot` = ⩒
-- `\venus` = ♀
-- `\verti` = ˌ
-- `\vertoverlay` = ⃒
-- `\verts` = ˈ
-- `\verymuchless` = ⋘
-- `\viewdata` = ⌗
-- `\virgo` = ♍
-- `\visiblespace` = ␣
-- `\vrectangleblack` = ▮
-- `\vrecto` = ▯
-- `\vysmblkcircle` = ∙
-- `\vysmblksquare` = ⬝
-- `\vysmwhtsquare` = ⬞
-- `\wedge` = ∧
-- `\wedgedot` = ⟑
-- `\wedgedoublebar` = ⩠
-- `\wedgemidvert` = ⩚
-- `\wedgeodot` = ⩑
-- `\wedgeonwedge` = ⩕
-- `\wedgeq` = ≙
-- `\whitearrowupfrombar` = ⇪
-- `\whiteinwhitetriangle` = ⟁
-- `\whitepointerleft` = ◅
-- `\whitepointerright` = ▻
-- `\whthorzoval` = ⬭
-- `\whtvertoval` = ⬯
-- `\wideangledown` = ⦦
-- `\wideangleup` = ⦧
-- `\widebridgeabove` = ⃩
-- `\wideutilde` = ̰
-- `\wp` = ℘
-- `\wr` = ≀
-- `\xi` = ξ
-- `\xor` = ⊻
-- `\xrat` = ℞
-- `\yen` = ¥
-- `\yogh` = ʒ
-- `\zeta` = ζ
+| Keyword | s |
+|:-:|:-:|
+| `0/3` | ↉ |
+| `1/` | ⅟ |
+| `1/10` | ⅒ |
+| `1/2` | ½ |
+| `1/3` | ⅓ |
+| `1/4` | ¼ |
+| `1/5` | ⅕ |
+| `1/6` | ⅙ |
+| `1/7` | ⅐ |
+| `1/8` | ⅛ |
+| `1/9` | ⅑ |
+| `2/3` | ⅔ |
+| `2/5` | ⅖ |
+| `3/4` | ¾ |
+| `3/5` | ⅗ |
+| `3/8` | ⅜ |
+| `4/5` | ⅘ |
+| `5/6` | ⅚ |
+| `5/8` | ⅝ |
+| `7/8` | ⅞ |
+
+## A
+
+| Keyword | s |
+|:-:|:-:|
+| `AA` | Å |
+| `aa` | å |
+| `accurrent` | ⏦ |
+| `acidfree` | ♾ |
+| `acute` | ́ |
+| `adots` | ⋰ |
+| `AE` | Æ |
+| `ae` | æ |
+| `aleph` | ℵ |
+| `allequal` | ≌ |
+| `Alpha` | Α |
+| `alpha` | α |
+| `amalg` | ⨿ |
+| `And` | ⩓ |
+| `angdnr` | ⦟ |
+| `angle` | ∠ |
+| `Angle` | ⦜ |
+| `angles` | ⦞ |
+| `angleubar` | ⦤ |
+| `Angstrom` | Å |
+| `annuity` | ⃧ |
+| `approx` | ≈ |
+| `approxeq` | ≊ |
+| `approxeqq` | ⩰ |
+| `approxnotequal` | ≆ |
+| `aquarius` | ♒ |
+| `arceq` | ≘ |
+| `aries` | ♈ |
+| `ast` | ∗ |
+| `asteq` | ⩮ |
+| `asteraccent` | ⃰ |
+| `astrosun` | ☉ |
+| `asymp` | ≍ |
+| `awint` | ⨑ |
+
+## B
+
+| Keyword | s |
+|:-:|:-:|
+| `backepsilon` | ϶ |
+| `backppprime` | ‷ |
+| `backpprime` | ‶ |
+| `backprime` | ‵ |
+| `backsim` | ∽ |
+| `backsimeq` | ⋍ |
+| `bagmember` | ⋿ |
+| `bar` | ̄ |
+| `barcap` | ⩃ |
+| `barcup` | ⩂ |
+| `barleftarrow` | ⇤ |
+| `barleftarrowrightarrowbar` | ↹ |
+| `barovernorthwestarrow` | ↸ |
+| `barrightarrowdiamond` | ⤠ |
+| `barvee` | ⊽ |
+| `barwedge` | ⊼ |
+| `bbA` | 𝔸 |
+| `bba` | 𝕒 |
+| `bbB` | 𝔹 |
+| `bbb` | 𝕓 |
+| `bbC` | ℂ |
+| `bbc` | 𝕔 |
+| `bbD` | 𝔻 |
+| `bbd` | 𝕕 |
+| `bbE` | 𝔼 |
+| `bbe` | 𝕖 |
+| `bbeight` | 𝟠 |
+| `bbF` | 𝔽 |
+| `bbf` | 𝕗 |
+| `bbfive` | 𝟝 |
+| `bbfour` | 𝟜 |
+| `bbG` | 𝔾 |
+| `bbg` | 𝕘 |
+| `bbgamma` | ℽ |
+| `bbGamma` | ℾ |
+| `bbH` | ℍ |
+| `bbh` | 𝕙 |
+| `bbI` | 𝕀 |
+| `bbi` | 𝕚 |
+| `bbiD` | ⅅ |
+| `bbid` | ⅆ |
+| `bbie` | ⅇ |
+| `bbii` | ⅈ |
+| `bbij` | ⅉ |
+| `bbJ` | 𝕁 |
+| `bbj` | 𝕛 |
+| `bbK` | 𝕂 |
+| `bbk` | 𝕜 |
+| `bbL` | 𝕃 |
+| `bbl` | 𝕝 |
+| `bbM` | 𝕄 |
+| `bbm` | 𝕞 |
+| `bbN` | ℕ |
+| `bbn` | 𝕟 |
+| `bbnine` | 𝟡 |
+| `bbO` | 𝕆 |
+| `bbo` | 𝕠 |
+| `bbone` | 𝟙 |
+| `bbP` | ℙ |
+| `bbp` | 𝕡 |
+| `bbpi` | ℼ |
+| `bbPi` | ℿ |
+| `bbQ` | ℚ |
+| `bbq` | 𝕢 |
+| `bbR` | ℝ |
+| `bbr` | 𝕣 |
+| `bbrktbrk` | ⎶ |
+| `bbS` | 𝕊 |
+| `bbs` | 𝕤 |
+| `bbsemi` | ⨟ |
+| `bbseven` | 𝟟 |
+| `bbsix` | 𝟞 |
+| `bbsum` | ⅀ |
+| `bbT` | 𝕋 |
+| `bbt` | 𝕥 |
+| `bbthree` | 𝟛 |
+| `bbtwo` | 𝟚 |
+| `bbU` | 𝕌 |
+| `bbu` | 𝕦 |
+| `bbV` | 𝕍 |
+| `bbv` | 𝕧 |
+| `bbW` | 𝕎 |
+| `bbw` | 𝕨 |
+| `bbX` | 𝕏 |
+| `bbx` | 𝕩 |
+| `bbY` | 𝕐 |
+| `bby` | 𝕪 |
+| `bbZ` | ℤ |
+| `bbz` | 𝕫 |
+| `bbzero` | 𝟘 |
+| `because` | ∵ |
+| `benzenr` | ⏣ |
+| `Beta` | Β |
+| `beta` | β |
+| `beth` | ℶ |
+| `between` | ≬ |
+| `bfA` | 𝐀 |
+| `bfa` | 𝐚 |
+| `bfAlpha` | 𝚨 |
+| `bfalpha` | 𝛂 |
+| `bfB` | 𝐁 |
+| `bfb` | 𝐛 |
+| `bfBeta` | 𝚩 |
+| `bfbeta` | 𝛃 |
+| `bfC` | 𝐂 |
+| `bfc` | 𝐜 |
+| `bfChi` | 𝚾 |
+| `bfchi` | 𝛘 |
+| `bfD` | 𝐃 |
+| `bfd` | 𝐝 |
+| `bfDelta` | 𝚫 |
+| `bfdelta` | 𝛅 |
+| `bfDigamma` | 𝟊 |
+| `bfdigamma` | 𝟋 |
+| `bfE` | 𝐄 |
+| `bfe` | 𝐞 |
+| `bfeight` | 𝟖 |
+| `bfEpsilon` | 𝚬 |
+| `bfepsilon` | 𝛆 |
+| `bfEta` | 𝚮 |
+| `bfeta` | 𝛈 |
+| `bfF` | 𝐅 |
+| `bff` | 𝐟 |
+| `bffive` | 𝟓 |
+| `bffour` | 𝟒 |
+| `bfG` | 𝐆 |
+| `bfg` | 𝐠 |
+| `bfGamma` | 𝚪 |
+| `bfgamma` | 𝛄 |
+| `bfH` | 𝐇 |
+| `bfh` | 𝐡 |
+| `bfI` | 𝐈 |
+| `bfi` | 𝐢 |
+| `bfIota` | 𝚰 |
+| `bfiota` | 𝛊 |
+| `bfJ` | 𝐉 |
+| `bfj` | 𝐣 |
+| `bfK` | 𝐊 |
+| `bfk` | 𝐤 |
+| `bfKappa` | 𝚱 |
+| `bfkappa` | 𝛋 |
+| `bfL` | 𝐋 |
+| `bfl` | 𝐥 |
+| `bfLambda` | 𝚲 |
+| `bflambda` | 𝛌 |
+| `bfM` | 𝐌 |
+| `bfm` | 𝐦 |
+| `bfMu` | 𝚳 |
+| `bfmu` | 𝛍 |
+| `bfN` | 𝐍 |
+| `bfn` | 𝐧 |
+| `bfnabla` | 𝛁 |
+| `bfnine` | 𝟗 |
+| `bfNu` | 𝚴 |
+| `bfnu` | 𝛎 |
+| `bfO` | 𝐎 |
+| `bfo` | 𝐨 |
+| `bfOmega` | 𝛀 |
+| `bfomega` | 𝛚 |
+| `bfOmicron` | 𝚶 |
+| `bfomicron` | 𝛐 |
+| `bfone` | 𝟏 |
+| `bfP` | 𝐏 |
+| `bfp` | 𝐩 |
+| `bfpartial` | 𝛛 |
+| `bfPhi` | 𝚽 |
+| `bfphi` | 𝛟 |
+| `bfPi` | 𝚷 |
+| `bfpi` | 𝛑 |
+| `bfPsi` | 𝚿 |
+| `bfpsi` | 𝛙 |
+| `bfQ` | 𝐐 |
+| `bfq` | 𝐪 |
+| `bfR` | 𝐑 |
+| `bfr` | 𝐫 |
+| `bfrakA` | 𝕬 |
+| `bfraka` | 𝖆 |
+| `bfrakB` | 𝕭 |
+| `bfrakb` | 𝖇 |
+| `bfrakC` | 𝕮 |
+| `bfrakc` | 𝖈 |
+| `bfrakD` | 𝕯 |
+| `bfrakd` | 𝖉 |
+| `bfrakE` | 𝕰 |
+| `bfrake` | 𝖊 |
+| `bfrakF` | 𝕱 |
+| `bfrakf` | 𝖋 |
+| `bfrakG` | 𝕲 |
+| `bfrakg` | 𝖌 |
+| `bfrakH` | 𝕳 |
+| `bfrakh` | 𝖍 |
+| `bfrakI` | 𝕴 |
+| `bfraki` | 𝖎 |
+| `bfrakJ` | 𝕵 |
+| `bfrakj` | 𝖏 |
+| `bfrakK` | 𝕶 |
+| `bfrakk` | 𝖐 |
+| `bfrakL` | 𝕷 |
+| `bfrakl` | 𝖑 |
+| `bfrakM` | 𝕸 |
+| `bfrakm` | 𝖒 |
+| `bfrakN` | 𝕹 |
+| `bfrakn` | 𝖓 |
+| `bfrakO` | 𝕺 |
+| `bfrako` | 𝖔 |
+| `bfrakP` | 𝕻 |
+| `bfrakp` | 𝖕 |
+| `bfrakQ` | 𝕼 |
+| `bfrakq` | 𝖖 |
+| `bfrakR` | 𝕽 |
+| `bfrakr` | 𝖗 |
+| `bfrakS` | 𝕾 |
+| `bfraks` | 𝖘 |
+| `bfrakT` | 𝕿 |
+| `bfrakt` | 𝖙 |
+| `bfrakU` | 𝖀 |
+| `bfraku` | 𝖚 |
+| `bfrakV` | 𝖁 |
+| `bfrakv` | 𝖛 |
+| `bfrakW` | 𝖂 |
+| `bfrakw` | 𝖜 |
+| `bfrakX` | 𝖃 |
+| `bfrakx` | 𝖝 |
+| `bfrakY` | 𝖄 |
+| `bfraky` | 𝖞 |
+| `bfrakZ` | 𝖅 |
+| `bfrakz` | 𝖟 |
+| `bfRho` | 𝚸 |
+| `bfrho` | 𝛒 |
+| `bfS` | 𝐒 |
+| `bfs` | 𝐬 |
+| `bfseven` | 𝟕 |
+| `bfSigma` | 𝚺 |
+| `bfsigma` | 𝛔 |
+| `bfsix` | 𝟔 |
+| `bfT` | 𝐓 |
+| `bft` | 𝐭 |
+| `bfTau` | 𝚻 |
+| `bftau` | 𝛕 |
+| `bfTheta` | 𝚯 |
+| `bftheta` | 𝛉 |
+| `bfthree` | 𝟑 |
+| `bftwo` | 𝟐 |
+| `bfU` | 𝐔 |
+| `bfu` | 𝐮 |
+| `bfUpsilon` | 𝚼 |
+| `bfupsilon` | 𝛖 |
+| `bfV` | 𝐕 |
+| `bfv` | 𝐯 |
+| `bfvarepsilon` | 𝛜 |
+| `bfvarkappa` | 𝛞 |
+| `bfvarphi` | 𝛗 |
+| `bfvarpi` | 𝛡 |
+| `bfvarrho` | 𝛠 |
+| `bfvarsigma` | 𝛓 |
+| `bfvarTheta` | 𝚹 |
+| `bfvartheta` | 𝛝 |
+| `bfW` | 𝐖 |
+| `bfw` | 𝐰 |
+| `bfX` | 𝐗 |
+| `bfx` | 𝐱 |
+| `bfXi` | 𝚵 |
+| `bfxi` | 𝛏 |
+| `bfY` | 𝐘 |
+| `bfy` | 𝐲 |
+| `bfZ` | 𝐙 |
+| `bfz` | 𝐳 |
+| `bfzero` | 𝟎 |
+| `bfZeta` | 𝚭 |
+| `bfzeta` | 𝛇 |
+| `biA` | 𝑨 |
+| `bia` | 𝒂 |
+| `biAlpha` | 𝜜 |
+| `bialpha` | 𝜶 |
+| `biB` | 𝑩 |
+| `bib` | 𝒃 |
+| `biBeta` | 𝜝 |
+| `bibeta` | 𝜷 |
+| `biC` | 𝑪 |
+| `bic` | 𝒄 |
+| `biChi` | 𝜲 |
+| `bichi` | 𝝌 |
+| `biD` | 𝑫 |
+| `bid` | 𝒅 |
+| `biDelta` | 𝜟 |
+| `bidelta` | 𝜹 |
+| `biE` | 𝑬 |
+| `bie` | 𝒆 |
+| `biEpsilon` | 𝜠 |
+| `biepsilon` | 𝜺 |
+| `biEta` | 𝜢 |
+| `bieta` | 𝜼 |
+| `biF` | 𝑭 |
+| `bif` | 𝒇 |
+| `biG` | 𝑮 |
+| `big` | 𝒈 |
+| `biGamma` | 𝜞 |
+| `bigamma` | 𝜸 |
+| `bigblacktriangledown` | ▼ |
+| `bigblacktriangleup` | ▲ |
+| `bigbot` | ⟘ |
+| `bigcap` | ⋂ |
+| `bigcirc` | ○ |
+| `bigcup` | ⋃ |
+| `bigcupdot` | ⨃ |
+| `bigodot` | ⨀ |
+| `bigoplus` | ⨁ |
+| `bigotimes` | ⨂ |
+| `bigslopedvee` | ⩗ |
+| `bigslopedwedge` | ⩘ |
+| `bigsqcap` | ⨅ |
+| `bigsqcup` | ⨆ |
+| `bigstar` | ★ |
+| `bigtimes` | ⨉ |
+| `bigtop` | ⟙ |
+| `bigtriangledown` | ▽ |
+| `bigtriangleup` | △ |
+| `biguplus` | ⨄ |
+| `bigvee` | ⋁ |
+| `bigwedge` | ⋀ |
+| `bigwhitestar` | ☆ |
+| `biH` | 𝑯 |
+| `bih` | 𝒉 |
+| `biI` | 𝑰 |
+| `bii` | 𝒊 |
+| `biIota` | 𝜤 |
+| `biiota` | 𝜾 |
+| `biJ` | 𝑱 |
+| `bij` | 𝒋 |
+| `biK` | 𝑲 |
+| `bik` | 𝒌 |
+| `biKappa` | 𝜥 |
+| `bikappa` | 𝜿 |
+| `biL` | 𝑳 |
+| `bil` | 𝒍 |
+| `biLambda` | 𝜦 |
+| `bilambda` | 𝝀 |
+| `biM` | 𝑴 |
+| `bim` | 𝒎 |
+| `biMu` | 𝜧 |
+| `bimu` | 𝝁 |
+| `biN` | 𝑵 |
+| `bin` | 𝒏 |
+| `binabla` | 𝜵 |
+| `biNu` | 𝜨 |
+| `binu` | 𝝂 |
+| `biO` | 𝑶 |
+| `bio` | 𝒐 |
+| `biOmega` | 𝜴 |
+| `biomega` | 𝝎 |
+| `biOmicron` | 𝜪 |
+| `biomicron` | 𝝄 |
+| `biP` | 𝑷 |
+| `bip` | 𝒑 |
+| `bipartial` | 𝝏 |
+| `biPhi` | 𝜱 |
+| `biphi` | 𝝋 |
+| `biPi` | 𝜫 |
+| `bipi` | 𝝅 |
+| `biPsi` | 𝜳 |
+| `bipsi` | 𝝍 |
+| `biQ` | 𝑸 |
+| `biq` | 𝒒 |
+| `biR` | 𝑹 |
+| `bir` | 𝒓 |
+| `biRho` | 𝜬 |
+| `birho` | 𝝆 |
+| `biS` | 𝑺 |
+| `bis` | 𝒔 |
+| `bisansA` | 𝘼 |
+| `bisansa` | 𝙖 |
+| `bisansAlpha` | 𝞐 |
+| `bisansalpha` | 𝞪 |
+| `bisansB` | 𝘽 |
+| `bisansb` | 𝙗 |
+| `bisansBeta` | 𝞑 |
+| `bisansbeta` | 𝞫 |
+| `bisansC` | 𝘾 |
+| `bisansc` | 𝙘 |
+| `bisansChi` | 𝞦 |
+| `bisanschi` | 𝟀 |
+| `bisansD` | 𝘿 |
+| `bisansd` | 𝙙 |
+| `bisansDelta` | 𝞓 |
+| `bisansdelta` | 𝞭 |
+| `bisansE` | 𝙀 |
+| `bisanse` | 𝙚 |
+| `bisansEpsilon` | 𝞔 |
+| `bisansepsilon` | 𝞮 |
+| `bisansEta` | 𝞖 |
+| `bisanseta` | 𝞰 |
+| `bisansF` | 𝙁 |
+| `bisansf` | 𝙛 |
+| `bisansG` | 𝙂 |
+| `bisansg` | 𝙜 |
+| `bisansGamma` | 𝞒 |
+| `bisansgamma` | 𝞬 |
+| `bisansH` | 𝙃 |
+| `bisansh` | 𝙝 |
+| `bisansI` | 𝙄 |
+| `bisansi` | 𝙞 |
+| `bisansIota` | 𝞘 |
+| `bisansiota` | 𝞲 |
+| `bisansJ` | 𝙅 |
+| `bisansj` | 𝙟 |
+| `bisansK` | 𝙆 |
+| `bisansk` | 𝙠 |
+| `bisansKappa` | 𝞙 |
+| `bisanskappa` | 𝞳 |
+| `bisansL` | 𝙇 |
+| `bisansl` | 𝙡 |
+| `bisansLambda` | 𝞚 |
+| `bisanslambda` | 𝞴 |
+| `bisansM` | 𝙈 |
+| `bisansm` | 𝙢 |
+| `bisansMu` | 𝞛 |
+| `bisansmu` | 𝞵 |
+| `bisansN` | 𝙉 |
+| `bisansn` | 𝙣 |
+| `bisansnabla` | 𝞩 |
+| `bisansNu` | 𝞜 |
+| `bisansnu` | 𝞶 |
+| `bisansO` | 𝙊 |
+| `bisanso` | 𝙤 |
+| `bisansOmega` | 𝞨 |
+| `bisansomega` | 𝟂 |
+| `bisansOmicron` | 𝞞 |
+| `bisansomicron` | 𝞸 |
+| `bisansP` | 𝙋 |
+| `bisansp` | 𝙥 |
+| `bisanspartial` | 𝟃 |
+| `bisansPhi` | 𝞥 |
+| `bisansphi` | 𝞿 |
+| `bisansPi` | 𝞟 |
+| `bisanspi` | 𝞹 |
+| `bisansPsi` | 𝞧 |
+| `bisanspsi` | 𝟁 |
+| `bisansQ` | 𝙌 |
+| `bisansq` | 𝙦 |
+| `bisansR` | 𝙍 |
+| `bisansr` | 𝙧 |
+| `bisansRho` | 𝞠 |
+| `bisansrho` | 𝞺 |
+| `bisansS` | 𝙎 |
+| `bisanss` | 𝙨 |
+| `bisansSigma` | 𝞢 |
+| `bisanssigma` | 𝞼 |
+| `bisansT` | 𝙏 |
+| `bisanst` | 𝙩 |
+| `bisansTau` | 𝞣 |
+| `bisanstau` | 𝞽 |
+| `bisansTheta` | 𝞗 |
+| `bisanstheta` | 𝞱 |
+| `bisansU` | 𝙐 |
+| `bisansu` | 𝙪 |
+| `bisansUpsilon` | 𝞤 |
+| `bisansupsilon` | 𝞾 |
+| `bisansV` | 𝙑 |
+| `bisansv` | 𝙫 |
+| `bisansvarepsilon` | 𝟄 |
+| `bisansvarkappa` | 𝟆 |
+| `bisansvarphi` | 𝟇 |
+| `bisansvarpi` | 𝟉 |
+| `bisansvarrho` | 𝟈 |
+| `bisansvarsigma` | 𝞻 |
+| `bisansvarTheta` | 𝞡 |
+| `bisansvartheta` | 𝟅 |
+| `bisansW` | 𝙒 |
+| `bisansw` | 𝙬 |
+| `bisansX` | 𝙓 |
+| `bisansx` | 𝙭 |
+| `bisansXi` | 𝞝 |
+| `bisansxi` | 𝞷 |
+| `bisansY` | 𝙔 |
+| `bisansy` | 𝙮 |
+| `bisansZ` | 𝙕 |
+| `bisansz` | 𝙯 |
+| `bisansZeta` | 𝞕 |
+| `bisanszeta` | 𝞯 |
+| `biSigma` | 𝜮 |
+| `bisigma` | 𝝈 |
+| `biT` | 𝑻 |
+| `bit` | 𝒕 |
+| `biTau` | 𝜯 |
+| `bitau` | 𝝉 |
+| `biTheta` | 𝜣 |
+| `bitheta` | 𝜽 |
+| `biU` | 𝑼 |
+| `biu` | 𝒖 |
+| `biUpsilon` | 𝜰 |
+| `biupsilon` | 𝝊 |
+| `biV` | 𝑽 |
+| `biv` | 𝒗 |
+| `bivarepsilon` | 𝝐 |
+| `bivarkappa` | 𝝒 |
+| `bivarphi` | 𝝓 |
+| `bivarpi` | 𝝕 |
+| `bivarrho` | 𝝔 |
+| `bivarsigma` | 𝝇 |
+| `bivarTheta` | 𝜭 |
+| `bivartheta` | 𝝑 |
+| `biW` | 𝑾 |
+| `biw` | 𝒘 |
+| `biX` | 𝑿 |
+| `bix` | 𝒙 |
+| `biXi` | 𝜩 |
+| `bixi` | 𝝃 |
+| `biY` | 𝒀 |
+| `biy` | 𝒚 |
+| `biZ` | 𝒁 |
+| `biz` | 𝒛 |
+| `biZeta` | 𝜡 |
+| `bizeta` | 𝜻 |
+| `bkarow` | ⤍ |
+| `blackcircledrightdot` | ⚈ |
+| `blackcircledtwodots` | ⚉ |
+| `blackcircleulquadwhite` | ◕ |
+| `blackinwhitediamond` | ◈ |
+| `blackinwhitesquare` | ▣ |
+| `blacklefthalfcircle` | ◖ |
+| `blacklozenge` | ⧫ |
+| `blackpointerleft` | ◄ |
+| `blackpointerright` | ► |
+| `blackrighthalfcircle` | ◗ |
+| `blacksmiley` | ☻ |
+| `blacksquare` | ■ |
+| `blacktriangle` | ▴ |
+| `blacktriangledown` | ▾ |
+| `blacktriangleleft` | ◀ |
+| `blacktriangleright` | ▶ |
+| `blanksymbol` | ␢ |
+| `blkhorzoval` | ⬬ |
+| `blkvertoval` | ⬮ |
+| `blockfull` | █ |
+| `blockhalfshaded` | ▒ |
+| `blocklefthalf` | ▌ |
+| `blocklowhalf` | ▄ |
+| `blockqtrshaded` | ░ |
+| `blockrighthalf` | ▐ |
+| `blockthreeqtrshaded` | ▓ |
+| `blockuphalf` | ▀ |
+| `bot` | ⊥ |
+| `botsemicircle` | ◡ |
+| `bowtie` | ⋈ |
+| `boxast` | ⧆ |
+| `boxbar` | ◫ |
+| `boxbslash` | ⧅ |
+| `boxcircle` | ⧇ |
+| `boxdiag` | ⧄ |
+| `boxdot` | ⊡ |
+| `boxminus` | ⊟ |
+| `boxplus` | ⊞ |
+| `boxquestion` | ⍰ |
+| `boxtimes` | ⊠ |
+| `boxupcaret` | ⍓ |
+| `breve` | ̆ |
+| `brokenbar` | ¦ |
+| `bsansA` | 𝗔 |
+| `bsansa` | 𝗮 |
+| `bsansAlpha` | 𝝖 |
+| `bsansalpha` | 𝝰 |
+| `bsansB` | 𝗕 |
+| `bsansb` | 𝗯 |
+| `bsansBeta` | 𝝗 |
+| `bsansbeta` | 𝝱 |
+| `bsansC` | 𝗖 |
+| `bsansc` | 𝗰 |
+| `bsansChi` | 𝝬 |
+| `bsanschi` | 𝞆 |
+| `bsansD` | 𝗗 |
+| `bsansd` | 𝗱 |
+| `bsansDelta` | 𝝙 |
+| `bsansdelta` | 𝝳 |
+| `bsansE` | 𝗘 |
+| `bsanse` | 𝗲 |
+| `bsanseight` | 𝟴 |
+| `bsansEpsilon` | 𝝚 |
+| `bsansepsilon` | 𝝴 |
+| `bsansEta` | 𝝜 |
+| `bsanseta` | 𝝶 |
+| `bsansF` | 𝗙 |
+| `bsansf` | 𝗳 |
+| `bsansfive` | 𝟱 |
+| `bsansfour` | 𝟰 |
+| `bsansG` | 𝗚 |
+| `bsansg` | 𝗴 |
+| `bsansGamma` | 𝝘 |
+| `bsansgamma` | 𝝲 |
+| `bsansH` | 𝗛 |
+| `bsansh` | 𝗵 |
+| `bsansI` | 𝗜 |
+| `bsansi` | 𝗶 |
+| `bsansIota` | 𝝞 |
+| `bsansiota` | 𝝸 |
+| `bsansJ` | 𝗝 |
+| `bsansj` | 𝗷 |
+| `bsansK` | 𝗞 |
+| `bsansk` | 𝗸 |
+| `bsansKappa` | 𝝟 |
+| `bsanskappa` | 𝝹 |
+| `bsansL` | 𝗟 |
+| `bsansl` | 𝗹 |
+| `bsansLambda` | 𝝠 |
+| `bsanslambda` | 𝝺 |
+| `bsansM` | 𝗠 |
+| `bsansm` | 𝗺 |
+| `bsansMu` | 𝝡 |
+| `bsansmu` | 𝝻 |
+| `bsansN` | 𝗡 |
+| `bsansn` | 𝗻 |
+| `bsansnabla` | 𝝯 |
+| `bsansnine` | 𝟵 |
+| `bsansNu` | 𝝢 |
+| `bsansnu` | 𝝼 |
+| `bsansO` | 𝗢 |
+| `bsanso` | 𝗼 |
+| `bsansOmega` | 𝝮 |
+| `bsansomega` | 𝞈 |
+| `bsansOmicron` | 𝝤 |
+| `bsansomicron` | 𝝾 |
+| `bsansone` | 𝟭 |
+| `bsansP` | 𝗣 |
+| `bsansp` | 𝗽 |
+| `bsanspartial` | 𝞉 |
+| `bsansPhi` | 𝝫 |
+| `bsansphi` | 𝞅 |
+| `bsansPi` | 𝝥 |
+| `bsanspi` | 𝝿 |
+| `bsansPsi` | 𝝭 |
+| `bsanspsi` | 𝞇 |
+| `bsansQ` | 𝗤 |
+| `bsansq` | 𝗾 |
+| `bsansR` | 𝗥 |
+| `bsansr` | 𝗿 |
+| `bsansRho` | 𝝦 |
+| `bsansrho` | 𝞀 |
+| `bsansS` | 𝗦 |
+| `bsanss` | 𝘀 |
+| `bsansseven` | 𝟳 |
+| `bsansSigma` | 𝝨 |
+| `bsanssigma` | 𝞂 |
+| `bsanssix` | 𝟲 |
+| `bsansT` | 𝗧 |
+| `bsanst` | 𝘁 |
+| `bsansTau` | 𝝩 |
+| `bsanstau` | 𝞃 |
+| `bsansTheta` | 𝝝 |
+| `bsanstheta` | 𝝷 |
+| `bsansthree` | 𝟯 |
+| `bsanstwo` | 𝟮 |
+| `bsansU` | 𝗨 |
+| `bsansu` | 𝘂 |
+| `bsansUpsilon` | 𝝪 |
+| `bsansupsilon` | 𝞄 |
+| `bsansV` | 𝗩 |
+| `bsansv` | 𝘃 |
+| `bsansvarepsilon` | 𝞊 |
+| `bsansvarkappa` | 𝞌 |
+| `bsansvarphi` | 𝞍 |
+| `bsansvarpi` | 𝞏 |
+| `bsansvarrho` | 𝞎 |
+| `bsansvarsigma` | 𝞁 |
+| `bsansvarTheta` | 𝝧 |
+| `bsansvartheta` | 𝞋 |
+| `bsansW` | 𝗪 |
+| `bsansw` | 𝘄 |
+| `bsansX` | 𝗫 |
+| `bsansx` | 𝘅 |
+| `bsansXi` | 𝝣 |
+| `bsansxi` | 𝝽 |
+| `bsansY` | 𝗬 |
+| `bsansy` | 𝘆 |
+| `bsansZ` | 𝗭 |
+| `bsansz` | 𝘇 |
+| `bsanszero` | 𝟬 |
+| `bsansZeta` | 𝝛 |
+| `bsanszeta` | 𝝵 |
+| `bscrA` | 𝓐 |
+| `bscra` | 𝓪 |
+| `bscrB` | 𝓑 |
+| `bscrb` | 𝓫 |
+| `bscrC` | 𝓒 |
+| `bscrc` | 𝓬 |
+| `bscrD` | 𝓓 |
+| `bscrd` | 𝓭 |
+| `bscrE` | 𝓔 |
+| `bscre` | 𝓮 |
+| `bscrF` | 𝓕 |
+| `bscrf` | 𝓯 |
+| `bscrG` | 𝓖 |
+| `bscrg` | 𝓰 |
+| `bscrH` | 𝓗 |
+| `bscrh` | 𝓱 |
+| `bscrI` | 𝓘 |
+| `bscri` | 𝓲 |
+| `bscrJ` | 𝓙 |
+| `bscrj` | 𝓳 |
+| `bscrK` | 𝓚 |
+| `bscrk` | 𝓴 |
+| `bscrL` | 𝓛 |
+| `bscrl` | 𝓵 |
+| `bscrM` | 𝓜 |
+| `bscrm` | 𝓶 |
+| `bscrN` | 𝓝 |
+| `bscrn` | 𝓷 |
+| `bscrO` | 𝓞 |
+| `bscro` | 𝓸 |
+| `bscrP` | 𝓟 |
+| `bscrp` | 𝓹 |
+| `bscrQ` | 𝓠 |
+| `bscrq` | 𝓺 |
+| `bscrR` | 𝓡 |
+| `bscrr` | 𝓻 |
+| `bscrS` | 𝓢 |
+| `bscrs` | 𝓼 |
+| `bscrT` | 𝓣 |
+| `bscrt` | 𝓽 |
+| `bscrU` | 𝓤 |
+| `bscru` | 𝓾 |
+| `bscrV` | 𝓥 |
+| `bscrv` | 𝓿 |
+| `bscrW` | 𝓦 |
+| `bscrw` | 𝔀 |
+| `bscrX` | 𝓧 |
+| `bscrx` | 𝔁 |
+| `bscrY` | 𝓨 |
+| `bscry` | 𝔂 |
+| `bscrZ` | 𝓩 |
+| `bscrz` | 𝔃 |
+| `bsimilarleftarrow` | ⭁ |
+| `bsimilarrightarrow` | ⭇ |
+| `bsolhsub` | ⟈ |
+| `btdl` | ɬ |
+| `btimes` | ⨲ |
+| `bullet` | • |
+| `bullseye` | ◎ |
+| `Bumpeq` | ≎ |
+| `bumpeq` | ≏ |
+| `bumpeqq` | ⪮ |
+
+## C
+
+| Keyword | s |
+|:-:|:-:|
+| `c` | ̧ |
+| `cancer` | ♋ |
+| `candra` | ̐ |
+| `cap` | ∩ |
+| `Cap` | ⋒ |
+| `capdot` | ⩀ |
+| `capricornus` | ♑ |
+| `capwedge` | ⩄ |
+| `carriagereturn` | ↵ |
+| `cbrt` | ∛ |
+| `cdot` | ⋅ |
+| `cdotp` | · |
+| `cdots` | ⋯ |
+| `check` | ̌ |
+| `checkmark` | ✓ |
+| `Chi` | Χ |
+| `chi` | χ |
+| `circ` | ∘ |
+| `circeq` | ≗ |
+| `circlearrowleft` | ↺ |
+| `circlearrowright` | ↻ |
+| `circledast` | ⊛ |
+| `circledbullet` | ⦿ |
+| `circledcirc` | ⊚ |
+| `circleddash` | ⊝ |
+| `circledequal` | ⊜ |
+| `circledparallel` | ⦷ |
+| `circledR` | ® |
+| `circledrightdot` | ⚆ |
+| `circledS` | Ⓢ |
+| `circledstar` | ✪ |
+| `circledtwodots` | ⚇ |
+| `circledwhitebullet` | ⦾ |
+| `circlellquad` | ◵ |
+| `circlelrquad` | ◶ |
+| `circleonleftarrow` | ⬰ |
+| `circleonrightarrow` | ⇴ |
+| `circletophalfblack` | ◓ |
+| `circleulquad` | ◴ |
+| `circleurquad` | ◷ |
+| `circleurquadblack` | ◔ |
+| `circlevertfill` | ◍ |
+| `cirfb` | ◒ |
+| `cirfl` | ◐ |
+| `cirfnint` | ⨐ |
+| `cirfr` | ◑ |
+| `clockoint` | ⨏ |
+| `clomeg` | ɷ |
+| `closedvarcap` | ⩍ |
+| `closedvarcup` | ⩌ |
+| `closedvarcupsmashprod` | ⩐ |
+| `clubsuit` | ♣ |
+| `clwintegral` | ∱ |
+| `Colon` | ∷ |
+| `coloneq` | ≔ |
+| `Coloneq` | ⩴ |
+| `commaminus` | ⨩ |
+| `complement` | ∁ |
+| `cong` | ≅ |
+| `congdot` | ⩭ |
+| `conictaper` | ⌲ |
+| `conjquant` | ⨇ |
+| `coprod` | ∐ |
+| `copyright` | © |
+| `csub` | ⫏ |
+| `csube` | ⫑ |
+| `csup` | ⫐ |
+| `csupe` | ⫒ |
+| `cup` | ∪ |
+| `Cup` | ⋓ |
+| `cupdot` | ⊍ |
+| `cupvee` | ⩅ |
+| `curlyeqprec` | ⋞ |
+| `curlyeqsucc` | ⋟ |
+| `curlyvee` | ⋎ |
+| `curlywedge` | ⋏ |
+| `curvearrowleft` | ↶ |
+| `curvearrowright` | ↷ |
+
+## D
+
+| Keyword | s |
+|:-:|:-:|
+| `dagger` | † |
+| `daleth` | ℸ |
+| `danger` | ☡ |
+| `dashleftharpoondown` | ⥫ |
+| `dashrightharpoondown` | ⥭ |
+| `dashv` | ⊣ |
+| `dashV` | ⫣ |
+| `Dashv` | ⫤ |
+| `dbkarow` | ⤏ |
+| `dblarrowupdown` | ⇅ |
+| `ddagger` | ‡ |
+| `ddddot` | ⃜ |
+| `dddot` | ⃛ |
+| `ddfnc` | ⦙ |
+| `ddot` | ̈ |
+| `ddots` | ⋱ |
+| `ddotseq` | ⩷ |
+| `DDownarrow` | ⟱ |
+| `Ddownarrow` | ⤋ |
+| `defas` | ⧋ |
+| `degree` | ° |
+| `del` | ∇ |
+| `Delta` | Δ |
+| `delta` | δ |
+| `DH` | Ð |
+| `dh` | ð |
+| `diagdown` | ╲ |
+| `diagup` | ╱ |
+| `diameter` | ⌀ |
+| `diamond` | ⋄ |
+| `diamondbotblack` | ⬙ |
+| `diamondleftarrow` | ⤝ |
+| `diamondleftarrowbar` | ⤟ |
+| `diamondleftblack` | ⬖ |
+| `diamondrightblack` | ⬗ |
+| `diamondsuit` | ♢ |
+| `diamondtopblack` | ⬘ |
+| `dicei` | ⚀ |
+| `diceii` | ⚁ |
+| `diceiii` | ⚂ |
+| `diceiv` | ⚃ |
+| `dicev` | ⚄ |
+| `dicevi` | ⚅ |
+| `Digamma` | Ϝ |
+| `digamma` | ϝ |
+| `dingasterisk` | ✽ |
+| `disin` | ⋲ |
+| `disjquant` | ⨈ |
+| `div` | ÷ |
+| `divideontimes` | ⋇ |
+| `DJ` | Đ |
+| `dj` | đ |
+| `dlcorn` | ⎣ |
+| `dot` | ̇ |
+| `doteq` | ≐ |
+| `Doteq` | ≑ |
+| `dotequiv` | ⩧ |
+| `dotminus` | ∸ |
+| `dotplus` | ∔ |
+| `dots` | … |
+| `dotsim` | ⩪ |
+| `dotsminusdots` | ∺ |
+| `dottedcircle` | ◌ |
+| `dottedsquare` | ⬚ |
+| `dottimes` | ⨰ |
+| `doublebarvee` | ⩢ |
+| `doublepipe` | ǂ |
+| `doubleplus` | ⧺ |
+| `downarrow` | ↓ |
+| `Downarrow` | ⇓ |
+| `DownArrowBar` | ⤓ |
+| `downarrowbarred` | ⤈ |
+| `DownArrowUpArrow` | ⇵ |
+| `downdasharrow` | ⇣ |
+| `downdownarrows` | ⇊ |
+| `downharpoonleft` | ⇃ |
+| `downharpoonright` | ⇂ |
+| `downharpoonsleftright` | ⥥ |
+| `DownLeftRightVector` | ⥐ |
+| `DownLeftTeeVector` | ⥞ |
+| `DownLeftVectorBar` | ⥖ |
+| `DownRightTeeVector` | ⥟ |
+| `DownRightVectorBar` | ⥗ |
+| `downwhitearrow` | ⇩ |
+| `downzigzagarrow` | ↯ |
+| `draftingarrow` | ➛ |
+| `drbkarrow` | ⤐ |
+| `droang` | ̚ |
+| `dshfnc` | ┆ |
+| `dsol` | ⧶ |
+| `dualmap` | ⧟ |
+| `dyogh` | ʤ |
+
+## E
+
+| Keyword | s |
+|:-:|:-:|
+| `egsdot` | ⪘ |
+| `eighthnote` | ♪ |
+| `elinters` | ⏧ |
+| `ell` | ℓ |
+| `ElOr` | ⩖ |
+| `Elroang` | ⦆ |
+| `elsdot` | ⪗ |
+| `emdash` | — |
+| `emptyset` | ∅ |
+| `emptysetoarr` | ⦳ |
+| `emptysetoarrl` | ⦴ |
+| `emptysetobar` | ⦱ |
+| `emptysetocirc` | ⦲ |
+| `enclosecircle` | ⃝ |
+| `enclosediamond` | ⃟ |
+| `enclosesquare` | ⃞ |
+| `enclosetriangle` | ⃤ |
+| `endash` | – |
+| `enspace` |   |
+| `eparsl` | ⧣ |
+| `Epsilon` | Ε |
+| `epsilon` | ϵ |
+| `eqcirc` | ≖ |
+| `eqcolon` | ≕ |
+| `eqdef` | ≝ |
+| `eqdot` | ⩦ |
+| `eqeqeq` | ⩶ |
+| `eqgtr` | ⋝ |
+| `eqless` | ⋜ |
+| `eqqgtr` | ⪚ |
+| `eqqless` | ⪙ |
+| `eqqplus` | ⩱ |
+| `eqqsim` | ⩳ |
+| `eqqslantgtr` | ⪜ |
+| `eqqslantless` | ⪛ |
+| `eqsim` | ≂ |
+| `eqslantgtr` | ⪖ |
+| `eqslantless` | ⪕ |
+| `Equal` | ⩵ |
+| `equalleftarrow` | ⭀ |
+| `equalparallel` | ⋕ |
+| `equiv` | ≡ |
+| `Equiv` | ≣ |
+| `equivDD` | ⩸ |
+| `eqvparsl` | ⧥ |
+| `esh` | ʃ |
+| `Eta` | Η |
+| `eta` | η |
+| `eth` | ð |
+| `euler` | ℯ |
+| `eulermascheroni` | ℇ |
+| `euro` | € |
+| `exclamdown` | ¡ |
+| `exists` | ∃ |
+
+## F
+
+| Keyword | s |
+|:-:|:-:|
+| `fallingdotseq` | ≒ |
+| `fdiagovnearrow` | ⤯ |
+| `fdiagovrdiag` | ⤬ |
+| `female` | ♀ |
+| `fhr` | ɾ |
+| `Finv` | Ⅎ |
+| `fisheye` | ◉ |
+| `flat` | ♭ |
+| `fltns` | ⏥ |
+| `forall` | ∀ |
+| `forks` | ⫝̸ |
+| `forksnot` | ⫝ |
+| `forkv` | ⫙ |
+| `fourthroot` | ∜ |
+| `frakA` | 𝔄 |
+| `fraka` | 𝔞 |
+| `frakB` | 𝔅 |
+| `frakb` | 𝔟 |
+| `frakC` | ℭ |
+| `frakc` | 𝔠 |
+| `frakD` | 𝔇 |
+| `frakd` | 𝔡 |
+| `frakE` | 𝔈 |
+| `frake` | 𝔢 |
+| `frakF` | 𝔉 |
+| `frakf` | 𝔣 |
+| `frakG` | 𝔊 |
+| `frakg` | 𝔤 |
+| `frakH` | ℌ |
+| `frakh` | 𝔥 |
+| `fraki` | 𝔦 |
+| `frakJ` | 𝔍 |
+| `frakj` | 𝔧 |
+| `frakK` | 𝔎 |
+| `frakk` | 𝔨 |
+| `frakL` | 𝔏 |
+| `frakl` | 𝔩 |
+| `frakM` | 𝔐 |
+| `frakm` | 𝔪 |
+| `frakN` | 𝔑 |
+| `frakn` | 𝔫 |
+| `frakO` | 𝔒 |
+| `frako` | 𝔬 |
+| `frakP` | 𝔓 |
+| `frakp` | 𝔭 |
+| `frakQ` | 𝔔 |
+| `frakq` | 𝔮 |
+| `frakr` | 𝔯 |
+| `frakS` | 𝔖 |
+| `fraks` | 𝔰 |
+| `frakT` | 𝔗 |
+| `frakt` | 𝔱 |
+| `frakU` | 𝔘 |
+| `fraku` | 𝔲 |
+| `frakV` | 𝔙 |
+| `frakv` | 𝔳 |
+| `frakW` | 𝔚 |
+| `frakw` | 𝔴 |
+| `frakX` | 𝔛 |
+| `frakx` | 𝔵 |
+| `frakY` | 𝔜 |
+| `fraky` | 𝔶 |
+| `frakZ` | ℨ |
+| `frakz` | 𝔷 |
+| `frown` | ⌢ |
+| `fullouterjoin` | ⟗ |
+
+## G
+
+| Keyword | s |
+|:-:|:-:|
+| `Game` | ⅁ |
+| `Gamma` | Γ |
+| `gamma` | γ |
+| `ge` | ≥ |
+| `gemini` | ♊ |
+| `geq` | ≥ |
+| `geqq` | ≧ |
+| `geqqslant` | ⫺ |
+| `geqslant` | ⩾ |
+| `gescc` | ⪩ |
+| `gesdot` | ⪀ |
+| `gesdoto` | ⪂ |
+| `gesdotol` | ⪄ |
+| `gesles` | ⪔ |
+| `gg` | ≫ |
+| `ggg` | ⋙ |
+| `gggnest` | ⫸ |
+| `gimel` | ℷ |
+| `gla` | ⪥ |
+| `glE` | ⪒ |
+| `glj` | ⪤ |
+| `glst` | ʔ |
+| `gnapprox` | ⪊ |
+| `gneq` | ⪈ |
+| `gneqq` | ≩ |
+| `gnsim` | ⋧ |
+| `grave` | ̀ |
+| `gsime` | ⪎ |
+| `gsiml` | ⪐ |
+| `gtcc` | ⪧ |
+| `gtcir` | ⩺ |
+| `gtquest` | ⩼ |
+| `gtrapprox` | ⪆ |
+| `gtrdot` | ⋗ |
+| `gtreqless` | ⋛ |
+| `gtreqqless` | ⪌ |
+| `gtrless` | ≷ |
+| `gtrsim` | ≳ |
+| `guilsinglleft` | ‹ |
+| `guilsinglright` | › |
+| `gvertneqq` | ≩︀ |
+
+## H
+
+| Keyword | s |
+|:-:|:-:|
+| `H` | ̋ |
+| `hat` | ̂ |
+| `hatapprox` | ⩯ |
+| `hbar` | ħ |
+| `heartsuit` | ♡ |
+| `hermaphrodite` | ⚥ |
+| `hermitconjmatrix` | ⊹ |
+| `hexagon` | ⎔ |
+| `hexagonblack` | ⬣ |
+| `highminus` | ¯ |
+| `hksearow` | ⤥ |
+| `hkswarow` | ⤦ |
+| `hlmrk` | ˑ |
+| `hookleftarrow` | ↩ |
+| `hookrightarrow` | ↪ |
+| `house` | ⌂ |
+| `hrectangle` | ▭ |
+| `hrectangleblack` | ▬ |
+| `hslash` | ℏ |
+| `hspace` |   |
+| `hvlig` | ƕ |
+
+## I
+
+| Keyword | s |
+|:-:|:-:|
+| `iff` | ⟺ |
+| `iiiint` | ⨌ |
+| `iiint` | ∭ |
+| `iint` | ∬ |
+| `Im` | ℑ |
+| `image` | ⊷ |
+| `imath` | ı |
+| `impliedby` | ⟸ |
+| `implies` | ⟹ |
+| `in` | ∈ |
+| `increment` | ∆ |
+| `infty` | ∞ |
+| `inglst` | ʖ |
+| `int` | ∫ |
+| `intbar` | ⨍ |
+| `intBar` | ⨎ |
+| `intcap` | ⨙ |
+| `intcup` | ⨚ |
+| `intercal` | ⊺ |
+| `interleave` | ⫴ |
+| `intprod` | ⨼ |
+| `intprodr` | ⨽ |
+| `intx` | ⨘ |
+| `inversewhitecircle` | ◙ |
+| `invnot` | ⌐ |
+| `invv` | ʌ |
+| `invw` | ʍ |
+| `invwhitelowerhalfcircle` | ◛ |
+| `invwhiteupperhalfcircle` | ◚ |
+| `Iota` | Ι |
+| `iota` | ι |
+| `isansA` | 𝘈 |
+| `isansa` | 𝘢 |
+| `isansB` | 𝘉 |
+| `isansb` | 𝘣 |
+| `isansC` | 𝘊 |
+| `isansc` | 𝘤 |
+| `isansD` | 𝘋 |
+| `isansd` | 𝘥 |
+| `isansE` | 𝘌 |
+| `isanse` | 𝘦 |
+| `isansF` | 𝘍 |
+| `isansf` | 𝘧 |
+| `isansG` | 𝘎 |
+| `isansg` | 𝘨 |
+| `isansH` | 𝘏 |
+| `isansh` | 𝘩 |
+| `isansI` | 𝘐 |
+| `isansi` | 𝘪 |
+| `isansJ` | 𝘑 |
+| `isansj` | 𝘫 |
+| `isansK` | 𝘒 |
+| `isansk` | 𝘬 |
+| `isansL` | 𝘓 |
+| `isansl` | 𝘭 |
+| `isansM` | 𝘔 |
+| `isansm` | 𝘮 |
+| `isansN` | 𝘕 |
+| `isansn` | 𝘯 |
+| `isansO` | 𝘖 |
+| `isanso` | 𝘰 |
+| `isansP` | 𝘗 |
+| `isansp` | 𝘱 |
+| `isansQ` | 𝘘 |
+| `isansq` | 𝘲 |
+| `isansR` | 𝘙 |
+| `isansr` | 𝘳 |
+| `isansS` | 𝘚 |
+| `isanss` | 𝘴 |
+| `isansT` | 𝘛 |
+| `isanst` | 𝘵 |
+| `isansU` | 𝘜 |
+| `isansu` | 𝘶 |
+| `isansV` | 𝘝 |
+| `isansv` | 𝘷 |
+| `isansW` | 𝘞 |
+| `isansw` | 𝘸 |
+| `isansX` | 𝘟 |
+| `isansx` | 𝘹 |
+| `isansY` | 𝘠 |
+| `isansy` | 𝘺 |
+| `isansZ` | 𝘡 |
+| `isansz` | 𝘻 |
+| `isindot` | ⋵ |
+| `isinE` | ⋹ |
+| `isinobar` | ⋷ |
+| `isins` | ⋴ |
+| `isinvb` | ⋸ |
+| `itA` | 𝐴 |
+| `ita` | 𝑎 |
+| `itAlpha` | 𝛢 |
+| `italpha` | 𝛼 |
+| `itB` | 𝐵 |
+| `itb` | 𝑏 |
+| `itBeta` | 𝛣 |
+| `itbeta` | 𝛽 |
+| `itC` | 𝐶 |
+| `itc` | 𝑐 |
+| `itChi` | 𝛸 |
+| `itchi` | 𝜒 |
+| `itD` | 𝐷 |
+| `itd` | 𝑑 |
+| `itDelta` | 𝛥 |
+| `itdelta` | 𝛿 |
+| `itE` | 𝐸 |
+| `ite` | 𝑒 |
+| `itEpsilon` | 𝛦 |
+| `itepsilon` | 𝜀 |
+| `itEta` | 𝛨 |
+| `iteta` | 𝜂 |
+| `itF` | 𝐹 |
+| `itf` | 𝑓 |
+| `itG` | 𝐺 |
+| `itg` | 𝑔 |
+| `itGamma` | 𝛤 |
+| `itgamma` | 𝛾 |
+| `itH` | 𝐻 |
+| `itI` | 𝐼 |
+| `iti` | 𝑖 |
+| `itimath` | 𝚤 |
+| `itIota` | 𝛪 |
+| `itiota` | 𝜄 |
+| `itJ` | 𝐽 |
+| `itj` | 𝑗 |
+| `itjmath` | 𝚥 |
+| `itK` | 𝐾 |
+| `itk` | 𝑘 |
+| `itKappa` | 𝛫 |
+| `itkappa` | 𝜅 |
+| `itL` | 𝐿 |
+| `itl` | 𝑙 |
+| `itLambda` | 𝛬 |
+| `itlambda` | 𝜆 |
+| `itM` | 𝑀 |
+| `itm` | 𝑚 |
+| `itMu` | 𝛭 |
+| `itmu` | 𝜇 |
+| `itN` | 𝑁 |
+| `itn` | 𝑛 |
+| `itnabla` | 𝛻 |
+| `itNu` | 𝛮 |
+| `itnu` | 𝜈 |
+| `itO` | 𝑂 |
+| `ito` | 𝑜 |
+| `itOmega` | 𝛺 |
+| `itomega` | 𝜔 |
+| `itOmicron` | 𝛰 |
+| `itomicron` | 𝜊 |
+| `itP` | 𝑃 |
+| `itp` | 𝑝 |
+| `itpartial` | 𝜕 |
+| `itPhi` | 𝛷 |
+| `itphi` | 𝜑 |
+| `itPi` | 𝛱 |
+| `itpi` | 𝜋 |
+| `itPsi` | 𝛹 |
+| `itpsi` | 𝜓 |
+| `itQ` | 𝑄 |
+| `itq` | 𝑞 |
+| `itR` | 𝑅 |
+| `itr` | 𝑟 |
+| `itRho` | 𝛲 |
+| `itrho` | 𝜌 |
+| `itS` | 𝑆 |
+| `its` | 𝑠 |
+| `itSigma` | 𝛴 |
+| `itsigma` | 𝜎 |
+| `itT` | 𝑇 |
+| `itt` | 𝑡 |
+| `itTau` | 𝛵 |
+| `ittau` | 𝜏 |
+| `itTheta` | 𝛩 |
+| `ittheta` | 𝜃 |
+| `itU` | 𝑈 |
+| `itu` | 𝑢 |
+| `itUpsilon` | 𝛶 |
+| `itupsilon` | 𝜐 |
+| `itV` | 𝑉 |
+| `itv` | 𝑣 |
+| `itvarepsilon` | 𝜖 |
+| `itvarkappa` | 𝜘 |
+| `itvarphi` | 𝜙 |
+| `itvarpi` | 𝜛 |
+| `itvarrho` | 𝜚 |
+| `itvarsigma` | 𝜍 |
+| `itvarTheta` | 𝛳 |
+| `itvartheta` | 𝜗 |
+| `itW` | 𝑊 |
+| `itw` | 𝑤 |
+| `itX` | 𝑋 |
+| `itx` | 𝑥 |
+| `itXi` | 𝛯 |
+| `itxi` | 𝜉 |
+| `itY` | 𝑌 |
+| `ity` | 𝑦 |
+| `itZ` | 𝑍 |
+| `itz` | 𝑧 |
+| `itZeta` | 𝛧 |
+| `itzeta` | 𝜁 |
+| `jmath` | ȷ |
+| `Join` | ⨝ |
+| `join` | ⨝ |
+| `jupiter` | ♃ |
+
+## K
+
+| Keyword | s |
+|:-:|:-:|
+| `k` | ̨ |
+| `Kappa` | Κ |
+| `kappa` | κ |
+| `kernelcontraction` | ∻ |
+| `Koppa` | Ϟ |
+
+## L
+
+| Keyword | s |
+|:-:|:-:|
+| `L` | Ł |
+| `l` | ł |
+| `Lambda` | Λ |
+| `lambda` | λ |
+| `langle` | ⟨ |
+| `Lap` | ⧊ |
+| `lat` | ⪫ |
+| `late` | ⪭ |
+| `lazysinv` | ∾ |
+| `lceil` | ⌈ |
+| `ldots` | … |
+| `Ldsh` | ↲ |
+| `le` | ≤ |
+| `leftarrow` | ← |
+| `Leftarrow` | ⇐ |
+| `leftarrowapprox` | ⭊ |
+| `leftarrowbackapprox` | ⭂ |
+| `leftarrowbsimilar` | ⭋ |
+| `leftarrowonoplus` | ⬲ |
+| `leftarrowplus` | ⥆ |
+| `leftarrowtail` | ↢ |
+| `leftarrowtriangle` | ⇽ |
+| `leftarrowx` | ⬾ |
+| `leftbkarrow` | ⤌ |
+| `leftcurvedarrow` | ⬿ |
+| `leftdasharrow` | ⇠ |
+| `leftdbkarrow` | ⤎ |
+| `leftdotarrow` | ⬸ |
+| `LeftDownTeeVector` | ⥡ |
+| `LeftDownVectorBar` | ⥙ |
+| `leftharpoonaccent` | ⃐ |
+| `leftharpoondown` | ↽ |
+| `leftharpoonsupdown` | ⥢ |
+| `leftharpoonup` | ↼ |
+| `leftharpoonupdash` | ⥪ |
+| `leftleftarrows` | ⇇ |
+| `leftmoon` | ☾ |
+| `leftouterjoin` | ⟕ |
+| `leftrightarrow` | ↔ |
+| `Leftrightarrow` | ⇔ |
+| `leftrightarrowcircle` | ⥈ |
+| `leftrightarrows` | ⇆ |
+| `leftrightarrowtriangle` | ⇿ |
+| `leftrightharpoondownup` | ⥋ |
+| `leftrightharpoons` | ⇋ |
+| `leftrightharpoonsdown` | ⥧ |
+| `leftrightharpoonsup` | ⥦ |
+| `leftrightharpoonupdown` | ⥊ |
+| `leftrightsquigarrow` | ↭ |
+| `LeftRightVector` | ⥎ |
+| `leftsquigarrow` | ⇜ |
+| `LeftTeeVector` | ⥚ |
+| `leftthreearrows` | ⬱ |
+| `leftthreetimes` | ⋋ |
+| `LeftTriangleBar` | ⧏ |
+| `LeftUpDownVector` | ⥑ |
+| `LeftUpTeeVector` | ⥠ |
+| `LeftUpVectorBar` | ⥘ |
+| `LeftVectorBar` | ⥒ |
+| `leftwavearrow` | ↜ |
+| `leftwhitearrow` | ⇦ |
+| `leo` | ♌ |
+| `leq` | ≤ |
+| `leqq` | ≦ |
+| `leqqslant` | ⫹ |
+| `leqslant` | ⩽ |
+| `lescc` | ⪨ |
+| `lesdot` | ⩿ |
+| `lesdoto` | ⪁ |
+| `lesdotor` | ⪃ |
+| `lesges` | ⪓ |
+| `lessapprox` | ⪅ |
+| `lessdot` | ⋖ |
+| `lesseqgtr` | ⋚ |
+| `lesseqqgtr` | ⪋ |
+| `lessgtr` | ≶ |
+| `lesssim` | ≲ |
+| `lfloor` | ⌊ |
+| `lgblkcircle` | ⬤ |
+| `lgblksquare` | ⬛ |
+| `lgE` | ⪑ |
+| `lgwhtcircle` | ◯ |
+| `lgwhtsquare` | ⬜ |
+| `libra` | ♎ |
+| `linefeed` | ↴ |
+| `ll` | ≪ |
+| `llarc` | ◟ |
+| `llblacktriangle` | ◣ |
+| `llbracket` | ⟦ |
+| `llcorner` | ⌞ |
+| `Lleftarrow` | ⇚ |
+| `LLeftarrow` | ⭅ |
+| `lllnest` | ⫷ |
+| `lltriangle` | ◺ |
+| `lmoustache` | ⎰ |
+| `lmrk` | ː |
+| `lnapprox` | ⪉ |
+| `lneq` | ⪇ |
+| `lneqq` | ≨ |
+| `lnsim` | ⋦ |
+| `longleftarrow` | ⟵ |
+| `Longleftarrow` | ⟸ |
+| `longleftrightarrow` | ⟷ |
+| `Longleftrightarrow` | ⟺ |
+| `longleftsquigarrow` | ⬳ |
+| `longmapsfrom` | ⟻ |
+| `Longmapsfrom` | ⟽ |
+| `longmapsto` | ⟼ |
+| `Longmapsto` | ⟾ |
+| `longrightarrow` | ⟶ |
+| `Longrightarrow` | ⟹ |
+| `longrightsquigarrow` | ⟿ |
+| `looparrowleft` | ↫ |
+| `looparrowright` | ↬ |
+| `low` | ˕ |
+| `lowint` | ⨜ |
+| `lozenge` | ◊ |
+| `lpargt` | ⦠ |
+| `lq` | ‘ |
+| `lrarc` | ◞ |
+| `lrblacktriangle` | ◢ |
+| `lrcorner` | ⌟ |
+| `lrtriangle` | ◿ |
+| `lrtriangleeq` | ⧡ |
+| `Lsh` | ↰ |
+| `lsime` | ⪍ |
+| `lsimg` | ⪏ |
+| `lsqhook` | ⫍ |
+| `ltcc` | ⪦ |
+| `ltcir` | ⩹ |
+| `ltimes` | ⋉ |
+| `ltlmr` | ɱ |
+| `ltln` | ɲ |
+| `ltphi` | ɸ |
+| `ltquest` | ⩻ |
+| `lvboxline` | ⎸ |
+| `lvertneqq` | ≨︀ |
+
+
+## M
+
+| Keyword | s |
+|:-:|:-:|
+| `male` | ♂ |
+| `maltese` | ✠ |
+| `mapsdown` | ↧ |
+| `mapsfrom` | ↤ |
+| `Mapsfrom` | ⤆ |
+| `mapsto` | ↦ |
+| `Mapsto` | ⤇ |
+| `mapsup` | ↥ |
+| `mars` | ♂ |
+| `mdblkcircle` | ⚫ |
+| `mdblkdiamond` | ⬥ |
+| `mdblklozenge` | ⬧ |
+| `mdblksquare` | ◼ |
+| `mdlgblkcircle` | ● |
+| `mdlgblkdiamond` | ◆ |
+| `mdlgwhtdiamond` | ◇ |
+| `mdsmblksquare` | ◾ |
+| `mdsmwhtcircle` | ⚬ |
+| `mdsmwhtsquare` | ◽ |
+| `mdwhtcircle` | ⚪ |
+| `mdwhtdiamond` | ⬦ |
+| `mdwhtlozenge` | ⬨ |
+| `mdwhtsquare` | ◻ |
+| `measangledltosw` | ⦯ |
+| `measangledrtose` | ⦮ |
+| `measangleldtosw` | ⦫ |
+| `measanglelutonw` | ⦩ |
+| `measanglerdtose` | ⦪ |
+| `measanglerutone` | ⦨ |
+| `measangleultonw` | ⦭ |
+| `measangleurtone` | ⦬ |
+| `measeq` | ≞ |
+| `measuredangle` | ∡ |
+| `measuredangleleft` | ⦛ |
+| `medblackstar` | ⭑ |
+| `medwhitestar` | ⭐ |
+| `mercury` | ☿ |
+| `mho` | ℧ |
+| `mid` | ∣ |
+| `midbarvee` | ⩝ |
+| `midbarwedge` | ⩜ |
+| `minhat` | ⩟ |
+| `minus` | − |
+| `minusdot` | ⨪ |
+| `minusfdots` | ⨫ |
+| `minusrdots` | ⨬ |
+| `mlcp` | ⫛ |
+| `models` | ⊧ |
+| `modtwosum` | ⨊ |
+| `mp` | ∓ |
+| `mu` | μ |
+| `multimap` | ⊸ |
+
+## N
+
+| Keyword | s |
+|:-:|:-:|
+| `nabla` | ∇ |
+| `napprox` | ≉ |
+| `nasymp` | ≭ |
+| `natural` | ♮ |
+| `nBumpeq` | ≎̸ |
+| `nbumpeq` | ≏̸ |
+| `ncong` | ≇ |
+| `ne` | ≠ |
+| `nearrow` | ↗ |
+| `Nearrow` | ⇗ |
+| `neg` | ¬ |
+| `neovnwarrow` | ⤱ |
+| `neovsearrow` | ⤮ |
+| `neptune` | ♆ |
+| `neqsim` | ≂̸ |
+| `nequiv` | ≢ |
+| `NestedGreaterGreater` | ⪢ |
+| `NestedLessLess` | ⪡ |
+| `neuter` | ⚲ |
+| `nexists` | ∄ |
+| `NG` | Ŋ |
+| `ng` | ŋ |
+| `ngeq` | ≱ |
+| `ngeqslant` | ⩾̸ |
+| `ngtr` | ≯ |
+| `ngtrsim` | ≵ |
+| `nHdownarrow` | ⇟ |
+| `nHuparrow` | ⇞ |
+| `ni` | ∋ |
+| `niobar` | ⋾ |
+| `nis` | ⋼ |
+| `nisd` | ⋺ |
+| `nleftarrow` | ↚ |
+| `nLeftarrow` | ⇍ |
+| `nleftrightarrow` | ↮ |
+| `nLeftrightarrow` | ⇎ |
+| `nleq` | ≰ |
+| `nleqslant` | ⩽̸ |
+| `nless` | ≮ |
+| `nlesssim` | ≴ |
+| `nmid` | ∤ |
+| `nni` | ∌ |
+| `nolinebreak` | ⁠ |
+| `not` | ̸ |
+| `notbackslash` | ⍀ |
+| `NotGreaterGreater` | ≫̸ |
+| `notgreaterless` | ≹ |
+| `notin` | ∉ |
+| `NotLeftTriangleBar` | ⧏̸ |
+| `notlessgreater` | ≸ |
+| `NotLessLess` | ≪̸ |
+| `NotNestedGreaterGreater` | ⪢̸ |
+| `NotNestedLessLess` | ⪡̸ |
+| `NotRightTriangleBar` | ⧐̸ |
+| `notslash` | ⌿ |
+| `NotSquareSubset` | ⊏̸ |
+| `NotSquareSuperset` | ⊐̸ |
+| `nparallel` | ∦ |
+| `npolint` | ⨔ |
+| `nprec` | ⊀ |
+| `npreccurlyeq` | ⋠ |
+| `npreceq` | ⪯̸ |
+| `nprecsim` | ≾̸ |
+| `nrightarrow` | ↛ |
+| `nRightarrow` | ⇏ |
+| `nrleg` | ƞ |
+| `nsim` | ≁ |
+| `nsime` | ≄ |
+| `nsqsubseteq` | ⋢ |
+| `nsqsupseteq` | ⋣ |
+| `nsubset` | ⊄ |
+| `nsubseteq` | ⊈ |
+| `nsubseteqq` | ⫅̸ |
+| `nsucc` | ⊁ |
+| `nsucccurlyeq` | ⋡ |
+| `nsucceq` | ⪰̸ |
+| `nsuccsim` | ≿̸ |
+| `nsupset` | ⊅ |
+| `nsupseteq` | ⊉ |
+| `nsupseteqq` | ⫆̸ |
+| `ntriangleleft` | ⋪ |
+| `ntrianglelefteq` | ⋬ |
+| `ntriangleright` | ⋫ |
+| `ntrianglerighteq` | ⋭ |
+| `nu` | ν |
+| `numero` | № |
+| `nvdash` | ⊬ |
+| `nvDash` | ⊭ |
+| `nVdash` | ⊮ |
+| `nVDash` | ⊯ |
+| `nvleftarrow` | ⇷ |
+| `nVleftarrow` | ⇺ |
+| `nvLeftarrow` | ⤂ |
+| `nvleftarrowtail` | ⬹ |
+| `nVleftarrowtail` | ⬺ |
+| `nvleftrightarrow` | ⇹ |
+| `nVleftrightarrow` | ⇼ |
+| `nvLeftrightarrow` | ⤄ |
+| `nvrightarrow` | ⇸ |
+| `nVrightarrow` | ⇻ |
+| `nvRightarrow` | ⤃ |
+| `nvrightarrowtail` | ⤔ |
+| `nVrightarrowtail` | ⤕ |
+| `nvtwoheadleftarrow` | ⬴ |
+| `nVtwoheadleftarrow` | ⬵ |
+| `nvtwoheadleftarrowtail` | ⬼ |
+| `nVtwoheadleftarrowtail` | ⬽ |
+| `nvtwoheadrightarrow` | ⤀ |
+| `nVtwoheadrightarrow` | ⤁ |
+| `nvtwoheadrightarrowtail` | ⤗ |
+| `nVtwoheadrightarrowtail` | ⤘ |
+| `nwarrow` | ↖ |
+| `Nwarrow` | ⇖ |
+| `nwovnearrow` | ⤲ |
+
+## 0
+
+| Keyword | s |
+|:-:|:-:|
+| `O` | Ø |
+| `o` | ø |
+| `obar` | ⌽ |
+| `obslash` | ⦸ |
+| `ocirc` | ̊ |
+| `ocommatopright` | ̕ |
+| `odiv` | ⨸ |
+| `odot` | ⊙ |
+| `odotslashdot` | ⦼ |
+| `OE` | Œ |
+| `oe` | œ |
+| `ogreaterthan` | ⧁ |
+| `ohm` | Ω |
+| `oiiint` | ∰ |
+| `oiint` | ∯ |
+| `oint` | ∮ |
+| `ointctrclockwise` | ∳ |
+| `olessthan` | ⧀ |
+| `Omega` | Ω |
+| `omega` | ω |
+| `ominus` | ⊖ |
+| `openbracketleft` | ⟦ |
+| `openbracketright` | ⟧ |
+| `openo` | ɔ |
+| `oplus` | ⊕ |
+| `opluslhrim` | ⨭ |
+| `oplusrhrim` | ⨮ |
+| `Or` | ⩔ |
+| `ordfeminine` | ª |
+| `ordmasculine` | º |
+| `original` | ⊶ |
+| `oslash` | ⊘ |
+| `otimes` | ⊗ |
+| `Otimes` | ⨷ |
+| `otimeshat` | ⨶ |
+| `otimeslhrim` | ⨴ |
+| `otimesrhrim` | ⨵ |
+| `oturnedcomma` | ̒ |
+| `overbar` | ̅ |
+| `overbrace` | ⏞ |
+| `overbracket` | ⎴ |
+| `overleftarrow` | ⃖ |
+| `overleftrightarrow` | ⃡ |
+| `ovhook` | ̉ |
+
+## P
+
+| Keyword | s |
+|:-:|:-:|
+| `P` | ¶ |
+| `palh` | ̡ |
+| `parallel` | ∥ |
+| `parallelogram` | ▱ |
+| `parallelogramblack` | ▰ |
+| `partial` | ∂ |
+| `partialmeetcontraction` | ⪣ |
+| `pbgam` | ɤ |
+| `pentagon` | ⬠ |
+| `pentagonblack` | ⬟ |
+| `perp` | ⟂ |
+| `perspcorrespond` | ⩞ |
+| `pertenthousand` | ‱ |
+| `perthousand` | ‰ |
+| `pes` | ₧ |
+| `pgamma` | ɣ |
+| `Phi` | Φ |
+| `phi` | ϕ |
+| `Pi` | Π |
+| `pi` | π |
+| `pisces` | ♓ |
+| `pitchfork` | ⋔ |
+| `planck` | ℎ |
+| `plusdot` | ⨥ |
+| `pluseqq` | ⩲ |
+| `plushat` | ⨣ |
+| `plussim` | ⨦ |
+| `plussubtwo` | ⨧ |
+| `plustrif` | ⨨ |
+| `pluto` | ♇ |
+| `pm` | ± |
+| `pointint` | ⨕ |
+| `postalmark` | 〒 |
+| `pppprime` | ⁗ |
+| `ppprime` | ‴ |
+| `pprime` | ″ |
+| `prec` | ≺ |
+| `Prec` | ⪻ |
+| `precapprox` | ⪷ |
+| `preccurlyeq` | ≼ |
+| `preceq` | ⪯ |
+| `preceqq` | ⪳ |
+| `precnapprox` | ⪹ |
+| `precneq` | ⪱ |
+| `precneqq` | ⪵ |
+| `precnsim` | ⋨ |
+| `precsim` | ≾ |
+| `prime` | ′ |
+| `prod` | ∏ |
+| `profline` | ⌒ |
+| `profsurf` | ⌓ |
+| `PropertyLine` | ⅊ |
+| `propto` | ∝ |
+| `prurel` | ⊰ |
+| `pscrv` | ʋ |
+| `Psi` | Ψ |
+| `psi` | ψ |
+| `pupsil` | ʊ |
+
+## Q
+
+| Keyword | s |
+|:-:|:-:|
+| `QED` | ∎ |
+| `quad` |   |
+| `quarternote` | ♩ |
+| `questeq` | ≟ |
+| `questiondown` | ¿ |
+| `quotedblleft` | “ |
+| `quotedblright` | ” |
+
+## R
+
+| Keyword | s |
+|:-:|:-:|
+| `rais` | ˔ |
+| `rangle` | ⟩ |
+| `rarrx` | ⥇ |
+| `rasp` | ʼ |
+| `rceil` | ⌉ |
+| `rdiagovfdiag` | ⤫ |
+| `rdiagovsearrow` | ⤰ |
+| `Rdsh` | ↳ |
+| `Re` | ℜ |
+| `reapos` | ‛ |
+| `recorder` | ⌕ |
+| `reglst` | ʕ |
+| `revangle` | ⦣ |
+| `revangleubar` | ⦥ |
+| `revemptyset` | ⦰ |
+| `ReverseUpEquilibrium` | ⥯ |
+| `rfloor` | ⌋ |
+| `rh` | ̢ |
+| `Rho` | Ρ |
+| `rho` | ρ |
+| `rightangle` | ∟ |
+| `rightanglearc` | ⊾ |
+| `rightanglemdot` | ⦝ |
+| `rightarrow` | → |
+| `Rightarrow` | ⇒ |
+| `rightarrowbackapprox` | ⭈ |
+| `rightarrowbar` | ⇥ |
+| `rightarrowbsimilar` | ⭌ |
+| `rightarrowdiamond` | ⤞ |
+| `rightarrowgtr` | ⭃ |
+| `rightarrowplus` | ⥅ |
+| `rightarrowsupset` | ⭄ |
+| `rightarrowtail` | ↣ |
+| `rightarrowtriangle` | ⇾ |
+| `rightdasharrow` | ⇢ |
+| `rightdotarrow` | ⤑ |
+| `RightDownTeeVector` | ⥝ |
+| `RightDownVectorBar` | ⥕ |
+| `rightharpoonaccent` | ⃑ |
+| `rightharpoondown` | ⇁ |
+| `rightharpoonsupdown` | ⥤ |
+| `rightharpoonup` | ⇀ |
+| `rightharpoonupdash` | ⥬ |
+| `rightleftarrows` | ⇄ |
+| `rightleftharpoons` | ⇌ |
+| `rightleftharpoonsdown` | ⥩ |
+| `rightleftharpoonsup` | ⥨ |
+| `rightmoon` | ☽ |
+| `rightouterjoin` | ⟖ |
+| `rightpentagon` | ⭔ |
+| `rightpentagonblack` | ⭓ |
+| `rightrightarrows` | ⇉ |
+| `rightsquigarrow` | ⇝ |
+| `RightTeeVector` | ⥛ |
+| `rightthreearrows` | ⇶ |
+| `rightthreetimes` | ⋌ |
+| `RightTriangleBar` | ⧐ |
+| `RightUpDownVector` | ⥏ |
+| `RightUpTeeVector` | ⥜ |
+| `RightUpVectorBar` | ⥔ |
+| `RightVectorBar` | ⥓ |
+| `rightwavearrow` | ↝ |
+| `rightwhitearrow` | ⇨ |
+| `ringplus` | ⨢ |
+| `risingdotseq` | ≓ |
+| `rl` | ɼ |
+| `Rlarr` | ⥂ |
+| `rLarr` | ⥄ |
+| `rmoustache` | ⎱ |
+| `RoundImplies` | ⥰ |
+| `rppolint` | ⨒ |
+| `rq` | ’ |
+| `rrbracket` | ⟧ |
+| `Rrightarrow` | ⇛ |
+| `RRightarrow` | ⭆ |
+| `Rsh` | ↱ |
+| `rsolbar` | ⧷ |
+| `rsqhook` | ⫎ |
+| `rtimes` | ⋊ |
+| `rtld` | ɖ |
+| `rtll` | ɭ |
+| `rtln` | ɳ |
+| `rtlr` | ɽ |
+| `rtls` | ʂ |
+| `rtlt` | ʈ |
+| `rtlz` | ʐ |
+| `rttrnr` | ɻ |
+| `RuleDelayed` | ⧴ |
+| `rvboxline` | ⎹ |
+| `rvbull` | ◘ |
+
+## S
+
+| Keyword | s |
+|:-:|:-:|
+| `S` | § |
+| `sagittarius` | ♐ |
+| `Sampi` | Ϡ |
+| `sansA` | 𝖠 |
+| `sansa` | 𝖺 |
+| `sansB` | 𝖡 |
+| `sansb` | 𝖻 |
+| `sansC` | 𝖢 |
+| `sansc` | 𝖼 |
+| `sansD` | 𝖣 |
+| `sansd` | 𝖽 |
+| `sansE` | 𝖤 |
+| `sanse` | 𝖾 |
+| `sanseight` | 𝟪 |
+| `sansF` | 𝖥 |
+| `sansf` | 𝖿 |
+| `sansfive` | 𝟧 |
+| `sansfour` | 𝟦 |
+| `sansG` | 𝖦 |
+| `sansg` | 𝗀 |
+| `sansH` | 𝖧 |
+| `sansh` | 𝗁 |
+| `sansI` | 𝖨 |
+| `sansi` | 𝗂 |
+| `sansJ` | 𝖩 |
+| `sansj` | 𝗃 |
+| `sansK` | 𝖪 |
+| `sansk` | 𝗄 |
+| `sansL` | 𝖫 |
+| `sansl` | 𝗅 |
+| `sansLmirrored` | ⅃ |
+| `sansLturned` | ⅂ |
+| `sansM` | 𝖬 |
+| `sansm` | 𝗆 |
+| `sansN` | 𝖭 |
+| `sansn` | 𝗇 |
+| `sansnine` | 𝟫 |
+| `sansO` | 𝖮 |
+| `sanso` | 𝗈 |
+| `sansone` | 𝟣 |
+| `sansP` | 𝖯 |
+| `sansp` | 𝗉 |
+| `sansQ` | 𝖰 |
+| `sansq` | 𝗊 |
+| `sansR` | 𝖱 |
+| `sansr` | 𝗋 |
+| `sansS` | 𝖲 |
+| `sanss` | 𝗌 |
+| `sansseven` | 𝟩 |
+| `sanssix` | 𝟨 |
+| `sansT` | 𝖳 |
+| `sanst` | 𝗍 |
+| `sansthree` | 𝟥 |
+| `sanstwo` | 𝟤 |
+| `sansU` | 𝖴 |
+| `sansu` | 𝗎 |
+| `sansV` | 𝖵 |
+| `sansv` | 𝗏 |
+| `sansW` | 𝖶 |
+| `sansw` | 𝗐 |
+| `sansX` | 𝖷 |
+| `sansx` | 𝗑 |
+| `sansY` | 𝖸 |
+| `sansy` | 𝗒 |
+| `sansZ` | 𝖹 |
+| `sansz` | 𝗓 |
+| `sanszero` | 𝟢 |
+| `saturn` | ♄ |
+| `sbbrg` | ̪ |
+| `sblhr` | ˓ |
+| `sbrhr` | ˒ |
+| `schwa` | ə |
+| `scorpio` | ♏ |
+| `scpolint` | ⨓ |
+| `scrA` | 𝒜 |
+| `scra` | 𝒶 |
+| `scrB` | ℬ |
+| `scrb` | 𝒷 |
+| `scrC` | 𝒞 |
+| `scrc` | 𝒸 |
+| `scrD` | 𝒟 |
+| `scrd` | 𝒹 |
+| `scre` | ℯ |
+| `scrE` | ℰ |
+| `scrF` | ℱ |
+| `scrf` | 𝒻 |
+| `scrg` | ℊ |
+| `scrG` | 𝒢 |
+| `scrH` | ℋ |
+| `scrh` | 𝒽 |
+| `scrI` | ℐ |
+| `scri` | 𝒾 |
+| `scrJ` | 𝒥 |
+| `scrj` | 𝒿 |
+| `scrK` | 𝒦 |
+| `scrk` | 𝓀 |
+| `scrL` | ℒ |
+| `scrl` | 𝓁 |
+| `scrM` | ℳ |
+| `scrm` | 𝓂 |
+| `scrN` | 𝒩 |
+| `scrn` | 𝓃 |
+| `scro` | ℴ |
+| `scrO` | 𝒪 |
+| `scrP` | 𝒫 |
+| `scrp` | 𝓅 |
+| `scrQ` | 𝒬 |
+| `scrq` | 𝓆 |
+| `scrR` | ℛ |
+| `scrr` | 𝓇 |
+| `scrS` | 𝒮 |
+| `scrs` | 𝓈 |
+| `scrT` | 𝒯 |
+| `scrt` | 𝓉 |
+| `scrU` | 𝒰 |
+| `scru` | 𝓊 |
+| `scrV` | 𝒱 |
+| `scrv` | 𝓋 |
+| `scrW` | 𝒲 |
+| `scrw` | 𝓌 |
+| `scrX` | 𝒳 |
+| `scrx` | 𝓍 |
+| `scrY` | 𝒴 |
+| `scry` | 𝓎 |
+| `scrZ` | 𝒵 |
+| `scrz` | 𝓏 |
+| `scurel` | ⊱ |
+| `searrow` | ↘ |
+| `Searrow` | ⇘ |
+| `seovnearrow` | ⤭ |
+| `setminus` | ∖ |
+| `sharp` | ♯ |
+| `shuffle` | ⧢ |
+| `Sigma` | Σ |
+| `sigma` | σ |
+| `sim` | ∼ |
+| `simeq` | ≃ |
+| `simgE` | ⪠ |
+| `simgtr` | ⪞ |
+| `similarleftarrow` | ⭉ |
+| `simlE` | ⪟ |
+| `simless` | ⪝ |
+| `simminussim` | ⩬ |
+| `simplus` | ⨤ |
+| `simrdots` | ⩫ |
+| `sinewave` | ∿ |
+| `smallblacktriangleleft` | ◂ |
+| `smallblacktriangleright` | ▸ |
+| `smallin` | ∊ |
+| `smallni` | ∍ |
+| `smalltriangleleft` | ◃ |
+| `smalltriangleright` | ▹ |
+| `smashtimes` | ⨳ |
+| `smblkdiamond` | ⬩ |
+| `smblklozenge` | ⬪ |
+| `smblksquare` | ▪ |
+| `smeparsl` | ⧤ |
+| `smile` | ⌣ |
+| `smt` | ⪪ |
+| `smte` | ⪬ |
+| `smwhitestar` | ⭒ |
+| `smwhtcircle` | ◦ |
+| `smwhtlozenge` | ⬫ |
+| `smwhtsquare` | ▫ |
+| `sout` | ̶ |
+| `spadesuit` | ♠ |
+| `sphericalangle` | ∢ |
+| `sphericalangleup` | ⦡ |
+| `sqcap` | ⊓ |
+| `Sqcap` | ⩎ |
+| `sqcup` | ⊔ |
+| `Sqcup` | ⩏ |
+| `sqfl` | ◧ |
+| `sqfnw` | ┙ |
+| `sqfr` | ◨ |
+| `sqfse` | ◪ |
+| `sqlozenge` | ⌑ |
+| `sqrint` | ⨖ |
+| `sqrt` | √ |
+| `sqrtbottom` | ⎷ |
+| `sqspne` | ⋥ |
+| `sqsubset` | ⊏ |
+| `sqsubseteq` | ⊑ |
+| `sqsubsetneq` | ⋤ |
+| `sqsupset` | ⊐ |
+| `sqsupseteq` | ⊒ |
+| `square` | □ |
+| `squarebotblack` | ⬓ |
+| `squarecrossfill` | ▩ |
+| `squarehfill` | ▤ |
+| `squarehvfill` | ▦ |
+| `squarellblack` | ⬕ |
+| `squarellquad` | ◱ |
+| `squarelrquad` | ◲ |
+| `squareneswfill` | ▨ |
+| `squarenwsefill` | ▧ |
+| `squaretopblack` | ⬒ |
+| `squareulblack` | ◩ |
+| `squareulquad` | ◰ |
+| `squareurblack` | ⬔ |
+| `squareurquad` | ◳ |
+| `squarevfill` | ▥ |
+| `squoval` | ▢ |
+| `ss` | ß |
+| `star` | ⋆ |
+| `starequal` | ≛ |
+| `sterling` | £ |
+| `Stigma` | Ϛ |
+| `strike` | ̶ |
+| `strns` | ⏤ |
+| `subedot` | ⫃ |
+| `submult` | ⫁ |
+| `subset` | ⊂ |
+| `Subset` | ⋐ |
+| `subsetapprox` | ⫉ |
+| `subsetdot` | ⪽ |
+| `subseteq` | ⊆ |
+| `subseteqq` | ⫅ |
+| `subsetneq` | ⊊ |
+| `subsetneqq` | ⫋ |
+| `subsetplus` | ⪿ |
+| `subsim` | ⫇ |
+| `subsub` | ⫕ |
+| `subsup` | ⫓ |
+| `succ` | ≻ |
+| `Succ` | ⪼ |
+| `succapprox` | ⪸ |
+| `succcurlyeq` | ≽ |
+| `succeq` | ⪰ |
+| `succeqq` | ⪴ |
+| `succnapprox` | ⪺ |
+| `succneq` | ⪲ |
+| `succneqq` | ⪶ |
+| `succnsim` | ⋩ |
+| `succsim` | ≿ |
+| `sum` | ∑ |
+| `sumint` | ⨋ |
+| `sun` | ☼ |
+| `supdsub` | ⫘ |
+| `supedot` | ⫄ |
+| `suphsol` | ⟉ |
+| `suphsub` | ⫗ |
+| `supmult` | ⫂ |
+| `supset` | ⊃ |
+| `Supset` | ⋑ |
+| `supsetapprox` | ⫊ |
+| `supsetdot` | ⪾ |
+| `supseteq` | ⊇ |
+| `supseteqq` | ⫆ |
+| `supsetneq` | ⊋ |
+| `supsetneqq` | ⫌ |
+| `supsetplus` | ⫀ |
+| `supsim` | ⫈ |
+| `supsub` | ⫔ |
+| `supsup` | ⫖ |
+| `surd` | √ |
+| `swarrow` | ↙ |
+| `Swarrow` | ⇙ |
+
+## T
+
+| Keyword | s |
+|:-:|:-:|
+| `Tau` | Τ |
+| `tau` | τ |
+| `taurus` | ♉ |
+| `tdcol` | ⫶ |
+| `tesh` | ʧ |
+| `TH` | Þ |
+| `th` | þ |
+| `therefore` | ∴ |
+| `Theta` | Θ |
+| `theta` | θ |
+| `thickspace` |   |
+| `thinspace` |   |
+| `threedangle` | ⟀ |
+| `threeunderdot` | ⃨ |
+| `tieconcat` | ⁀ |
+| `tilde` | ̃ |
+| `tildelow` | ˜ |
+| `tildetrpl` | ≋ |
+| `times` | × |
+| `Times` | ⨯ |
+| `timesbar` | ⨱ |
+| `to` | → |
+| `toea` | ⤨ |
+| `tona` | ⤧ |
+| `top` | ⊤ |
+| `topbot` | ⌶ |
+| `topsemicircle` | ◠ |
+| `tosa` | ⤩ |
+| `towa` | ⤪ |
+| `trademark` | ™ |
+| `trapezium` | ⏢ |
+| `trianglecdot` | ◬ |
+| `triangledown` | ▿ |
+| `triangleleft` | ◁ |
+| `triangleleftblack` | ◭ |
+| `trianglelefteq` | ⊴ |
+| `triangleminus` | ⨺ |
+| `triangleplus` | ⨹ |
+| `triangleq` | ≜ |
+| `triangleright` | ▷ |
+| `trianglerightblack` | ◮ |
+| `trianglerighteq` | ⊵ |
+| `triangletimes` | ⨻ |
+| `tricolon` | ⁝ |
+| `tripleplus` | ⧻ |
+| `trna` | ɐ |
+| `trnh` | ɥ |
+| `trnm` | ɯ |
+| `trnmlr` | ɰ |
+| `trnr` | ɹ |
+| `trnrl` | ɺ |
+| `trnsa` | ɒ |
+| `trnt` | ʇ |
+| `trny` | ʎ |
+| `ttA` | 𝙰 |
+| `tta` | 𝚊 |
+| `ttB` | 𝙱 |
+| `ttb` | 𝚋 |
+| `ttC` | 𝙲 |
+| `ttc` | 𝚌 |
+| `ttD` | 𝙳 |
+| `ttd` | 𝚍 |
+| `ttE` | 𝙴 |
+| `tte` | 𝚎 |
+| `tteight` | 𝟾 |
+| `ttF` | 𝙵 |
+| `ttf` | 𝚏 |
+| `ttfive` | 𝟻 |
+| `ttfour` | 𝟺 |
+| `ttG` | 𝙶 |
+| `ttg` | 𝚐 |
+| `ttH` | 𝙷 |
+| `tth` | 𝚑 |
+| `ttI` | 𝙸 |
+| `tti` | 𝚒 |
+| `ttJ` | 𝙹 |
+| `ttj` | 𝚓 |
+| `ttK` | 𝙺 |
+| `ttk` | 𝚔 |
+| `ttL` | 𝙻 |
+| `ttl` | 𝚕 |
+| `ttM` | 𝙼 |
+| `ttm` | 𝚖 |
+| `ttN` | 𝙽 |
+| `ttn` | 𝚗 |
+| `ttnine` | 𝟿 |
+| `ttO` | 𝙾 |
+| `tto` | 𝚘 |
+| `ttone` | 𝟷 |
+| `ttP` | 𝙿 |
+| `ttp` | 𝚙 |
+| `ttQ` | 𝚀 |
+| `ttq` | 𝚚 |
+| `ttR` | 𝚁 |
+| `ttr` | 𝚛 |
+| `ttS` | 𝚂 |
+| `tts` | 𝚜 |
+| `ttseven` | 𝟽 |
+| `ttsix` | 𝟼 |
+| `ttT` | 𝚃 |
+| `ttt` | 𝚝 |
+| `ttthree` | 𝟹 |
+| `tttwo` | 𝟸 |
+| `ttU` | 𝚄 |
+| `ttu` | 𝚞 |
+| `ttV` | 𝚅 |
+| `ttv` | 𝚟 |
+| `ttW` | 𝚆 |
+| `ttw` | 𝚠 |
+| `ttX` | 𝚇 |
+| `ttx` | 𝚡 |
+| `ttY` | 𝚈 |
+| `tty` | 𝚢 |
+| `ttZ` | 𝚉 |
+| `ttz` | 𝚣 |
+| `ttzero` | 𝟶 |
+| `turnangle` | ⦢ |
+| `turnediota` | ℩ |
+| `turnednot` | ⌙ |
+| `turnk` | ʞ |
+| `twocaps` | ⩋ |
+| `twocups` | ⩊ |
+| `twoheaddownarrow` | ↡ |
+| `twoheadleftarrow` | ↞ |
+| `twoheadleftarrowtail` | ⬻ |
+| `twoheadleftdbkarrow` | ⬷ |
+| `twoheadmapsfrom` | ⬶ |
+| `twoheadmapsto` | ⤅ |
+| `twoheadrightarrow` | ↠ |
+| `twoheadrightarrowtail` | ⤖ |
+| `twoheaduparrow` | ↟ |
+| `twoheaduparrowcircle` | ⥉ |
+| `twonotes` | ♫ |
+
+## U
+
+| Keyword | s |
+|:-:|:-:|
+| `u` | ˘ |
+| `ularc` | ◜ |
+| `ulblacktriangle` | ◤ |
+| `ulcorner` | ⌜ |
+| `ultriangle` | ◸ |
+| `uminus` | ⩁ |
+| `underbar` | ̲ |
+| `underbrace` | ⏟ |
+| `underbracket` | ⎵ |
+| `underleftarrow` | ⃮ |
+| `underleftharpoondown` | ⃭ |
+| `underleftrightarrow` | ͍ |
+| `underrightarrow` | ⃯ |
+| `underrightharpoondown` | ⃬ |
+| `upand` | ⅋ |
+| `uparrow` | ↑ |
+| `Uparrow` | ⇑ |
+| `UpArrowBar` | ⤒ |
+| `uparrowbarred` | ⤉ |
+| `updasharrow` | ⇡ |
+| `updownarrow` | ↕ |
+| `Updownarrow` | ⇕ |
+| `updownarrowbar` | ↨ |
+| `updownharpoonleftright` | ⥍ |
+| `updownharpoonrightleft` | ⥌ |
+| `upepsilon` | ε |
+| `UpEquilibrium` | ⥮ |
+| `upharpoonleft` | ↿ |
+| `upharpoonright` | ↾ |
+| `upharpoonsleftright` | ⥣ |
+| `upin` | ⟒ |
+| `upint` | ⨛ |
+| `upkoppa` | ϟ |
+| `uplus` | ⊎ |
+| `upMu` | Μ |
+| `upNu` | Ν |
+| `upoldKoppa` | Ϙ |
+| `upoldkoppa` | ϙ |
+| `upOmicron` | Ο |
+| `upomicron` | ο |
+| `upsampi` | ϡ |
+| `Upsilon` | Υ |
+| `upsilon` | υ |
+| `upstigma` | ϛ |
+| `upuparrows` | ⇈ |
+| `upvarbeta` | ϐ |
+| `upwhitearrow` | ⇧ |
+| `uranus` | ♅ |
+| `urarc` | ◝ |
+| `urblacktriangle` | ◥ |
+| `urcorner` | ⌝ |
+| `urtriangle` | ◹ |
+| `UUparrow` | ⟰ |
+| `Uuparrow` | ⤊ |
+
+## V
+
+| Keyword | s |
+|:-:|:-:|
+| `varbarwedge` | ⌅ |
+| `varcarriagereturn` | ⏎ |
+| `varclubsuit` | ♧ |
+| `vardiamondsuit` | ♦ |
+| `vardoublebarwedge` | ⌆ |
+| `varepsilon` | ε |
+| `varheartsuit` | ♥ |
+| `varhexagon` | ⬡ |
+| `varhexagonblack` | ⬢ |
+| `varhexagonlrbonds` | ⌬ |
+| `varisinobar` | ⋶ |
+| `varisins` | ⋳ |
+| `varkappa` | ϰ |
+| `varlrtriangle` | ⊿ |
+| `varniobar` | ⋽ |
+| `varnis` | ⋻ |
+| `varnothing` | ∅ |
+| `varointclockwise` | ∲ |
+| `varphi` | φ |
+| `varpi` | ϖ |
+| `varrho` | ϱ |
+| `varsigma` | ς |
+| `varspadesuit` | ♤ |
+| `varstar` | ✶ |
+| `varsubsetneqq` | ⊊︀ |
+| `varsupsetneq` | ⊋︀ |
+| `vartheta` | ϑ |
+| `varTheta` | ϴ |
+| `vartriangle` | ▵ |
+| `vartriangleleft` | ⊲ |
+| `vartriangleright` | ⊳ |
+| `varveebar` | ⩡ |
+| `vdash` | ⊢ |
+| `vDash` | ⊨ |
+| `Vdash` | ⊩ |
+| `VDash` | ⊫ |
+| `vdots` | ⋮ |
+| `vec` | ⃗ |
+| `vee` | ∨ |
+| `veebar` | ⊻ |
+| `veedoublebar` | ⩣ |
+| `veeeq` | ≚ |
+| `veemidvert` | ⩛ |
+| `veeodot` | ⩒ |
+| `venus` | ♀ |
+| `Vert` | ‖ |
+| `verti` | ˌ |
+| `vertoverlay` | ⃒ |
+| `verts` | ˈ |
+| `verymuchless` | ⋘ |
+| `viewdata` | ⌗ |
+| `virgo` | ♍ |
+| `visiblespace` | ␣ |
+| `vrectangleblack` | ▮ |
+| `vrecto` | ▯ |
+| `Vvdash` | ⊪ |
+| `Vvert` | ⦀ |
+| `vysmblkcircle` | ∙ |
+| `vysmblksquare` | ⬝ |
+| `vysmwhtsquare` | ⬞ |
+
+## W
+
+| Keyword | s |
+|:-:|:-:|
+| `wedge` | ∧ |
+| `wedgedot` | ⟑ |
+| `wedgedoublebar` | ⩠ |
+| `wedgemidvert` | ⩚ |
+| `wedgeodot` | ⩑ |
+| `wedgeonwedge` | ⩕ |
+| `wedgeq` | ≙ |
+| `whitearrowupfrombar` | ⇪ |
+| `whiteinwhitetriangle` | ⟁ |
+| `whitepointerleft` | ◅ |
+| `whitepointerright` | ▻ |
+| `whthorzoval` | ⬭ |
+| `whtvertoval` | ⬯ |
+| `wideangledown` | ⦦ |
+| `wideangleup` | ⦧ |
+| `widebridgeabove` | ⃩ |
+| `wideutilde` | ̰ |
+| `wp` | ℘ |
+| `wr` | ≀ |
+
+## X
+
+| Keyword | s |
+|:-:|:-:|
+| `Xi` | Ξ |
+| `xi` | ξ |
+| `xor` | ⊻ |
+| `xrat` | ℞ |
+
+## Y
+
+| Keyword | s |
+|:-:|:-:|
+| `yen` | ¥ |
+| `yogh` | ʒ |
+| `Yup` | ⅄ |
+
+## Z
+
+| Keyword | s |
+|:-:|:-:|
+| `Zbar` | Ƶ |
+| `Zeta` | Ζ |
+| `zeta` | ζ |
+
+## Symbol
+
+| Keyword | s |
+|:-:|:-:|
+| `^(` | ⁽ |
+| `^)` | ⁾ |
+| `^+` | ⁺ |
+| `^-` | ⁻ |
+| `^0` | ⁰ |
+| `^1` | ¹ |
+| `^2` | ² |
+| `^3` | ³ |
+| `^4` | ⁴ |
+| `^5` | ⁵ |
+| `^6` | ⁶ |
+| `^7` | ⁷ |
+| `^8` | ⁸ |
+| `^9` | ⁹ |
+| `^=` | ⁼ |
+| `^A` | ᴬ |
+| `^a` | ᵃ |
+| `^alpha` | ᵅ |
+| `^B` | ᴮ |
+| `^b` | ᵇ |
+| `^beta` | ᵝ |
+| `^c` | ᶜ |
+| `^chi` | ᵡ |
+| `^D` | ᴰ |
+| `^d` | ᵈ |
+| `^delta` | ᵟ |
+| `^E` | ᴱ |
+| `^e` | ᵉ |
+| `^epsilon` | ᵋ |
+| `^f` | ᶠ |
+| `^G` | ᴳ |
+| `^g` | ᵍ |
+| `^gamma` | ᵞ |
+| `^h` | ʰ |
+| `^H` | ᴴ |
+| `^I` | ᴵ |
+| `^i` | ⁱ |
+| `^iota` | ᶥ |
+| `^j` | ʲ |
+| `^J` | ᴶ |
+| `^K` | ᴷ |
+| `^k` | ᵏ |
+| `^l` | ˡ |
+| `^L` | ᴸ |
+| `^M` | ᴹ |
+| `^m` | ᵐ |
+| `^N` | ᴺ |
+| `^n` | ⁿ |
+| `^O` | ᴼ |
+| `^o` | ᵒ |
+| `^P` | ᴾ |
+| `^p` | ᵖ |
+| `^phi` | ᵠ |
+| `^Phi` | ᶲ |
+| `^r` | ʳ |
+| `^R` | ᴿ |
+| `^s` | ˢ |
+| `^T` | ᵀ |
+| `^t` | ᵗ |
+| `^theta` | ᶿ |
+| `^U` | ᵁ |
+| `^u` | ᵘ |
+| `^v` | ᵛ |
+| `^V` | ⱽ |
+| `^w` | ʷ |
+| `^W` | ᵂ |
+| `^x` | ˣ |
+| `^y` | ʸ |
+| `^z` | ᶻ |
+| `_(` | ₍ |
+| `_)` | ₎ |
+| `_+` | ₊ |
+| `_-` | ₋ |
+| `_0` | ₀ |
+| `_1` | ₁ |
+| `_2` | ₂ |
+| `_3` | ₃ |
+| `_4` | ₄ |
+| `_5` | ₅ |
+| `_6` | ₆ |
+| `_7` | ₇ |
+| `_8` | ₈ |
+| `_9` | ₉ |
+| `_=` | ₌ |
+| `_a` | ₐ |
+| `_beta` | ᵦ |
+| `_chi` | ᵪ |
+| `_e` | ₑ |
+| `_gamma` | ᵧ |
+| `_h` | ₕ |
+| `_i` | ᵢ |
+| `_j` | ⱼ |
+| `_k` | ₖ |
+| `_l` | ₗ |
+| `_m` | ₘ |
+| `_n` | ₙ |
+| `_o` | ₒ |
+| `_p` | ₚ |
+| `_phi` | ᵩ |
+| `_r` | ᵣ |
+| `_rho` | ᵨ |
+| `_s` | ₛ |
+| `_schwa` | ₔ |
+| `_t` | ₜ |
+| `_u` | ᵤ |
+| `_v` | ᵥ |
+| `_x` | ₓ |

@@ -13,219 +13,276 @@ If `CHXTemplates` is installed, general templates have these symbols added.
 They overwrite previous character. They don't work with copy-paste but work
 using `CHXTemplates` and `jlabbrev` plugins.
 
-|                 `acute` | ́ |             `annuity` | ⃧ |     `asteraccent` | ⃰ 
-|                   `bar` | ̄ |               `breve` | ̆ |               `c` | ̧ 
-|                `candra` | ̐ |               `check` | ̌ |          `ddddot` | ⃜ 
-|                 `dddot` | ⃛ |                `ddot` | ̈ |             `dot` | ̇ 
-|                `droang` | ̚ |       `enclosecircle` | ⃝ |  `enclosediamond` | ⃟ 
-|         `enclosesquare` | ⃞ |     `enclosetriangle` | ⃤ |           `grave` | ̀ 
-|                     `H` | ̋ |                 `hat` | ̂ |               `k` | ̨ 
-|     `leftharpoonaccent` | ⃐ |                 `not` | ̸ |           `ocirc` | ̊ 
-|        `ocommatopright` | ̕ |        `oturnedcomma` | ̒ |         `overbar` | ̅ 
-|         `overleftarrow` | ⃖ |  `overleftrightarrow` | ⃡ |          `ovhook` | ̉ 
-|                  `palh` | ̡ |                  `rh` | ̢ | `rightharpoonaccent` | ⃑ 
-|                 `sbbrg` | ̪ |                `sout` | ̶ |          `strike` | ̶ 
-|         `threeunderdot` | ⃨ |            `underbar` | ̲ |           `tilde` | ̃ 
-|        `underleftarrow` | ⃮ |  `underleftharpoondown` | ⃭ | `underleftrightarrow` | ͍ 
-| `underrightarrow` | ⃯ | `underrightharpoondown` | ⃬ | `vec` | ⃗ 
-| `vertoverlay` | ⃒ | `widebridgeabove` | ⃩ | `wideutilde` | ̰ 
+| Keyword          |  | Keyword              |  | Keyword                 |  |
+|:----------------:|--|:--------------------:|--|:-----------------------:|--|
+|          `acute` | ́ |    `enclosetriangle` | ⃤ |    `rightharpoonaccent` | ⃑ |
+|        `annuity` | ⃧ |              `grave` | ̀ |                 `sbbrg` | ̪ |
+|    `asteraccent` | ⃰ |                  `H` | ̋ |                  `sout` | ̶ |
+|            `bar` | ̄ |                `hat` | ̂ |                `strike` | ̶ |
+|          `breve` | ̆ |                  `k` | ̨ |         `threeunderdot` | ⃨ |
+|              `c` | ̧ |  `leftharpoonaccent` | ⃐ |              `underbar` | ̲ |
+|         `candra` | ̐ |                `not` | ̸ |                 `tilde` | ̃ |
+|          `check` | ̌ |              `ocirc` | ̊ |        `underleftarrow` | ⃮ |
+|         `ddddot` | ⃜ |     `ocommatopright` | ̕ |  `underleftharpoondown` | ⃭ |
+|          `dddot` | ⃛ |       `oturnedcomma` | ̒ |   `underleftrightarrow` | ͍ |
+|           `ddot` | ̈ |            `overbar` | ̅ |       `underrightarrow` | ⃯ |
+|            `dot` | ̇ |      `overleftarrow` | ⃖ | `underrightharpoondown` | ⃬ |
+|         `droang` | ̚ | `overleftrightarrow` | ⃡ |                   `vec` | ⃗ |
+|  `enclosecircle` | ⃝ |             `ovhook` | ̉ |           `vertoverlay` | ⃒ |
+| `enclosediamond` | ⃟ |               `palh` | ̡ |       `widebridgeabove` | ⃩ |
+|  `enclosesquare` | ⃞ |                 `rh` | ̢ |            `wideutilde` | ̰ |
 
 ## Angles
 
-| `Angle` | ⦜ | `rightangle` | ∟ | `rightanglearc` | ⊾ | `rightanglemdot` | ⦝ 
-
-|  `revangle` | ⦣ | `angle` | ∠ | `angleubar` | ⦤ | `revangleubar` | ⦥ 
-| `turnangle` | ⦢ 
-
-| `measanglelutonw` | ⦩ | `measanglerutone` | ⦨ 
-| `measangleldtosw` | ⦫ | `measanglerdtose` | ⦪ 
-| `measangleultonw` | ⦭ | `measangleurtone` | ⦬ 
-| `measangledltosw` | ⦯ | `measangledrtose` | ⦮ 
-
-| `angdnr` | ⦟ | `angles` | ⦞ | `threedangle` | ⟀ 
-
-| `measuredangleleft` | ⦛ | `measuredangle` | ∡ 
-
-| `sphericalangle` | ∢ | `sphericalangleup` | ⦡ 
-
-| `wideangledown` | ⦦ | `wideangleup` | ⦧ 
+| Keyword |   | Keyword      |   | Keyword         |   | Keyword          |   |
+|:-------:|:-:|:------------:|:-:|:---------------:|:-:|:----------------:|:-:|
+| `Angle` | ⦜ | `rightangle` | ∟ | `rightanglearc` | ⊾ | `rightanglemdot` | ⦝ |
+|             |   |          |   |                 |   |                  |   |
+|  `revangle` | ⦣ |  `angle` | ∠ |     `angleubar` | ⦤ |   `revangleubar` | ⦥ |
+| `turnangle` | ⦢ | `angdnr` | ⦟ |        `angles` | ⦞ |    `threedangle` | ⟀ |
+ 
+| Keyword             |   | Keyword            |   |
+|:-------------------:|:-:|:------------------:|:-:|
+|   `measanglelutonw` | ⦩ |  `measanglerutone` | ⦨ |
+|   `measangleldtosw` | ⦫ |  `measanglerdtose` | ⦪ |
+|   `measangleultonw` | ⦭ |  `measangleurtone` | ⦬ |
+|   `measangledltosw` | ⦯ |  `measangledrtose` | ⦮ |
+|                     |   |                    |   |
+| `measuredangleleft` | ⦛ |    `measuredangle` | ∡ |
+|  `sphericalangleup` | ⦡ |                    |   |
+|            `lpargt` | ⦠ |   `sphericalangle` | ∢ |
+|                     |   |                    |   |
+|     `wideangledown` | ⦦ |      `wideangleup` | ⦧ |
 
 ## Arrows
 
 ### Arrow with one tail
 
-| `uparrow` | ↑ | `downarrow` | ↓ | `leftarrow` | ← | `rightarrow` | → 
-| `nwarrow` | ↖ |   `nearrow` | ↗ |   `swarrow` | ↙ |    `searrow` | ↘ 
-| `longleftarrow` | ⟵ | `longrightarrow` | ⟶ 
+| Keyword    |   | Keyword      |   | Keyword      |   | Keyword       |   |
+|:----------:|:-:|:------------:|:-:|:------------:|:-:|:-------------:|:-:|
+|  `uparrow` | ↑ |  `downarrow` | ↓ |  `leftarrow` | ← |  `rightarrow` | → |
+|  `nwarrow` | ↖ |    `nearrow` | ↗ |    `swarrow` | ↙ |     `searrow` | ↘ |
+|   |   |       `longleftarrow` | ⟵ |   |   |         `longrightarrow` | ⟶ |
 
-| `updownarrow` | ↕ | `leftrightarrow` | ↔ | `longleftrightarrow` | ⟷ 
+| Keyword       |   | Keyword          |   | Keyword              |   |
+|:-------------:|:-:|:----------------:|:-:|:--------------------:|:-:|
+| `updownarrow` | ↕ | `leftrightarrow` | ↔ | `longleftrightarrow` | ⟷ |
 
-|   `updasharrow` | ⇡ |  `downdasharrow` | ⇣ 
-| `leftdasharrow` | ⇠ | `rightdasharrow` | ⇢ 
+| Keyword                  |   | Keyword                  |   |
+|:------------------------:|:-:|:------------------------:|:-:|
+|            `updasharrow` | ⇡ |          `downdasharrow` | ⇣ |
+|          `leftdasharrow` | ⇠ |         `rightdasharrow` | ⇢ |
+|                          |   |                          |   |
+|          `upharpoonleft` | ↿ |         `upharpoonright` | ↾ |
+|        `downharpoonleft` | ⇃ |       `downharpoonright` | ⇂ |
+|          `leftharpoonup` | ↼ |        `leftharpoondown` | ↽ |
+|         `rightharpoonup` | ⇀ |       `rightharpoondown` | ⇁ |
+|                          |   |                          |   |
+|       `LeftUpDownVector` | ⥑ |      `RightUpDownVector` | ⥏ |
+| `updownharpoonleftright` | ⥍ | `updownharpoonrightleft` | ⥌ |
+|        `LeftRightVector` | ⥎ |    `DownLeftRightVector` | ⥐ |
+| `leftrightharpoonupdown` | ⥊ | `leftrightharpoondownup` | ⥋ |
+|                          |   |                          |   |
+|        `LeftUpTeeVector` | ⥠ |       `RightUpTeeVector` | ⥜ |
+|      `LeftDownTeeVector` | ⥡ |     `RightDownTeeVector` | ⥝ |
+|          `LeftTeeVector` | ⥚ |      `DownLeftTeeVector` | ⥞ |
+|         `RightTeeVector` | ⥛ |     `DownRightTeeVector` | ⥟ |
 
-|   `upharpoonleft` | ↿ |   `upharpoonright` | ↾ 
-| `downharpoonleft` | ⇃ | `downharpoonright` | ⇂ 
-|   `leftharpoonup` | ↼ |  `leftharpoondown` | ↽ 
-|  `rightharpoonup` | ⇀ | `rightharpoondown` | ⇁ 
+| Keyword  |   | Keyword    |   | Keyword        |   | Keyword      |   |
+|:--------:|:-:|:----------:|:-:|:--------------:|:-:|:------------:|:-:|
+| `mapsup` | ↥ | `mapsdown` | ↧ |     `mapsfrom` | ↤ |     `mapsto` | ↦ |
+|          |   |            |   | `longmapsfrom` | ⟻ | `longmapsto` | ⟼ |   
 
-|       `LeftUpDownVector` | ⥑ |      `RightUpDownVector` | ⥏ 
-| `updownharpoonleftright` | ⥍ | `updownharpoonrightleft` | ⥌ 
-|        `LeftRightVector` | ⥎ |    `DownLeftRightVector` | ⥐ 
-| `leftrightharpoonupdown` | ⥊ | `leftrightharpoondownup` | ⥋ 
-
-|   `LeftUpTeeVector` | ⥠ |   `RightUpTeeVector` | ⥜ 
-| `LeftDownTeeVector` | ⥡ | `RightDownTeeVector` | ⥝ 
-|     `LeftTeeVector` | ⥚ |  `DownLeftTeeVector` | ⥞ 
-|    `RightTeeVector` | ⥛ | `DownRightTeeVector` | ⥟ 
-
-|       `mapsup` | ↥ |   `mapsdown` | ↧ | `mapsfrom` | ↤ | `mapsto` | ↦ 
-| `longmapsfrom` | ⟻ | `longmapsto` | ⟼ 
-
-|     `UpArrowBar` | ⤒ |  `DownArrowBar` | ⤓ 
-|   `barleftarrow` | ⇤ | `rightarrowbar` | ⇥ 
-| `updownarrowbar` | ↨ 
-
-|     `LeftVectorBar` | ⥒ |     `RightVectorBar` | ⥓ 
-| `DownLeftVectorBar` | ⥖ | `DownRightVectorBar` | ⥗ 
-
-|   `LeftUpVectorBar` | ⥘ |   `RightUpVectorBar` | ⥔ 
-| `LeftDownVectorBar` | ⥙ | `RightDownVectorBar` | ⥕ 
+| Keyword             |   | Keyword              |   |
+|:-------------------:|:-:|:--------------------:|:-:|
+|        `UpArrowBar` | ⤒ |       `DownArrowBar` | ⤓ |
+|      `barleftarrow` | ⇤ |      `rightarrowbar` | ⇥ |
+|    `updownarrowbar` | ↨ |                      |   |
+|                     |   |                      |   |
+|     `LeftVectorBar` | ⥒ |     `RightVectorBar` | ⥓ |
+| `DownLeftVectorBar` | ⥖ | `DownRightVectorBar` | ⥗ |
+|                     |   |                      |   |
+|   `LeftUpVectorBar` | ⥘ |   `RightUpVectorBar` | ⥔ |
+| `LeftDownVectorBar` | ⥙ | `RightDownVectorBar` | ⥕ |
 
 ### Two single tail arrows
 
-|     `upuparrows` | ⇈ |   `downdownarrows` | ⇊ 
-| `leftleftarrows` | ⇇ | `rightrightarrows` | ⇉ 
+| Keyword           |   | Keyword            |   |
+|:-----------------:|:-:|:------------------:|:-:|
+|      `upuparrows` | ⇈ |   `downdownarrows` | ⇊ |
+|  `leftleftarrows` | ⇇ | `rightrightarrows` | ⇉ |
+|                   |   |                    |   |
+|  `dblarrowupdown` | ⇅ | `DownArrowUpArrow` | ⇵ |
+| `leftrightarrows` | ⇆ |  `rightleftarrows` | ⇄ |
 
-|  `dblarrowupdown` | ⇅ | `DownArrowUpArrow` | ⇵ 
-| `leftrightarrows` | ⇆ |  `rightleftarrows` | ⇄ 
+| Keyword       |   | Keyword       |   | Keyword       |   | Keyword |   |
+|:-------------:|:-:|:-------------:|:-:|:-------------:|:-:|:--------|:-:|
+|        `tona` | ⤧ |        `tosa` | ⤩ |        `towa` | ⤪ |  `toea` | ⤨ |
+| `neovnwarrow` | ⤱ | `nwovnearrow` | ⤲ | `neovsearrow` | ⤮ |         |   |
 
-|        `tona` | ⤧ |        `tosa` | ⤩ |        `towa` | ⤪ | `toea` | ⤨ 
-| `neovnwarrow` | ⤱ | `nwovnearrow` | ⤲ | `neovsearrow` | ⤮ 
 
-| `upharpoonsleftright` | ⥣ | `downharpoonsleftright` | ⥥ 
-|  `leftharpoonsupdown` | ⥢ |   `rightharpoonsupdown` | ⥤ 
-
-|   `leftharpoonupdash` | ⥪ |   `rightharpoonupdash` | ⥬ 
-| `dashleftharpoondown` | ⥫ | `dashrightharpoondown` | ⥭ 
-
-|         `UpEquilibrium` | ⥮ |  `ReverseUpEquilibrium` | ⥯ 
-|     `leftrightharpoons` | ⇋ |     `rightleftharpoons` | ⇌ 
-
-|   `leftrightharpoonsup` | ⥦ |   `rightleftharpoonsup` | ⥨ 
-| `leftrightharpoonsdown` | ⥧ | `rightleftharpoonsdown` | ⥩ 
+| Keyword                 |   | Keyword                 |   |
+|:-----------------------:|:-:|:-----------------------:|:-:|
+|   `upharpoonsleftright` | ⥣ | `downharpoonsleftright` | ⥥ |
+|    `leftharpoonsupdown` | ⥢ |   `rightharpoonsupdown` | ⥤ |
+|                         |   |                         |   |
+|     `leftharpoonupdash` | ⥪ |    `rightharpoonupdash` | ⥬ |
+|   `dashleftharpoondown` | ⥫ |  `dashrightharpoondown` | ⥭ |
+|                         |   |                         |   |
+|         `UpEquilibrium` | ⥮ |  `ReverseUpEquilibrium` | ⥯ |
+|     `leftrightharpoons` | ⇋ |     `rightleftharpoons` | ⇌ |
+|                         |   |                         |   |
+|   `leftrightharpoonsup` | ⥦ |   `rightleftharpoonsup` | ⥨ |
+| `leftrightharpoonsdown` | ⥧ | `rightleftharpoonsdown` | ⥩ |
 
 ### Three single tail arrows
 
-| `leftthreearrows` | ⬱ | `rightthreearrows` | ⇶ 
+| Keyword           |   | Keyword            |   |
+|:-----------------:|:-:|:------------------:|:-:|
+| `leftthreearrows` | ⬱ | `rightthreearrows` | ⇶ |
 
 ### Arrows with two tails or white arrows.
 
-| `Uparrow` | ⇑ | `Downarrow` | ⇓ | `Leftarrow` | ⇐ | `Rightarrow` | ⇒ 
-| `Nwarrow` | ⇖ |   `Nearrow` | ⇗ |   `Swarrow` | ⇙ |    `Searrow` | ⇘ 
-| `Longleftarrow` | ⟸ | `Longrightarrow` | ⟹ 
+| Keyword   |   | Keyword     |   | Keyword        |   | Keyword          |   |
+|:---------:|:-:|:-----------:|:-:|:--------------:|:-:|:-----------------|:-:|
+| `Uparrow` | ⇑ | `Downarrow` | ⇓ |    `Leftarrow` | ⇐ |     `Rightarrow` | ⇒ |
+| `impliedby` | ⟸ | `implies` | ⟹ | `Longleftarrow` | ⟸ | `Longrightarrow` | ⟹ |
+| `Nwarrow` | ⇖ |   `Nearrow` | ⇗ |      `Swarrow` | ⇙ |        `Searrow` | ⇘ |
 
-| `Updownarrow` | ⇕ | `Leftrightarrow` | ⇔ | `Longleftrightarrow` | ⟺ 
+| Keyword       |   | Keyword          |   | Keyword              |   |
+|:-------------:|:-:|:----------------:|:-:|:--------------------:|:-:|
+| `Updownarrow` | ⇕ | `Leftrightarrow` | ⇔ | `Longleftrightarrow` | ⟺ |
+| `iff`         | ⟺ |                  |   |                      |   |
 
-| `Mapsfrom` | ⤆ | `Mapsto` | ⤇ | `Longmapsfrom` | ⟽ | `Longmapsto` | ⟾ 
+| Keyword    |   | Keyword  |   | Keyword        |   | Keyword      |   |
+|:----------:|:-:|:--------:|:-:|:--------------:|:-:|:-------------|:-:|
+| `Mapsfrom` | ⤆ | `Mapsto` | ⤇ | `Longmapsfrom` | ⟽ | `Longmapsto` | ⟾ |
 
-| `nLeftarrow` | ⇍ | `nRightarrow` | ⇏ | `nLeftrightarrow` | ⇎ 
+| Keyword      |   | Keyword       |   | Keyword           |   |
+|:------------:|:-:|:-------------:|:-:|:-----------------:|:-:|
+| `nLeftarrow` | ⇍ | `nRightarrow` | ⇏ | `nLeftrightarrow` | ⇎ |
 
-| `upwhitearrow` | ⇧ | `downwhitearrow` | ⇩ 
-| `leftwhitearrow` | ⇦ | `rightwhitearrow` | ⇨ 
+| Keyword          |   | Keyword           |   |
+|:----------------:|:-:|:-----------------:|:-:|
+|   `upwhitearrow` | ⇧ |  `downwhitearrow` | ⇩ |
+| `leftwhitearrow` | ⇦ | `rightwhitearrow` | ⇨ |
 
 ### Arrow with three tails
 
-| `Uuparrow` | ⤊ | `Ddownarrow` | ⤋ | `Lleftarrow` | ⇚ | `Rrightarrow` | ⇛ 
+| Keyword    |   | Keyword      |   | Keyword      |   | Keyword       |   |
+|:----------:|:-:|:------------:|:-:|:------------:|:-:|:--------------|:-:|
+| `Uuparrow` | ⤊ | `Ddownarrow` | ⤋ | `Lleftarrow` | ⇚ | `Rrightarrow` | ⇛ |
 
 ### Arrow with four tails
 
-| `UUparrow` | ⟰ | `DDownarrow` | ⟱ | `LLeftarrow` | ⭅ | `RRightarrow` | ⭆ 
+| Keyword    |   | Keyword      |   | Keyword      |   | Keyword       |   |
+|:----------:|:-:|:------------:|:-:|:------------:|:-:|:--------------|:-:|
+| `UUparrow` | ⟰ | `DDownarrow` | ⟱ | `LLeftarrow` | ⭅ | `RRightarrow` | ⭆ |
 
 ## Block
 
-|       `blockfull` | █ | `blockthreeqtrshaded` | ▓ 
-| `blockhalfshaded` | ▒ |      `blockqtrshaded` | ░ 
-|     `blockuphalf` | ▀ |        `blocklowhalf` | ▄ 
-|   `blocklefthalf` | ▌ |      `blockrighthalf` | ▐ 
+| Keyword           |   | Keyword               |   |
+|:-----------------:|:-:|:---------------------:|:-:|
+|       `blockfull` | █ | `blockthreeqtrshaded` | ▓ |
+| `blockhalfshaded` | ▒ |      `blockqtrshaded` | ░ |
+|     `blockuphalf` | ▀ |        `blocklowhalf` | ▄ |
+|   `blocklefthalf` | ▌ |      `blockrighthalf` | ▐ |
 
 ## Box
 
-|    `boxast` | ⧆ | `boxcircle` | ⧇ |    `boxminus` | ⊟ |   `boxtimes` | ⊠
-|    `boxbar` | ◫ |   `boxdiag` | ⧄ |     `boxplus` | ⊞ | `boxupcaret` | ⍓ 
-| `boxbslash` | ⧅ |    `boxdot` | ⊡ | `boxquestion` | ⍰ 
+| Keyword     |   | Keyword     |   | Keyword       |   | Keyword      |   |
+|:-----------:|:-:|:-----------:|:-:|:-------------:|:-:|:-------------|:-:|
+|    `boxast` | ⧆ | `boxcircle` | ⧇ |    `boxminus` | ⊟ |   `boxtimes` | ⊠ |
+|    `boxbar` | ◫ |   `boxdiag` | ⧄ |     `boxplus` | ⊞ | `boxupcaret` | ⍓ |
+| `boxbslash` | ⧅ |    `boxdot` | ⊡ | `boxquestion` | ⍰ |              |   |
 
 ## Cap / Cup
 
-|          `cap` | ∩ |          `cup` | ∪ 
-|       `bigcap` | ⋂ |       `bigcup` | ⋃ 
-|       `barcap` | ⩃ |       `barcup` | ⩂ 
-|       `capdot` | ⩀ |       `cupdot` | ⊍ 
-|     `capwedge` | ⩄ |       `cupvee` | ⩅ 
-| `closedvarcap` | ⩍ | `closedvarcup` | ⩌ 
-|          `Cap` | ⋒ |          `Cup` | ⋓ 
-|        `sqcap` | ⊓ |        `sqcup` | ⊔ 
-|     `bigsqcap` | ⨅ |     `bigsqcup` | ⨆ 
-|        `Sqcap` | ⩎ |        `Sqcup` | ⩏ 
-|      `twocaps` | ⩋ |      `twocups` | ⩊ 
-|        `uplus` | ⊎ 
-
-| `bigcupdot` | ⨃ | `biguplus` | ⨄
-
-| `closedvarcupsmashprod` | ⩐ 
+| Keyword        |   | Keyword                 |   |
+|:--------------:|:-:|:-----------------------:|:-:|
+|          `cap` | ∩ |                   `cup` | ∪ |
+|       `bigcap` | ⋂ |                `bigcup` | ⋃ |
+|       `barcap` | ⩃ |                `barcup` | ⩂ |
+|       `capdot` | ⩀ |                `cupdot` | ⊍ |
+|     `capwedge` | ⩄ |                `cupvee` | ⩅ |
+| `closedvarcap` | ⩍ |          `closedvarcup` | ⩌ |
+|          `Cap` | ⋒ |                   `Cup` | ⋓ |
+|        `sqcap` | ⊓ |                 `sqcup` | ⊔ |
+|     `bigsqcap` | ⨅ |              `bigsqcup` | ⨆ |
+|        `Sqcap` | ⩎ |                 `Sqcup` | ⩏ |
+|      `twocaps` | ⩋ |               `twocups` | ⩊ |
+|        `uplus` | ⊎ |              `biguplus` | ⨄ |
+|    `bigcupdot` | ⨃ | `closedvarcupsmashprod` | ⩐ |
 
 ## Card suits
 
-These seems to be mixed in Termux
-
-|    `clubsuit` | ♣ |    `varclubsuit` | ♧ 
-| `diamondsuit` | ♢ | `vardiamondsuit` | ♦ 
-|   `heartsuit` | ♡ |   `varheartsuit` | ♥ 
-|   `spadesuit` | ♠ |   `varspadesuit` | ♤ 
+| Keyword       |   | Keyword          |   |
+|:-------------:|:-:|:----------------:|:-:|
+|    `clubsuit` | ♣ |    `varclubsuit` | ♧ |
+| `diamondsuit` | ♢ | `vardiamondsuit` | ♦ |
+|   `heartsuit` | ♡ |   `varheartsuit` | ♥ |
+|   `spadesuit` | ♠ |   `varspadesuit` | ♤ |
 
 ## Dash
 
-| `endash` | – | `emdash` | — 
+| Keyword  |   | Keyword  |   |
+|:--------:|:-:|:--------:|:-:|
+| `endash` | – | `emdash` | — |
 
-| `dashv` | ⊣ | `vdash` | ⊢ | `nvdash` | ⊬ 
-| `dashV` | ⫣ | `Vdash` | ⊩ | `nVdash` | ⊮ 
-| `Dashv` | ⫤ | `vDash` | ⊨ | `nvDash` | ⊭ 
+| Keyword |   | Keyword |   | Keyword  |   |
+|:-------:|:-:|:-------:|:-:|:--------:|:-:|
+| `dashv` | ⊣ | `vdash` | ⊢ | `nvdash` | ⊬ |
+| `dashV` | ⫣ | `Vdash` | ⊩ | `nVdash` | ⊮ |
+| `Dashv` | ⫤ | `vDash` | ⊨ | `nvDash` | ⊭ |
 
-|  `VDash` | ⊫ | `nVDash` | ⊯ 
-| `Vvdash` | ⊪ 
+| Keyword  |   | Keyword  |   |
+|:--------:|:-:|:--------:|:-:|
+|  `VDash` | ⊫ | `nVDash` | ⊯ |
+| `Vvdash` | ⊪ |          |   |
 
 ## Dices
 
-|  `dicei` | ⚀ | `diceii` | ⚁ | `diceiii` | ⚂ 
-| `diceiv` | ⚃ |  `dicev` | ⚄ |  `dicevi` | ⚅ 
+| Keyword  |   | Keyword  |   | Keyword   |   |
+|:--------:|:-:|:--------:|:-:|:---------:|:-:|
+|  `dicei` | ⚀ | `diceii` | ⚁ | `diceiii` | ⚂ |
+| `diceiv` | ⚃ |  `dicev` | ⚄ |  `dicevi` | ⚅ |
 
 ## Dots
 
-|  `cdot` | ⋅ | `cdotp` | · 
-|  `dots` | … | `cdots` | ⋯ | `ldots` | … 
-| `vdots` | ⋮ 
-| `adots` | ⋰ | `ddots` | ⋱ 
+| Keyword |   | Keyword |   | Keyword |   |
+|:-------:|:-:|:-------:|:-:|:-------:|:-:|
+|  `cdot` | ⋅ | `cdotp` | · |         |   |
+|  `dots` | … | `cdots` | ⋯ | `ldots` | … |
+| `vdots` | ⋮ |         |   |         |   |
+| `adots` | ⋰ | `ddots` | ⋱ |         |   |
 
 ## Fractions
 
-| `0/3` | ↉ 
-|  `1/` | ⅟ | `1/2` | ½ | `1/3` | ⅓ | `1/4` | ¼ |  `1/5` | ⅕ 
-| `1/6` | ⅙ | `1/7` | ⅐ | `1/8` | ⅛ | `1/9` | ⅑ | `1/10` | ⅒ 
-| `2/3` | ⅔ | `2/5` | ⅖ 
-| `3/4` | ¾ | `3/5` | ⅗ | `3/8` | ⅜ 
-| `4/5` | ⅘ | `5/6` | ⅚ | `5/8` | ⅝ | `7/8` | ⅞ 
+| Keyword |   | Keyword |   | Keyword |   | Keyword |   | Keyword |   |
+|:-------:|:-:|:-------:|:-:|:-------:|:-:|:-------:|:-:|:-------:|:-:|
+| `0/3` | ↉ |       |   |       |   |       |   |        |   |
+|  `1/` | ⅟ | `1/2` | ½ | `1/3` | ⅓ | `1/4` | ¼ |  `1/5` | ⅕ |
+| `1/6` | ⅙ | `1/7` | ⅐ | `1/8` | ⅛ | `1/9` | ⅑ | `1/10` | ⅒ |
+| `2/3` | ⅔ | `2/5` | ⅖ |       |   |       |   |        |   |
+| `3/4` | ¾ | `3/5` | ⅗ | `3/8` | ⅜ |       |   |        |   |
+| `4/5` | ⅘ | `5/6` | ⅚ | `5/8` | ⅝ | `7/8` | ⅞ |        |   |
 
 ## Integrals
 
-|     `int` | ∫ |     `iint` | ∬ |    `iiint` | ∭ | `iiiint` | ⨌ 
-|    `oint` | ∮ |    `oiint` | ∯ |   `oiiint` | ∰ 
-|  `intbar` | ⨍ |   `intBar` | ⨎ 
+| Keyword   |   | Keyword    |   | Keyword    |   | Keyword  |   |
+|:---------:|:-:|:----------:|:-:|:----------:|:-:|:--------:|:-:|
+|     `int` | ∫ |     `iint` | ∬ |    `iiint` | ∭ | `iiiint` | ⨌ |
+|    `oint` | ∮ |    `oiint` | ∯ |   `oiiint` | ∰ |          |   |
+|  `intbar` | ⨍ |   `intBar` | ⨎ |            |   |          |   |
 
-|      `clwintegral` | ∱ |            `awint` | ⨑ 
-|           `intcap` | ⨙ |           `intcup` | ⨚ 
-|            `upint` | ⨛ |           `lowint` | ⨜ 
-| `ointctrclockwise` | ∳ | `varointclockwise` | ∲ 
-|         `scpolint` | ⨓ |          `npolint` | ⨔ 
-|         `rppolint` | ⨒ 
+| Keyword            |   | Keyword            |   |
+|:------------------:|:-:|:------------------:|:-:|
+|      `clwintegral` | ∱ |            `awint` | ⨑ |
+|           `intcap` | ⨙ |           `intcup` | ⨚ |
+|            `upint` | ⨛ |           `lowint` | ⨜ |
+| `ointctrclockwise` | ∳ | `varointclockwise` | ∲ |
+|         `scpolint` | ⨓ |          `npolint` | ⨔ |
+|         `rppolint` | ⨒ |                    |   |
 
 |     `intx` | ⨘ | `cirfnint` | ⨐ | `clockoint` | ⨏ 
 | `pointint` | ⨕ |   `sqrint` | ⨖ |    `sumint` | ⨋ 
@@ -246,10 +303,12 @@ These seems to be mixed in Termux
 | `squareulquad` | ◰ | `squareurquad` | ◳ 
 | `squarellquad` | ◱ | `squarelrquad` | ◲ 
 
-|     `squaretopblack` | ⬒ | `squarebotblack` | ⬓ 
-|      `squareulblack` | ◩ |  `squareurblack` | ⬔ 
-|      `squarellblack` | ⬕ 
-| `blackinwhitesquare` | ▣ 
+
+|     `squaretopblack` | ⬒ | `squarebotblack` | ⬓ |
+|               `sqfl` | ◧ |           `sqfr` | ◨ |
+|      `squareulblack` | ◩ |  `squareurblack` | ⬔ |
+|      `squarellblack` | ⬕ |
+| `blackinwhitesquare` | ▣ |
 
 |    `squarehfill` | ▤ |    `squarevfill` | ▥ |    `squarehvfill` | ▦ 
 | `squareneswfill` | ▨ | `squarenwsefill` | ▧ | `squarecrossfill` | ▩ 
@@ -341,6 +400,11 @@ These seems to be mixed in Termux
 
 ## Zodiac
 
-|       `aries` | ♈ |      `taurus` | ♉ |   `gemini` | ♊ |  `cancer` | ♋ 
-|         `leo` | ♌ |       `virgo` | ♍ |    `libra` | ♎ | `scorpio` | ♏ 
-| `sagittarius` | ♐ | `capricornus` | ♑ | `aquarius` | ♒ |  `pisces` | ♓ 
+| Keyword  |    | Keyword  |    | Keyword       |    | Keyword       |    |
+|:--------:|:--:|:--------:|:--:|:-------------:|:--:|:-------------:|:--:|
+|  `aries` | ♈ | `cancer` | ♋ |       `libra` | ♎ | `capricornus` | ♑ |
+| `taurus` | ♉ |    `leo` | ♌ |     `scorpio` | ♏ |    `aquarius` | ♒ |
+| `gemini` | ♊ |  `virgo` | ♍ | `sagittarius` | ♐ |      `pisces` | ♓ |
+
+
+
