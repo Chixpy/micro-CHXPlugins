@@ -1,10 +1,11 @@
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 
 local filepath = import("filepath")
 local micro = import("micro")
 local config = import("micro/config")
 local shell = import("micro/shell")
 local buffer = import("micro/buffer")
+local GoOS = import("os")
 
 local fpcCacheDir = ""
 local FPCcfg = {}
@@ -27,6 +28,7 @@ function init()
 end
 
 --  We can use use internal linter.
+--  Actual full working code it's more complex.
 --  Read `CHXFPCCheck.md` before uncomment.
 --
 --  function UseInternalLinter(PasFile, TmpDir, CFGFile)
@@ -127,12 +129,14 @@ local function findPaneInTabs(targetFile)
   return nil, nil
 end
 
-local function FPCCompile(buf, CFGFile, Args)
+local function FPCCompile(bp, CFGFile, Args)
+  local WorkDir = GoOS.Getwd()
+
   if CFGFile and CFGFile ~= "" then
     -- micro.InfoBar():Message("CFG: " .. CFGFile)
     table.insert(Args, 1, "@" .. CFGFile) -- Actually order is not important.
   end
-  table.insert(Args, buf.AbsPath) -- Adding file
+  table.insert(Args, bp.buf.AbsPath) -- Adding file
 
   local cmd = "fpc " .. table.concat(Args, " ")
   micro.InfoBar():Message("Wait: " .. cmd)
@@ -142,13 +146,15 @@ local function FPCCompile(buf, CFGFile, Args)
   if CFGFile and CFGFile ~= "" then
     local CFGDir, _ = filepath.Abs(CFGFile)
     CFGDir = filepath.Dir(CFGDir)
-    shell.RunCommand('cd "' .. CFGDir .. '"')
+    bp:CdCmd({CFGDir})
   end
 
   -- Execute in a terminal tab/split to test
   -- micro.CurPane():HandleCommand("vsplit")
   -- micro.CurPane():HandleCommand("term " .. cmd)
   shell.JobSpawn("fpc", Args, nil, nil, FPCParseExit)
+
+  bp:CdCmd({WorkDir})
 end
 
 function FPCParseExit(output)
@@ -279,7 +285,7 @@ function CHXFPCCheck(bp)
 
   os.execute("mkdir -p " .. fpcCacheDir)
 
-  FPCCompile(bp.Buf, FPCConfig,
+  FPCCompile(bp, FPCConfig,
     {"-s",                  -- "-s" = Assemble or "-Cn" = Compile ".o"
     "-Fu"..PasDir,          -- Search units in pascal file dir
     "-Fu"..PasDir.."/*",    -- Search units in pascal file subdirs
